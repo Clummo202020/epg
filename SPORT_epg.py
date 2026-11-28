@@ -7713,7 +7713,7 @@ def astro_matchday(records):
         rnd = re.sub(r"\s+", " ", (m["round"] or "").strip())         # "Match Week 9"
         sub = f"{comp} – {rnd}" if rnd else comp
         uk = ko.astimezone(LONDON)
-        when_txt = f"{uk:%a} {uk.day} {uk:%b}, {uk:%H:%M}"
+        when_txt = kickoff_text(ko)                                  # "Sun 29 Nov, 2:05PM"
         live_from = ko - timedelta(minutes=ASTRO_LIVE_EARLY)
         live_to = ko + timedelta(minutes=ASTRO_MATCH_MINUTES)
         keep = [ev for ev in rec["events"] if not any(ev is h for h in holders)
@@ -7728,9 +7728,9 @@ def astro_matchday(records):
         new = []
         if first < live_from:
             new.append({"start": first, "stop": live_from, "title": f"{a} vs {b} ({when_txt})",
-                        "sub": f"⏭ Coming up: {sub}", "live": False, "never_live": True, "no_lead": True,
-                        "desc": f"Coming up on {rec['name']}: {a} vs {b}, {comp}"
-                                f"{', ' + rnd if rnd else ''}. Kick-off {when_txt} UK time."})
+                        "sub": "", "live": False, "never_live": True, "no_lead": True,
+                        "desc": f"Next Match: {a} vs {b}, {comp}"
+                                f"{', ' + rnd if rnd else ''}. {when_txt.replace(', ', ', Kick Off ', 1)}."})
         if not own:
             new.append({"start": live_from, "stop": live_to, "title": f"{a} vs {b}", "sub": sub, "live": True,
                         "no_lead": True, "desc": f"{a} vs {b}, {comp}{', ' + rnd if rnd else ''}."})
@@ -9541,6 +9541,80 @@ def add_idle_gap_fillers(tv):
     return added
 
 
+# "Next Match" blocks (28 Nov 2026, user: Hub Premier "is a bit crap too" - a row of "No programmes are scheduled" between matches): on these channels a
+# standard "no schedule" block that is followed by a live programme names it instead - "Crystal Palace vs Hull City (Sun 29 Nov, 1:55pm)" with the
+# description "Next Match: Crystal Palace vs Hull City, Premier League 2026/27 - MW12. Coverage from Sun 29 Nov, 1:55pm UK time." Astro's pop-up Premier
+# League channels get the same wording from astro_matchday(). Runs on the finished guide, after the idle-gap fillers. Log: "Next Match blocks: N on M channel(s)".
+NEXT_MATCH_CHANNELS = ("SG.HubPremier", "SG.HubSports", "HK.NowSportsPL")
+NEXT_MATCH_ROUND_RE = re.compile(r"^(.*?)\s*\((MW\d+|Round \d+|Match Week \d+)\)\s*[-\u2013]\s*(.+)$")
+
+
+def kickoff_text(dt):
+    """'Sun 29 Nov, 2:05pm' (UK time; lower-case am / pm like the rest of the guide)"""
+    uk = dt.astimezone(LONDON)
+    return f"{uk:%a} {uk.day} {uk:%b}, {uk.hour % 12 or 12}:{uk:%M}{'pm' if uk.hour >= 12 else 'am'}"
+
+
+def kickoff_of(match_txt, start):
+    """the real kick-off (UTC) of "A vs B" from the fixtures list, within 5 minutes before to 45 minutes after the coverage start - or None"""
+    sides = re.split(r"\s+(?:vs?\.?|-)\s+", match_txt or "", maxsplit=1)
+    if len(sides) != 2:
+        return None
+    ka, kb = _pl_team_key(sides[0]), _pl_team_key(sides[1])
+    if not ka or not kb:
+        return None
+    same = lambda p_, q_: bool(p_) and bool(q_) and (p_ <= q_ or q_ <= p_)
+    best = None
+    try:
+        rows = load_all_fixtures()
+    except Exception:
+        return None
+    for ko, a, b, _wide in rows:
+        if not (start - timedelta(minutes=5) <= ko <= start + timedelta(minutes=45)):
+            continue
+        xa, xb = _pl_team_key(a), _pl_team_key(b)
+        if (same(ka, xa) and same(kb, xb)) or (same(ka, xb) and same(kb, xa)):
+            best = ko if best is None or ko < best else best
+    return best
+
+
+def add_next_match_blocks(tv):
+    """[(id, blocks changed)]"""
+    lives = {}
+    for p in tv.findall("programme"):
+        cid = p.get("channel", "")
+        if cid.startswith(NEXT_MATCH_CHANNELS) and any(c.text == "Live" for c in p.findall("category")):
+            try:
+                s = datetime.strptime(p.get("start"), "%Y%m%d%H%M%S %z")
+            except (TypeError, ValueError):
+                continue
+            lives.setdefault(cid, []).append((s, re.sub(r"^\U0001F534\s*LIVE:\s*", "", p.findtext("title") or "").strip()))
+    names = {c.get("id"): (c.findtext("display-name") or c.get("id")) for c in tv.iter("channel")}
+    done = {}
+    for p in tv.findall("programme"):
+        cid = p.get("channel", "")
+        if cid not in lives or (p.findtext("title") or "").strip() != EMPTY_FILLER_SUB:
+            continue
+        stop = datetime.strptime(p.get("stop"), "%Y%m%d%H%M%S %z")
+        nxt = min((v for v in lives[cid] if v[0] >= stop), key=lambda v: v[0], default=None)
+        if not nxt:
+            continue
+        mm = NEXT_MATCH_ROUND_RE.match(nxt[1])
+        match_txt, extra = (mm.group(1), f"{mm.group(3)} \u2013 {mm.group(2)}") if mm else (nxt[1], "")
+        ko = kickoff_of(match_txt, nxt[0])
+        when_txt = kickoff_text(ko) if ko else kickoff_text(nxt[0])
+        tail = f"{when_txt.replace(', ', ', Kick Off ', 1)}." if ko else f"Coverage from {when_txt}."          # no kick-off known: the coverage start
+        p.find("title").text = f"{match_txt} ({when_txt})"
+        for tag in ("sub-title", "desc"):
+            for el in p.findall(tag):
+                p.remove(el)
+        d = ET.Element("desc", {"lang": "en"})
+        d.text = f"Next Match: {match_txt}{', ' + extra if extra else ''}. {tail}"
+        p.insert(list(p).index(p.find("title")) + 1, d)
+        done[cid] = done.get(cid, 0) + 1
+    return sorted(done.items())
+
+
 # Safeguard (28 Oct 2026): when a source fails for one run (seen 28 Oct 16:03 UTC: Cyta and the
 # Bulgarian site both returned nothing, so 30 channels vanished from the guide until the next run),
 # the channels missing from this run are kept from the previous guide - only their programmes that
@@ -10564,6 +10638,9 @@ def main():
             if idle:
                 count += sum(n for _, n in idle)
                 print(f"Idle-gap fillers: {sum(n for _, n in idle)} blocks on {len(idle)} channel(s)")
+        nm = add_next_match_blocks(tv)
+        if nm:
+            print(f"Next Match blocks: {sum(n for _, n in nm)} on {len(nm)} channel(s)")
     if not suffix:
         add_alternatives(tv)
     out_path = unique_path(args.out) if args.unique else args.out
