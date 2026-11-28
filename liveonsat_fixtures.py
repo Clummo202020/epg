@@ -24,7 +24,11 @@ from zoneinfo import ZoneInfo
 OUT = "liveonsat_fixtures.json"
 BASE = "https://liveonsat.com/"
 PAGES = {"Rugby Union": "x-rugby-union.php", "Rugby League": "x-rugby-league.php", "Aussie Rules": "x-aussie-rules.php",
-         "Boxing / Fighting": "x-boxing-mma.php"}
+         "Boxing / Fighting": "x-boxing-mma.php",
+         # 28 Nov 2026 (user: every live event): LiveOnSat's other sport pages that exist (the probe found these; cricket, tennis, golf,
+         # American football, baseball and a plain basketball / ice hockey page 404). Same layout as the rugby page. Some are empty out of season.
+         "International Basketball": "x-international-basketball.php", "International Ice Hockey": "x-international-icehockey.php",
+         "Handball": "x-olympic-handball.php", "Volleyball": "x-volleyball.php", "GAA": "x-gaa.php"}
 FOOTBALL_DAYS_BACK, FOOTBALL_DAYS_AHEAD = 0, 6      # football reference: one request per day of liveonsat.com's all-football "2day.php"
 
 
@@ -281,6 +285,222 @@ def read_pages(pages, old_fixtures, with_channels, now):
     return fixtures, info
 
 
+# ESPN US team sports (28 Nov 2026, user: every live event on every channel): SPORT_epg.py and USA_epg.py mark a listing live when it kicks off
+# with a real fixture. LiveOnSat has no page for American football, baseball, ice hockey or US basketball, so they come from ESPN's scoreboard (key-free,
+# one request per day and league - the same feed event_epg.py reads; a date RANGE gives HTTP 400 for these). Stored under "espn": {fetched, fixtures: [{comp,
+# a, b, start, alt: [[a short name, b short name], [a nickname, b nickname]]}]} - listings write "Duke vs UNC", "Cowboys at Packers" or the full names.
+ESPN_US = [("football/nfl", "NFL", ""), ("basketball/nba", "NBA", ""), ("hockey/nhl", "NHL", ""), ("baseball/mlb", "MLB", ""),
+           ("football/college-football", "NCAA Football", "&groups=80&limit=300"),
+           ("basketball/mens-college-basketball", "NCAA Men's Basketball", "&groups=50&limit=400"),
+           ("basketball/womens-college-basketball", "NCAA Women's Basketball", "&groups=50&limit=400"),
+           ("basketball/wnba", "WNBA", ""), ("hockey/mens-college-hockey", "NCAA Men's Hockey", "&limit=200")]
+ESPN_URL = "https://site.api.espn.com/apis/site/v2/sports/{}/scoreboard?dates={}"
+
+
+def espn_events_to_fixtures(events, comp):
+    out = []
+    for ev in events or []:
+        try:
+            ko = datetime.strptime(ev["date"][:16], "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc)
+            sides = [(c.get("team") or {}) for c in ev["competitions"][0]["competitors"]]
+            if len(sides) != 2:
+                continue
+            full = [t.get("displayName") or "" for t in sides]
+            short = [t.get("shortDisplayName") or "" for t in sides]
+            nick = [t.get("name") or "" for t in sides]
+        except (KeyError, IndexError, TypeError, ValueError):
+            continue
+        if not all(full) or "TBD" in full[0] + full[1]:
+            continue
+        out.append({"comp": comp, "a": full[0], "b": full[1], "start": ko.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "alt": [x for x in (short, nick) if all(x) and x != full]})
+    return out
+
+
+def read_espn(old, now):
+    from concurrent.futures import ThreadPoolExecutor
+    base = now.astimezone(ZoneInfo("America/New_York")).date()
+    days = [base + timedelta(days=n) for n in range(-1, 7)]
+    jobs = [(lg, label, extra, d) for lg, label, extra in ESPN_US for d in days]
+
+    def grab(job):
+        lg, label, extra, d = job
+        url = ESPN_URL.format(lg, d.strftime("%Y%m%d")) + extra
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                    return espn_events_to_fixtures(json.loads(r.read().decode("utf-8")).get("events"), label)
+            except Exception:
+                time.sleep(1.5 * (attempt + 1))
+        return None
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(grab, jobs))
+    ok = [r for r in results if r is not None]
+    rows, seen = [], set()
+    for r in ok:
+        for f in r:
+            k = (f["a"], f["b"], f["start"])
+            if k not in seen:
+                seen.add(k)
+                rows.append(f)
+    cutoff = (now - timedelta(hours=12)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rows = [f for f in rows if f["start"] >= cutoff]
+    print(f"  ESPN US sports: {len(ok)} of {len(jobs)} requests read, {len(rows)} fixtures")
+    if not ok:
+        return old if old.get("fixtures") else {"fetched": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fixtures": []}
+    rows.sort(key=lambda f: f["start"])
+    return {"fetched": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fixtures": rows}
+
+
+# Cricket (28 Nov 2026, user: a multi-day match restarts at the SAME time each day): ESPN's cricket header lists every match with its real start. A Test /
+# first-class match is stored with `days` = how many days it can run, and SPORT_epg.py / USA_epg.py expand it to one kick-off per day at that clock time.
+CRICKET_URL = "https://site.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket&region=gb&tz=Europe/London"
+CRICKET_MULTI = re.compile(r"(?i)\b(test|first[- ]class|championship|shield|ranji|quaid|four[- ]day|4[- ]?day|3[- ]?day|2[- ]?day|sheffield|plunket|tour of|ashes)\b")   # a bilateral tour may be Tests: the same two teams at the same clock time on a later day is the next match or the next day
+
+
+def cricket_days(text):
+    m = re.search(r"(?i)\b(\d)[- ]?day\b", text)
+    if m:
+        return max(1, min(5, int(m.group(1))))
+    return 5 if CRICKET_MULTI.search(text) else 1
+
+
+def cricket_from_header(data):
+    out = []
+    for sp in (data or {}).get("sports") or []:
+        for lg in sp.get("leagues") or []:
+            comp = lg.get("name") or ""
+            for e in lg.get("events") or []:
+                name = e.get("name") or ""
+                m = re.match(r"^(.{2,70}?) v (.{2,70})$", name)
+                try:
+                    ko = datetime.strptime((e.get("date") or "")[:16], "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc)
+                except ValueError:
+                    continue
+                if m:
+                    out.append({"comp": comp, "a": m.group(1).strip(), "b": m.group(2).strip(), "start": ko.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                                "days": cricket_days(f"{comp} {name}")})
+    return out
+
+
+def read_cricket(old, now):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(CRICKET_URL, headers=UA), timeout=60) as r:
+            rows = cricket_from_header(json.loads(r.read().decode("utf-8")))
+    except Exception as e:
+        print(f"  ESPN cricket: not read ({type(e).__name__}: {e}) - previous list kept")
+        return old if old.get("fixtures") else {"fixtures": []}
+    merged = {(f["a"], f["b"], f["start"]): f for f in (old.get("fixtures") or [])}      # a match leaves the header when it ends: keep it for its days
+    merged.update({(f["a"], f["b"], f["start"]): f for f in rows})
+    cutoff = (now - timedelta(days=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = sorted((f for f in merged.values() if f["start"] >= cutoff), key=lambda f: f["start"])
+    print(f"  ESPN cricket: {len(rows)} matches read, {len(out)} kept ({sum(1 for f in out if f.get('days', 1) > 1)} multi-day)")
+    return {"fetched": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fixtures": out}
+
+
+# MMA (28 Nov 2026, user: espn.co.uk/mma/schedule): ESPN's UFC and PFL events with one start time per EVENT ("UFC 335: Oliveira vs. Lopes", 12 Dec 22:00 UK).
+# Channels list the whole show (early prelims to the main event), so SPORT_epg.py / USA_epg.py match these on a wider window around the start.
+ESPN_MMA = [("mma/ufc", "UFC"), ("mma/pfl", "PFL")]
+
+
+def mma_from_events(events, comp):
+    out = []
+    for ev in events or []:
+        name = ev.get("name") or ""
+        m = re.match(r"^(?:.*:\s*)?(.{2,40}?)\s+vs\.?\s+(.{2,40})$", name)
+        try:
+            ko = datetime.strptime((ev.get("date") or "")[:16], "%Y-%m-%dT%H:%M").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if m:
+            out.append({"comp": comp, "name": name, "a": m.group(1).strip(), "b": m.group(2).strip(), "start": ko.strftime("%Y-%m-%dT%H:%M:%SZ")})
+    return out
+
+
+def read_mma(old, now):
+    rng = f"{now:%Y%m%d}-{(now + timedelta(days=21)):%Y%m%d}"
+    rows, ok = [], 0
+    for slug, label in ESPN_MMA:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"https://site.api.espn.com/apis/site/v2/sports/{slug}/scoreboard?dates={rng}", headers=UA), timeout=60) as r:
+                evs = json.loads(r.read().decode("utf-8")).get("events")
+            rows += mma_from_events(evs, label)
+            ok += 1
+        except Exception as e:
+            print(f"  ESPN {slug}: not read ({type(e).__name__}: {e})")
+    cutoff = (now - timedelta(hours=12)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    kept = {(f["a"], f["b"], f["start"]): f for f in (old.get("fixtures") or []) if f["start"] >= cutoff}
+    kept.update({(f["a"], f["b"], f["start"]): f for f in rows})
+    out = sorted(kept.values(), key=lambda f: f["start"])
+    print(f"  ESPN MMA: {len(rows)} events read ({ok} of {len(ESPN_MMA)} feeds), {len(out)} kept")
+    return {"fetched": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fixtures": out}
+
+
+# WheresTheMatch (28 Nov 2026, user: darts and everything else - the probe showed per-session start times with channels for 20+ sports). One page per sport,
+# "live-<sport>-on-tv/". Every row: <span class="fixture"><strong>NAME</strong>, <span class="event-text">STAGE - VENUE</span>, <time class="sr-only"
+# datetime="2026-11-28T18:00:00Z"> (the page's own clock: GMT in winter, BST in summer - read as London time, so both are right), the competition and the channels.
+# Rows with two sides ("A v B", "A vs B": football-style games, fights, cricket, NBA ...) are stored with a / b; rows without ("Snooker UK Championship",
+# "MotoGP Grand Prix of Valencia") as an event name. Football is left to LiveOnSat; horse racing is skipped (generic names).
+WTM_BASE = "https://www.wheresthematch.com/live-{}-on-tv/"
+WTM_SPORTS = ["darts", "snooker", "tennis", "golf", "motogp", "motorsport", "boxing", "ufc", "cricket", "rugby-union", "cycling", "athletics", "basketball",
+              "american-football", "ice-hockey", "pool", "badminton", "winter-sports", "gaa", "wwe", "swimming", "squash", "bowls"]
+WTM_WIDE = {"boxing", "ufc"}                       # the channel's block starts hours before the main card
+_WTM_SIDES = re.compile(r"([^-]{2,45}?)\s+(?:v|vs\.?)\s+([^-]{2,45}?)(?:\s+-\s+|$)")
+
+
+def _wtm_text(x):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x or ""))).strip()
+
+
+def wtm_rows(body, sport):
+    out = []
+    for row in re.findall(r"<tr\b.*?</tr>", body, re.S | re.I):
+        dt = re.search(r'<time class="sr-only" datetime="([^"]+)"', row)
+        nm = re.search(r'<span class="fixture">.*?<strong[^>]*>(.*?)</strong>', row, re.S)
+        if not dt or not nm:
+            continue
+        ch = re.search(r'<td class="channel-details">(.*?)</td>', row, re.S)
+        if ch and re.search(r"(?i)not televised", ch.group(1)):
+            continue
+        try:
+            local = datetime.strptime(dt.group(1)[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=ZoneInfo("Europe/London"))   # the clock, not the Z
+        except ValueError:
+            continue
+        name = _wtm_text(nm.group(1))
+        st = re.search(r'<span class="event-text">(.*?)</span>', row, re.S)
+        stage = _wtm_text(st.group(1)) if st else ""
+        comp = re.search(r'<td class="competition-name">.*?<span>(.*?)</span>', row, re.S)
+        rec = {"sport": sport, "name": name, "stage": stage, "comp": _wtm_text(comp.group(1)) if comp else "",
+               "start": local.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        side = _WTM_SIDES.search(name) or _WTM_SIDES.search(stage)
+        if side:
+            rec["a"], rec["b"] = side.group(1).strip(), side.group(2).strip()
+            if sport in WTM_WIDE:
+                rec["wide"] = True
+        out.append(rec)
+    return out
+
+
+def read_wtm(old, now):
+    rows, ok = [], 0
+    for sport in WTM_SPORTS:
+        time.sleep(3)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(WTM_BASE.format(sport), headers=UA), timeout=60) as r:
+                got = wtm_rows(r.read().decode("utf-8", "replace"), sport)
+            rows += got
+            ok += 1
+        except Exception as e:
+            print(f"  WheresTheMatch {sport}: not read ({type(e).__name__}: {e})")
+    cutoff = (now - timedelta(hours=12)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    kept = {(f["sport"], f["name"], f["stage"], f["start"]): f for f in (old.get("fixtures") or []) if f["start"] >= cutoff}
+    kept.update({(f["sport"], f["name"], f["stage"], f["start"]): f for f in rows})
+    out = sorted(kept.values(), key=lambda f: f["start"])
+    print(f"  WheresTheMatch: {ok} of {len(WTM_SPORTS)} sport pages read, {len(rows)} rows ({sum(1 for f in rows if 'a' in f)} with two sides), {len(out)} kept")
+    return {"fetched": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "fixtures": out}
+
+
 # Prime Video and BBC / ITV fixtures (13 Nov 2026, user): event_epg.py adds "This match is also live on Amazon Prime Video / ITV1 ..." to event
 # streams. It runs every 30 minutes, so it must not fetch the listing sites itself - this job (4 runs a day) fetches them once and stores
 # the rows under the "tv" key of liveonsat_fixtures.json: "prime" = the Champions League / Nations League fixtures on Amazon Prime Video (UK,
@@ -352,6 +572,26 @@ def main():
             "football": {"fetched": stamp, "pages": fpages, "fixtures": football},
             "lstv_cache": lstv_cache, "lstv_status": lstv_status,
             "tv": read_tv(old.get("tv") or {}, stamp)}
+    try:
+        data["wtm"] = read_wtm(old.get("wtm") or {}, now)
+    except Exception as e:
+        print(f"  WheresTheMatch step failed ({type(e).__name__}: {e}) - previous list kept")
+        data["wtm"] = old.get("wtm") or {"fixtures": []}
+    try:
+        data["mma"] = read_mma(old.get("mma") or {}, now)
+    except Exception as e:
+        print(f"  ESPN MMA step failed ({type(e).__name__}: {e}) - previous list kept")
+        data["mma"] = old.get("mma") or {"fixtures": []}
+    try:
+        data["cricket"] = read_cricket(old.get("cricket") or {}, now)
+    except Exception as e:
+        print(f"  ESPN cricket step failed ({type(e).__name__}: {e}) - previous list kept")
+        data["cricket"] = old.get("cricket") or {"fixtures": []}
+    try:
+        data["espn"] = read_espn(old.get("espn") or {}, now)
+    except Exception as e:                  # never lose the file over this
+        print(f"  ESPN US sports step failed ({type(e).__name__}: {e}) - previous list kept")
+        data["espn"] = old.get("espn") or {"fixtures": []}
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, separators=(",", ":"))
     print(f"  wrote {OUT}: {len(fixtures)} rugby / fighting fixtures and {len(football)} football fixtures")

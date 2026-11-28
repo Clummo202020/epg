@@ -796,16 +796,37 @@ def load_all_fixtures():
         tv = data.get("tv") or {}
         rows += [{"a": x.get("home"), "b": x.get("away"), "start": x.get("start")}
                  for k in ("prime", "fta") for x in (tv.get(k) or []) if isinstance(x, dict)]
+        for x in (data.get("mma") or {}).get("fixtures") or []:       # UFC / PFL events (28 Nov 2026): one start time per event, matched on a wider window
+            rows.append({"a": x.get("a"), "b": x.get("b"), "start": x.get("start"), "wide": True})
+        for x in (data.get("espn") or {}).get("fixtures") or []:      # ESPN US team sports (28 Nov 2026): full names, then short names / nicknames
+            rows.append(x)
+            rows += [{"a": alt[0], "b": alt[1], "start": x.get("start")} for alt in x.get("alt") or [] if len(alt) == 2]
+        for x in (data.get("cricket") or {}).get("fixtures") or []:   # cricket (28 Nov 2026): a multi-day match restarts at the same time each day
+            try:
+                day1 = datetime.strptime(x["start"], "%Y-%m-%dT%H:%M:%SZ")
+            except (KeyError, ValueError, TypeError):
+                continue
+            for d in range(int(x.get("days") or 1)):
+                rows.append({"a": x.get("a"), "b": x.get("b"), "start": (day1 + timedelta(days=d)).strftime("%Y-%m-%dT%H:%M:%SZ")})
         for fx in rows:
             try:
                 ko = datetime.strptime(fx["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
             except (KeyError, ValueError, TypeError):
                 continue
             if fx.get("a") and fx.get("b"):
-                _ALL_FIXTURES.append((ko, fx["a"], fx["b"]))
+                _ALL_FIXTURES.append((ko, fx["a"], fx["b"], bool(fx.get("wide"))))
     except Exception as err:                        # never lose the guide over this
         print(f"  NOTE: fixtures list not available for the live check ({err})")
     return _ALL_FIXTURES
+
+
+def _fixture_in_window(ko, wide, start, stop):
+    """A real fixture's kick-off against a listing: football and the like from 2 minutes before the listing to 30 after it, with the listing running
+    60 minutes into the match; MMA events (one start time per event, the channel shows early prelims to main event) from 4 hours before to 6 after,
+    on a listing of 90 minutes or more."""
+    if wide:
+        return start - timedelta(hours=4) <= ko <= start + timedelta(hours=6) and stop >= ko and (stop - start).total_seconds() >= 90 * 60
+    return start - timedelta(minutes=2) <= ko <= start + timedelta(minutes=30) and stop >= ko + timedelta(minutes=60)
 
 
 def live_from_fixtures(guide):
@@ -814,10 +835,10 @@ def live_from_fixtures(guide):
     the listing starts to 30 minutes after it, and the listing runs at least 60 minutes into the match. Studio / highlights / preview /
     repeat wording rules it out. Football, rugby and boxing: the sports the fixtures list covers."""
     fx = []
-    for ko, a, b in load_all_fixtures():
+    for ko, a, b, wide in load_all_fixtures():
         ka, kb = _pl_team_key(a), _pl_team_key(b)
         if ka and kb and ka != kb:
-            fx.append((ko, ka, kb))
+            fx.append((ko, ka, kb, wide))
     if not fx:
         return
     n = 0
@@ -828,9 +849,7 @@ def live_from_fixtures(guide):
                 continue
             if not any(c.lower().startswith("sports") for c in p["cats"]):
                 continue
-            near = [(ko, ka, kb) for ko, ka, kb in fx
-                    if p["start"] - timedelta(minutes=2) <= ko <= p["start"] + timedelta(minutes=30)
-                    and p["stop"] >= ko + timedelta(minutes=60)]
+            near = [(ko, ka, kb) for ko, ka, kb, wide in fx if _fixture_in_window(ko, wide, p["start"], p["stop"])]
             if not near:
                 continue
             text = f"{p['title']} {p['sub'] or ''}"

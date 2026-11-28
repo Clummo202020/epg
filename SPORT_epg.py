@@ -7956,6 +7956,16 @@ def _pl_team_key(t):
     return frozenset(w)
 
 
+_EVENT_FIXTURES = []
+_EV_STOP = {"the", "of", "and", "at", "in", "on", "live", "2026", "2027"}
+
+
+def _ev_words(text):
+    """words of a title for the event match (accents off, plurals off): "WDF World Darts Championships" -> {wdf, world, dart, championship}"""
+    text = "".join(c for c in unicodedata.normalize("NFKD", text or "") if not unicodedata.combining(c)).lower()
+    return {w[:-1] if len(w) > 3 and w.endswith("s") else w for w in re.findall(r"[a-z0-9]+", text)}
+
+
 _ALL_FIXTURES = None
 
 
@@ -7964,7 +7974,8 @@ def load_all_fixtures():
     global _ALL_FIXTURES
     if _ALL_FIXTURES is not None:
         return _ALL_FIXTURES
-    out = [(ko, a, b) for ko, comp, a, b in load_code_fixtures()]
+    out = [(ko, a, b, False) for ko, comp, a, b in load_code_fixtures()]
+    _EVENT_FIXTURES.clear()
     try:
         if os.path.exists(LIVEONSAT_FIXTURES):
             with open(LIVEONSAT_FIXTURES, encoding="utf-8") as f:
@@ -7977,17 +7988,49 @@ def load_all_fixtures():
         tv = data.get("tv") or {}
         rows += [{"a": x.get("home"), "b": x.get("away"), "start": x.get("start")}
                  for k in ("prime", "fta") for x in (tv.get(k) or []) if isinstance(x, dict)]
+        for x in (data.get("wtm") or {}).get("fixtures") or []:       # WheresTheMatch (28 Nov 2026): sessions with a start time, per sport
+            if x.get("a") and x.get("b"):
+                rows.append({"a": x["a"], "b": x["b"], "start": x.get("start"), "wide": bool(x.get("wide"))})
+            else:
+                words = _ev_words(x.get("name") or "") - _EV_STOP
+                try:
+                    ko = datetime.strptime(x["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                except (KeyError, ValueError, TypeError):
+                    continue
+                if len(words) >= 2:
+                    _EVENT_FIXTURES.append((ko, frozenset(words)))
+        for x in (data.get("mma") or {}).get("fixtures") or []:       # UFC / PFL events (28 Nov 2026): one start time per event, matched on a wider window
+            rows.append({"a": x.get("a"), "b": x.get("b"), "start": x.get("start"), "wide": True})
+        for x in (data.get("espn") or {}).get("fixtures") or []:      # ESPN US team sports (28 Nov 2026): full names, then short names / nicknames
+            rows.append(x)
+            rows += [{"a": alt[0], "b": alt[1], "start": x.get("start")} for alt in x.get("alt") or [] if len(alt) == 2]
+        for x in (data.get("cricket") or {}).get("fixtures") or []:   # cricket (28 Nov 2026): a multi-day match restarts at the same time each day
+            try:
+                day1 = datetime.strptime(x["start"], "%Y-%m-%dT%H:%M:%SZ")
+            except (KeyError, ValueError, TypeError):
+                continue
+            for d in range(int(x.get("days") or 1)):
+                rows.append({"a": x.get("a"), "b": x.get("b"), "start": (day1 + timedelta(days=d)).strftime("%Y-%m-%dT%H:%M:%SZ")})
         for fx in rows:
             try:
                 ko = datetime.strptime(fx["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
             except (KeyError, ValueError, TypeError):
                 continue
             if fx.get("a") and fx.get("b"):
-                out.append((ko, fx["a"], fx["b"]))
+                out.append((ko, fx["a"], fx["b"], bool(fx.get("wide"))))
     except Exception as err:
         print(f"  NOTE: LiveOnSat fixtures (rugby, boxing, TV lists) not available ({err})")
     _ALL_FIXTURES = out
     return out
+
+
+def _fixture_in_window(ko, wide, start, stop):
+    """A real fixture's kick-off against a listing: football and the like from 2 minutes before the listing to 30 after it, with the listing running
+    60 minutes into the match; MMA events (one start time per event, the channel shows early prelims to main event) from 4 hours before to 6 after,
+    on a listing of 90 minutes or more."""
+    if wide:
+        return start - timedelta(hours=4) <= ko <= start + timedelta(hours=6) and stop >= ko and (stop - start).total_seconds() >= 90 * 60
+    return start - timedelta(minutes=2) <= ko <= start + timedelta(minutes=30) and stop >= ko + timedelta(minutes=60)
 
 
 def live_from_fixtures_all(records):
@@ -7996,11 +8039,12 @@ def live_from_fixtures_all(records):
     2 minutes before the listing starts to 30 minutes after it, and the listing runs at least 60 minutes into the match. Studio, highlights,
     preview and repeat wording rules it out. Football, rugby and boxing only: those are the sports the fixtures list covers."""
     fx = []
-    for ko, a, b in load_all_fixtures():
+    for ko, a, b, wide in load_all_fixtures():
         ka, kb = _pl_team_key(a), _pl_team_key(b)
         if ka and kb and ka != kb:
-            fx.append((ko, ka, kb))
-    if not fx:
+            fx.append((ko, ka, kb, wide))
+    evs = list(_EVENT_FIXTURES)           # events with no sides: "Snooker UK Championship" at 13:00
+    if not fx and not evs:
         return
     n = 0
     seen = {}
@@ -8008,16 +8052,15 @@ def live_from_fixtures_all(records):
         for ev in rec["events"]:
             if ev.get("live") or ev.get("never_live") or (ev["stop"] - ev["start"]).total_seconds() < 60 * 60:
                 continue
-            near = [(ko, ka, kb) for ko, ka, kb in fx
-                    if ev["start"] - timedelta(minutes=2) <= ko <= ev["start"] + timedelta(minutes=30)
-                    and ev["stop"] >= ko + timedelta(minutes=60)]
-            if not near:
+            near = [(ko, ka, kb) for ko, ka, kb, wide in fx if _fixture_in_window(ko, wide, ev["start"], ev["stop"])]
+            near_ev = [w for ko, w in evs if _fixture_in_window(ko, False, ev["start"], ev["stop"])]
+            if not near and not near_ev:
                 continue
             text = f"{ev.get('title') or ''} {ev.get('sub') or ''}"
             if NOT_LIVE_WORDS.search(text) or STUDIO_RE.search(text) or re.match(r"(?i)\s*(repeat|replay|highlights)", ev.get("desc") or ""):
                 continue
             words = _pl_team_key(text)
-            if any(ka <= words and kb <= words for ko, ka, kb in near):
+            if any(ka <= words and kb <= words for ko, ka, kb in near) or (near_ev and any(w <= _ev_words(text) for w in near_ev)):
                 ev["live"] = True
                 n += 1
                 seen[rec.get("id", "")] = seen.get(rec.get("id", ""), 0) + 1
