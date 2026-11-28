@@ -8637,8 +8637,8 @@ def parse_premier_ireland(page, today):
     """{our id: [{start, title, league, team, live}]} - UK/Irish clock times (the same offset)"""
     out = {cid: [] for cid in PREMIER_IE_ALT.values()}
     seen = {cid: 0 for cid in out}
-    for wrap in re.split(r'<div class="schedule_list_wrap"[^>]*>', page)[1:]:
-        items = re.split(r'<div class="schedule_list_item\b[^"]*"[^>]*>', wrap)[1:]
+    for wrap in re.split(r"""<div class=["']schedule_list_wrap["'][^>]*>""", page)[1:]:
+        items = re.split(r"""<div class=["']schedule_list_item\b[^"']*["'][^>]*>""", wrap)[1:]
         cid = None
         for it in items:
             m = re.search(r'alt="(PS (?:One|Two))"', it)
@@ -8655,7 +8655,7 @@ def parse_premier_ireland(page, today):
         day = datetime(base.year, base.month, base.day, tzinfo=LONDON)
         prev = -1
         for it in items:
-            tm = re.search(r'<div class="schedule_time"><span>\s*(\d{1,2}):(\d{2})\s*([ap]m)', it, re.I)
+            tm = re.search(r"""<div class=["']schedule_time["']><span>\s*(\d{1,2}):(\d{2})\s*([ap]m)""", it, re.I)
             if not tm:
                 continue
             h, mi = int(tm.group(1)) % 12 + (12 if tm.group(3).lower() == "pm" else 0), int(tm.group(2))
@@ -8663,7 +8663,7 @@ def parse_premier_ireland(page, today):
                 day += timedelta(days=1)                                  # past midnight
             prev = h * 60 + mi
             g = lambda cls: re.sub(r"\s+", " ", html.unescape(re.sub(
-                r"<[^>]+>", " ", (re.search(r'class="%s[^"]*"[^>]*>(.*?)</(?:h3|span|div)>' % cls, it, re.S) or [0, ""])[1]))).strip()
+                r"<[^>]+>", " ", (re.search(r"""class=["']%s["'][^>]*>(.*?)</(?:h3|span|div)>""" % cls, it, re.S) or [0, ""])[1]))).strip()
             league, team = g("schedule_ttl"), g("schedule_team")
             live = bool(re.match(r"(?i)live\s*:", team))
             team = re.sub(r"(?i)^live\s*:\s*", "", team)
