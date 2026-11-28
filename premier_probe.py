@@ -1,37 +1,33 @@
-"""One-off check (28 Nov 2026, third round): Premier Sports UK page comes back with empty day containers. Writes nothing. Delete after use."""
+"""One-off check (28 Nov 2026): is there a Cytavision Premier League channel in Cyta's own guide, and what is on it today? Writes nothing. Delete after use."""
 import re
+from datetime import datetime, timedelta
 import SPORT_epg as S
 
-flat = lambda t, n: re.sub(r"\s+", " ", t[:n]).strip()
-URL = S.PREMIER_URL
-UA = S.HEADERS["User-Agent"]
-variants = {
-    "plain": {"User-Agent": UA, "Accept": "text/html"},
-    "en-GB": {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml", "Accept-Language": "en-GB,en;q=0.9"},
-    "en-GB + UK address": {"User-Agent": UA, "Accept": "text/html", "Accept-Language": "en-GB,en;q=0.9",
-                           "X-Forwarded-For": "81.2.69.142", "CF-IPCountry": "GB", "Cookie": "region=gb"},
-}
-pages = {}
-for name, h in variants.items():
-    p = S.fetch(URL, headers=h, retries=1, label="probe " + name)
-    pages[name] = p
-    if not p:
-        print(f"\n== {name}: no page")
+data = S.cyta_json("fetchChannels", {"language": 0})
+chans = (data.get("channels") if isinstance(data, dict) else None) or []
+print(f"Cyta channel list: {len(chans)} channels")
+hit = {}
+for c in chans:
+    if not isinstance(c, dict):
         continue
-    days = S.PREMIER_DAY_RE.findall(p)
-    print(f"\n== {name}: {len(p)} chars; day blocks {len(days)}; first day body {len(days[0][3]) if days else 0} chars; program-box {p.count('program-box')}; channel {p.count('class=\"channel\"')}")
-
-p = pages["plain"]
-if p:
-    i = p.find("all-channels-container")
-    j = p.rfind("all-channels-container")
-    print("\n== after the last day container:", flat(p[j:j + 3500], 3500))
-    print("\n== all inline scripts (first 700 chars each):")
-    for m in re.findall(r"<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>", p, re.S):
-        print("  -", flat(m, 700))
-    print("\n== lines mentioning region / regionId / geo:")
-    for m in re.finditer(r"(?i)region|geo|country|channel_id|channels?\s*=", p):
-        print("  ", flat(p[max(0, m.start() - 80):m.start() + 160], 240))
-        break
-    print("\n== the channel tabs / headings near the top of the guide:", flat(p[max(0, i - 3500):i], 3500))
+    name = re.sub(r"\s+", " ", str(c.get("name") or c.get("title") or "")).strip()
+    cid = c.get("id") or c.get("channelId")
+    if re.search(r"(?i)sport|premier|league|goal|pl\b|football|soccer", name):
+        print(f"  id {cid}: {name!r}")
+    if re.search(r"(?i)premier|league|goal|\bpl\b", name):
+        hit[str(cid)] = name
+print("matching premier/league/goal:", hit)
+day = datetime.now(S.NICOSIA)
+frm = datetime(day.year, day.month, day.day, tzinfo=S.NICOSIA)
+for cid, name in list(hit.items())[:4]:
+    got = S.cyta_json("fetchEpg", {"startTimeEpoch": int(frm.timestamp() * 1000), "endTimeEpoch": int((frm + timedelta(days=1)).timestamp() * 1000),
+                                   "language": 0, "channelIds": cid}) or {}
+    n = 0
+    print(f"\n== {name} (today)")
+    for ch in (got.get("channelEpgs") if isinstance(got, dict) else None) or []:
+        for pr in ch.get("epgPlayables") or []:
+            n += 1
+            if n <= 40:
+                print("  ", S.tataplay_time(pr.get("startTime") or pr.get("start")).astimezone(S.LONDON).strftime("%H:%M"), "|", pr.get("name") or pr.get("title"))
+    print(f"  {n} programmes")
 print("\nProbe done.")
