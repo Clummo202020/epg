@@ -25,10 +25,9 @@ OUT = "liveonsat_fixtures.json"
 BASE = "https://liveonsat.com/"
 PAGES = {"Rugby Union": "x-rugby-union.php", "Rugby League": "x-rugby-league.php", "Aussie Rules": "x-aussie-rules.php",
          "Boxing / Fighting": "x-boxing-mma.php",
-         # 28 Nov 2026 (user: every live event): LiveOnSat's other sport pages that exist (the probe found these; cricket, tennis, golf,
-         # American football, baseball and a plain basketball / ice hockey page 404). Same layout as the rugby page. Some are empty out of season.
-         "International Basketball": "x-international-basketball.php", "International Ice Hockey": "x-international-icehockey.php",
-         "Handball": "x-olympic-handball.php", "Volleyball": "x-volleyball.php", "GAA": "x-gaa.php"}
+         # 28 Nov 2026 (user: every live event): the one extra LiveOnSat page that carries listings. Ice hockey, handball, volleyball and GAA
+         # addresses return an empty football page (taken out); those sports come from WheresTheMatch and ESPN.
+         "International Basketball": "x-international-basketball.php"}
 FOOTBALL_DAYS_BACK, FOOTBALL_DAYS_AHEAD = 0, 6      # football reference: one request per day of liveonsat.com's all-football "2day.php"
 
 
