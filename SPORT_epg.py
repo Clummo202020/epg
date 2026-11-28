@@ -3375,6 +3375,8 @@ def fetch_cyprus(days, keywords, details=True, debug=False):
         cid = c.get("id") or c.get("channelId")
         name = re.sub(r"\s+", " ", str(c.get("name") or c.get("title") or "")).strip()
         name = re.sub(r"\s*\b(HD|UHD)\b", "", name).strip() or name      # 'Cytavision Sports 1 HD' -> '... 1'
+        if name.lower() == "premier league":
+            name = "Cytavision Sports Premier League"     # 28 Nov 2026 (user): Cyta now lists it as plain "Premier League" (id CY.CytavisionSportsPremierLeague)
         if "real time" in name.lower() or "realtime" in name.lower():
             continue                      # 19 Nov 2026 (user): never the Cytavision Real Time channels - we don't have them
         if cid is not None and name and any(all(w in name.lower() for w in k) for k in kws):
@@ -8706,6 +8708,65 @@ ASTRO_IDLE_SUB = "No live match scheduled at this time."
 ASTRO_IDLE_DESC = "{name}: no live match scheduled at this time. Check back later."
 
 
+def cyta_goal_rush(ev, rest):
+    """28 Nov 2026 (user): where two or more Premier League matches kick off together (Saturday 3pm, Sunday 2pm ...) the channel is
+    treated as Goal Rush, worded like the Goal Rush channel: title "Goal Rush", secondary title "Main game: A vs B (MW12)", description naming
+    the other matches. The main game is the one Now's Premier League TV names. Returns the fields to set, or None (single-match slot)."""
+    parts = re.split(r"(?i)\s+vs?\.?\s+", rest)
+    if len(parts) != 2:
+        return None
+    fix = lambda v: pl_full(v.replace("Brighton H.A.", "Brighton"))
+    main = " vs ".join(fix(" ".join(w.capitalize() if w.isupper() else w for w in p.split())) for p in parts)
+    same = [(a, b, comp) for ko, comp, a, b in load_code_fixtures()
+            if comp.startswith("English Premier League") and abs((ko - ev["start"]).total_seconds()) <= 600]
+    if len(same) < 2:                                   # GOAL_RUSH_MIN in the football guide
+        return None
+    low = main.lower()
+    others = sorted(f"{fix(a)} vs {fix(b)}" for a, b, _ in same
+                    if fix(a).lower() not in low and fix(b).lower() not in low)
+    wk = re.search(r"Week (\d+)", same[0][2])
+    mw = f" (MW{wk.group(1)})" if wk else ""
+    desc = f"Goal Rush. Main game: {main}"
+    desc += (f", with updates and goal flashes from {', '.join(others[:-1]) + ' and ' + others[-1] if len(others) > 1 else others[0]}." if others else ".")
+    return {"title": "Goal Rush", "sub": f"Main game: {main}{mw}", "desc": desc, "live": True}
+
+
+
+CYTA_PL_LIVE_RE = re.compile(r"(?i)^\s*(?:live\s*[:\-]?\s*)?premier league live\s*$")
+
+
+def cyta_pl_live(records):
+    """Cytavision Sports Premier League (Cyta's plain "Premier League" channel, 28 Nov 2026, user: make it like Now Sports Premier League TV).
+    Cyta shows one long "PREMIER LEAGUE LIVE" block per match day (14:00-20:00 on a Saturday). Now's Premier League TV carries the same
+    broadcast split into pre-show / each match / post-show, so where Now's entries cover that block they replace it; otherwise it stays."""
+    cy = next((r for r in records if r["id"] == "CY.CytavisionSportsPremierLeague"), None)
+    now = next((r for r in records if r["id"] == "HK.NowSportsPLTV"), None)
+    if not cy or not now:
+        return
+    out, done = [], 0
+    for ev in cy["events"]:
+        if CYTA_PL_LIVE_RE.match(ev.get("title") or ""):
+            span = (ev["stop"] - ev["start"]).total_seconds()
+            inside = [dict(x, start=max(x["start"], ev["start"]), stop=min(x["stop"], ev["stop"]))
+                      for x in now["events"] if x["start"] < ev["stop"] and x["stop"] > ev["start"]]
+            if inside and span > 0 and sum((x["stop"] - x["start"]).total_seconds() for x in inside) >= 0.9 * span:
+                for x in inside:                         # Now's "LIVE: PREMIER LEAGUE LIVE - A vs B" / "- Preview 1128b" -> this channel's own wording
+                    m = re.match(r"(?i)^\s*(?:live\s*:\s*)?premier league live\s*-\s*(.+?)\s*$", x.get("title") or "")
+                    if m:
+                        rest = re.sub(r"\s+\d{3,4}[a-z]?$", "", m.group(1))
+                        x["title"] = ("Premier League: " if re.search(r"(?i)\bvs?\.?\b", rest) else "Premier League Live: ") + rest
+                        gr = cyta_goal_rush(x, rest)
+                        if gr:
+                            x.update(gr)
+                out.extend(inside)
+                done += 1
+                continue
+        out.append(ev)
+    cy["events"] = sorted(out, key=lambda e: e["start"])
+    print(f"  Cytavision Sports Premier League: {done} live block(s) split into matches from Now's Premier League TV")
+
+
+
 def astro_idle_fill(records):
     now = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
     for cid, name in ASTRO_IDLE_CHANNELS.items():
@@ -10109,6 +10170,7 @@ def main():
                                 if ev.get("desc") and ev["desc"] not in TRANSLATIONS
                                 and rec["place"] not in ENGLISH_PLACES)
     astro_matchday(records)                         # Astro pop-up PL channels (28 Oct 2026)
+    cyta_pl_live(records)                           # Cytavision Sports Premier League: match-by-match like Now's PL TV (28 Nov 2026)
     hr_titles(records)                              # Croatian upper-case titles (26 Nov 2026)
     starz_football(records)                         # STARZPLAY Sports 1/2 football from FotMob (26 Nov 2026)
     rush_cricket_titles(records)                    # Rush Sports Test cricket (26 Nov 2026)
