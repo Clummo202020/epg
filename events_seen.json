@@ -44,11 +44,11 @@
   "seen": "2026-11-27T16:37:38+00:00"
  },
  "_timing": {
-  "updated": "2026-11-28T22:07:18Z",
+  "updated": "2026-11-28T22:37:17Z",
   "groups": {
    "AppleMLS": {
-    "n": 24,
-    "missed": 8,
+    "n": 22,
+    "missed": 10,
     "applied": true,
     "median": -5,
     "min": -35,
@@ -59,7 +59,7 @@
     "missed": 21,
     "applied": true,
     "median": -34,
-    "min": -192,
+    "min": -163,
     "max": 60
    },
    "ESPNPPV": {
