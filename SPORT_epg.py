@@ -7694,8 +7694,20 @@ def astro_matchday(records):
             local = when.astimezone(MYT)
             if (local.hour, local.minute) == (int(m["hh"]), int(m["mm"])) and (ko is None or when < ko):
                 ko = when
+        if not ko:                       # not in the football guide: the LiveOnSat fixtures list has the same match at the same Malaysian time (28 Nov 2026)
+            ka, kb = _pl_team_key(a), _pl_team_key(b)
+            for when, _comp, fa, fb in load_code_fixtures():
+                if when < first - timedelta(hours=3):
+                    continue
+                xa, xb = _pl_team_key(fa), _pl_team_key(fb)
+                same = lambda p_, q_: bool(p_) and bool(q_) and (p_ <= q_ or q_ <= p_)
+                if not ((same(ka, xa) and same(kb, xb)) or (same(ka, xb) and same(kb, xa))):
+                    continue
+                local = when.astimezone(MYT)
+                if (local.hour, local.minute) == (int(m["hh"]), int(m["mm"])) and (ko is None or when < ko):
+                    ko = when
         if not ko:
-            print(f"  Astro {rec['id']}: {a} vs {b} not in the football guide - placeholders kept (not live)")
+            print(f"  Astro {rec['id']}: {a} vs {b} not in the football guide or the fixtures list - placeholders kept (not live)")
             continue
         comp = m["comp"].strip()
         rnd = re.sub(r"\s+", " ", (m["round"] or "").strip())         # "Match Week 9"
@@ -7706,14 +7718,22 @@ def astro_matchday(records):
         live_to = ko + timedelta(minutes=ASTRO_MATCH_MINUTES)
         keep = [ev for ev in rec["events"] if not any(ev is h for h in holders)
                 and ((ev.get("stop") or ev["start"]) <= first or ev["start"] >= live_to)]
+        # Astro's own listing of the match (venue, team news) is kept if it is there, and only the "Coming up" block is added (28 Nov 2026)
+        own = next((ev for ev in rec["events"] if not any(ev is h for h in holders) and ev["start"] < live_to and (ev.get("stop") or ev["start"]) > live_from
+                    and _pl_team_key(a) <= _pl_team_key(f"{ev.get('title') or ''} {ev.get('sub') or ''}")
+                    and _pl_team_key(b) <= _pl_team_key(f"{ev.get('title') or ''} {ev.get('sub') or ''}")), None)
+        if own:
+            keep = [ev for ev in rec["events"] if not any(ev is h for h in holders) and not (ev["start"] < live_to and (ev.get("stop") or ev["start"]) > first and ev is not own)]
+            live_from = own["start"]
         new = []
         if first < live_from:
             new.append({"start": first, "stop": live_from, "title": f"{a} vs {b} ({when_txt})",
                         "sub": f"⏭ Coming up: {sub}", "live": False, "never_live": True, "no_lead": True,
                         "desc": f"Coming up on {rec['name']}: {a} vs {b}, {comp}"
                                 f"{', ' + rnd if rnd else ''}. Kick-off {when_txt} UK time."})
-        new.append({"start": live_from, "stop": live_to, "title": f"{a} vs {b}", "sub": sub, "live": True,
-                    "no_lead": True, "desc": f"{a} vs {b}, {comp}{', ' + rnd if rnd else ''}."})
+        if not own:
+            new.append({"start": live_from, "stop": live_to, "title": f"{a} vs {b}", "sub": sub, "live": True,
+                        "no_lead": True, "desc": f"{a} vs {b}, {comp}{', ' + rnd if rnd else ''}."})
         rec["events"] = sorted(keep + new, key=lambda ev: ev["start"])
         print(f"  Astro {rec['id']}: {a} vs {b} -> {uk:%a %d %b %H:%M} UK")
 
@@ -7957,6 +7977,19 @@ def _pl_team_key(t):
 
 
 _EVENT_FIXTURES = []
+# a listing that names another sport is not this event ("Tennis. Australian Open" is not the golf Australian Open)
+_SPORT_WORDS = {"darts": r"darts?", "snooker": r"snooker", "tennis": r"tennis", "golf": r"golf|pga|dp world tour|lpga", "cricket": r"cricket|test match",
+                "rugby-union": r"rugby", "boxing": r"boxing", "ufc": r"ufc|mma", "basketball": r"basketball|nba", "american-football": r"nfl|american football",
+                "ice-hockey": r"nhl|ice hockey", "cycling": r"cycling|tour de", "motogp": r"motogp|moto2|moto3", "motorsport": r"formula|f1|f2|f3|nascar|indycar|motorsport",
+                "athletics": r"athletics", "badminton": r"badminton", "pool": r"pool|billiards", "winter-sports": r"ski|biathlon|bobsleigh|luge|skating", "swimming": r"swimming",
+                "squash": r"squash", "bowls": r"bowls", "gaa": r"gaa|hurling|gaelic", "wwe": r"wwe|wrestling"}
+
+
+def _other_sport(text, sport):
+    for s, rx in _SPORT_WORDS.items():
+        if s != sport and re.search(rf"(?i)\b(?:{rx})\b", text):
+            return True
+    return False
 _EV_STOP = {"the", "of", "and", "at", "in", "on", "live", "2026", "2027"}
 
 
@@ -7998,7 +8031,7 @@ def load_all_fixtures():
                 except (KeyError, ValueError, TypeError):
                     continue
                 if len(words) >= 2:
-                    _EVENT_FIXTURES.append((ko, frozenset(words)))
+                    _EVENT_FIXTURES.append((ko, frozenset(words), x.get("sport") or ""))
         for x in (data.get("mma") or {}).get("fixtures") or []:       # UFC / PFL events (28 Nov 2026): one start time per event, matched on a wider window
             rows.append({"a": x.get("a"), "b": x.get("b"), "start": x.get("start"), "wide": True})
         for x in (data.get("espn") or {}).get("fixtures") or []:      # ESPN US team sports (28 Nov 2026): full names, then short names / nicknames
@@ -8056,14 +8089,14 @@ def live_from_fixtures_all(records):
             if not stop or ev.get("live") or ev.get("never_live") or (stop - ev["start"]).total_seconds() < 60 * 60:
                 continue
             near = [(ko, ka, kb) for ko, ka, kb, wide in fx if _fixture_in_window(ko, wide, ev["start"], stop)]
-            near_ev = [w for ko, w in evs if _fixture_in_window(ko, False, ev["start"], stop)]
+            near_ev = [(w, s) for ko, w, s in evs if _fixture_in_window(ko, False, ev["start"], stop)]
             if not near and not near_ev:
                 continue
             text = f"{ev.get('title') or ''} {ev.get('sub') or ''}"
             if NOT_LIVE_WORDS.search(text) or STUDIO_RE.search(text) or re.match(r"(?i)\s*(repeat|replay|highlights)", ev.get("desc") or ""):
                 continue
             words = _pl_team_key(text)
-            if any(ka <= words and kb <= words for ko, ka, kb in near) or (near_ev and any(w <= _ev_words(text) for w in near_ev)):
+            if any(ka <= words and kb <= words for ko, ka, kb in near) or (near_ev and any(w <= _ev_words(text) and not _other_sport(text, s) for w, s in near_ev)):
                 ev["live"] = True
                 n += 1
                 seen[rec.get("id", "")] = seen.get(rec.get("id", ""), 0) + 1
