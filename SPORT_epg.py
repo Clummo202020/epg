@@ -8049,11 +8049,14 @@ def live_from_fixtures_all(records):
     n = 0
     seen = {}
     for rec in records:
-        for ev in rec["events"]:
-            if ev.get("live") or ev.get("never_live") or (ev["stop"] - ev["start"]).total_seconds() < 60 * 60:
+        ordered = sorted((e for e in rec["events"] if e.get("start")), key=lambda e: e["start"])
+        for i, ev in enumerate(ordered):
+            # some sources give a start only: the listing then ends where the next one begins (the last one is left alone)
+            stop = ev.get("stop") or (ordered[i + 1]["start"] if i + 1 < len(ordered) else None)
+            if not stop or ev.get("live") or ev.get("never_live") or (stop - ev["start"]).total_seconds() < 60 * 60:
                 continue
-            near = [(ko, ka, kb) for ko, ka, kb, wide in fx if _fixture_in_window(ko, wide, ev["start"], ev["stop"])]
-            near_ev = [w for ko, w in evs if _fixture_in_window(ko, False, ev["start"], ev["stop"])]
+            near = [(ko, ka, kb) for ko, ka, kb, wide in fx if _fixture_in_window(ko, wide, ev["start"], stop)]
+            near_ev = [w for ko, w in evs if _fixture_in_window(ko, False, ev["start"], stop)]
             if not near and not near_ev:
                 continue
             text = f"{ev.get('title') or ''} {ev.get('sub') or ''}"
