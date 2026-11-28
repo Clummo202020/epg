@@ -3417,7 +3417,7 @@ def fetch_cyprus(days, keywords, details=True, debug=False):
                                    r"|\s*\(\s*[ΖZ]\s*\)", "", title, flags=re.I).strip() or title
                     genre = str(pr.get("programEvent") or pr.get("category") or pr.get("genre") or "").strip()
                     per[cid][start] = {"start": start, "stop": stop, "title": title,
-                                       "sub": genre if genre.lower() != title.lower() else "", "live": live,
+                                       "sub": genre if genre.lower() not in (title.lower(), "sports", "sport", "αθλητικά") else "", "live": live,
                                        "desc": pick_desc(pr, "description", "shortDescription", "synopsis"),
                                        "_id": pr.get("id")}
                     n += 1
@@ -3435,7 +3435,7 @@ def fetch_cyprus(days, keywords, details=True, debug=False):
                 for ev in evs.values():
                     desc, genre = found.get(str(ev.get("_id")), ("", ""))
                     ev["desc"] = ev["desc"] or desc
-                    if genre and not ev["sub"] and genre.lower() != ev["title"].lower():
+                    if genre and not ev["sub"] and genre.lower() not in (ev["title"].lower(), "sports", "sport", "αθλητικά"):   # (28 Nov 2026: a bare "Sports." lead on every description is noise)
                         ev["sub"] = genre
             print(f"  Cyta: {sum(1 for d, _ in found.values() if d)} of {len(todo)} have a description")
     out = {}
@@ -7635,7 +7635,7 @@ def add_programme(tv, cid, start, stop, title, sub, desc, live):
     if sub:
         ET.SubElement(p, "sub-title", {"lang": "en"}).text = sub
     if desc:
-        ET.SubElement(p, "desc", {"lang": "en"}).text = desc
+        ET.SubElement(p, "desc", {"lang": "en"}).text = re.sub(r"\s*\u00b6\s*", "\n\n", desc) if desc and "\u00b6" in desc else desc   # paragraph break (28 Nov 2026)
     ET.SubElement(p, "category", {"lang": "en"}).text = "Movies" if cid.startswith(SKY_CINEMA) else "Sports"
     if live:
         ET.SubElement(p, "category", {"lang": "en"}).text = "Live"
@@ -8609,6 +8609,15 @@ def premier_merge(sky, theirs_by_id, label, min_agree=0.5):
             ev["desc"] = sky_desc if len(sky_desc) >= len(ev.get("desc") or "") else ev.get("desc", "")
             if m and not ev.get("sub"):
                 ev["sub"] = m[0].get("sub") or ""
+            if m:
+                # 28 Nov 2026 (user: the Irish Saturday 3pm Premier League game is the most important item): the Irish page names that game
+                # just "Premier League" (no teams, no live flag) while Sky's listing has "LIVE: Premier League: Man United v Brentford" -
+                # keep Sky's more specific title and its live flag where the page's row has no match named
+                st = m[0].get("title") or ""
+                if ":" not in (ev.get("title") or "") and ":" in st:
+                    ev["title"], ev["sub"] = st, m[0].get("sub") or ev.get("sub") or ""
+                if m[0].get("live"):
+                    ev["live"] = True
             out.append(ev)
         sky[cid] = sorted(out, key=lambda e: e["start"])
         print(f"  Premier Sports {label}: {cid} {len(theirs)} programmes from the site ({agree} of {len(real)} agree with Sky)")
@@ -8708,7 +8717,21 @@ ASTRO_IDLE_SUB = "No live match scheduled at this time."
 ASTRO_IDLE_DESC = "{name}: no live match scheduled at this time. Check back later."
 
 
-def cyta_goal_rush(ev, rest):
+def cyta_also_live(slot_start, span_end, span_start=None):
+    """"Also live coverage from: A vs B (5:30pm)." - Premier League matches that kick off later than this slot but inside the same Cyta block"""
+    fix = lambda v: pl_full(v.replace("Brighton H.A.", "Brighton"))
+    later = sorted((ko, f"{fix(a)} vs {fix(b)}") for ko, comp, a, b in load_code_fixtures()
+                   if comp.startswith("English Premier League") and ko < span_end
+                   and (slot_start + timedelta(minutes=10) < ko or (span_start is not None and span_start - timedelta(minutes=30) <= ko < slot_start - timedelta(minutes=10))))
+    if not later:
+        return ""
+    def clock(ko):
+        l = ko.astimezone(LONDON)
+        return f"{l.hour % 12 or 12}{'' if l.minute == 0 else ':%02d' % l.minute}{'am' if l.hour < 12 else 'pm'}"
+    return "Also live coverage from: " + "; ".join(f"{t} (Kick off: {clock(ko)})" for ko, t in later) + "."
+
+
+def cyta_goal_rush(ev, rest, span_end=None, base=""):
     """28 Nov 2026 (user): where two or more Premier League matches kick off together (Saturday 3pm, Sunday 2pm ...) the channel is
     treated as Goal Rush, worded like the Goal Rush channel: title "Goal Rush", secondary title "Main game: A vs B (MW12)", description naming
     the other matches. The main game is the one Now's Premier League TV names. Returns the fields to set, or None (single-match slot)."""
@@ -8726,13 +8749,44 @@ def cyta_goal_rush(ev, rest):
                     if fix(a).lower() not in low and fix(b).lower() not in low)
     wk = re.search(r"Week (\d+)", same[0][2])
     mw = f" (MW{wk.group(1)})" if wk else ""
-    desc = f"Goal Rush. Main game: {main}"
-    desc += (f", with updates and goal flashes from {', '.join(others[:-1]) + ' and ' + others[-1] if len(others) > 1 else others[0]}." if others else ".")
+    if len(base) >= 80:                                  # the broadcast's own description of the day (28 Nov 2026, user: keep it)
+        desc = base.strip()
+    else:
+        desc = f"Goal Rush. Main game: {main}"
+        desc += (f", with updates and goal flashes from {', '.join(others[:-1]) + ' and ' + others[-1] if len(others) > 1 else others[0]}." if others else ".")
+    also = cyta_also_live(ev["start"], span_end) if span_end else ""
+    if also:
+        desc += " \u00b6 " + also
     return {"title": "Goal Rush", "sub": f"Main game: {main}{mw}", "desc": desc, "live": True}
 
 
 
-CYTA_PL_LIVE_RE = re.compile(r"(?i)^\s*(?:live\s*[:\-]?\s*)?premier league live\s*$")
+def cyta_long_goal_rush(ev):
+    """No per-match split available (Now's listing missing): the long block that holds a Goal Rush slot is worded as Goal Rush itself,
+    listing that slot's matches, then a separate paragraph for the later live matches in the block."""
+    fix = lambda v: pl_full(v.replace("Brighton H.A.", "Brighton"))
+    fx = sorted((ko, comp, f"{fix(a)} vs {fix(b)}") for ko, comp, a, b in load_code_fixtures()
+                if comp.startswith("English Premier League") and ev["start"] - timedelta(minutes=30) <= ko < ev["stop"])
+    slots = []
+    for ko, comp, t in fx:
+        if slots and (ko - slots[-1][0]).total_seconds() <= 600:
+            slots[-1][1].append(t)
+        else:
+            slots.append((ko, [t], comp))
+    big = [x for x in slots if len(x[1]) >= 2]
+    if not big:
+        return None
+    ko, games, comp = big[0]
+    wk = re.search(r"Week (\d+)", comp)
+    base = re.sub(r"^\s*(?:LIVE\.\s*)?", "", ev.get("desc") or "").strip()
+    desc = base if len(base) >= 80 else f"Goal Rush. Live action from {len(games)} matches: {', '.join(sorted(games))}."
+    also = cyta_also_live(ko, ev["stop"], ev["start"])          # (no split: earlier AND later matches in the block are named)
+    if also:
+        desc += " \u00b6 " + also
+    return dict(ev, title="Goal Rush", sub="Premier League" + (f" (MW{wk.group(1)})" if wk else ""), desc=desc, live=True)
+
+
+CYTA_PL_LIVE_RE = re.compile(r"(?i)^\s*(?:live\s*[:\-]?\s*)?premier league(?:\s+live)?\s*$")     # Cyta's own title loses the word LIVE (it is turned into the live flag)
 
 
 def cyta_pl_live(records):
@@ -8745,7 +8799,7 @@ def cyta_pl_live(records):
         return
     out, done = [], 0
     for ev in cy["events"]:
-        if CYTA_PL_LIVE_RE.match(ev.get("title") or ""):
+        if ev.get("live") and CYTA_PL_LIVE_RE.match(ev.get("title") or ""):
             span = (ev["stop"] - ev["start"]).total_seconds()
             inside = [dict(x, start=max(x["start"], ev["start"]), stop=min(x["stop"], ev["stop"]))
                       for x in now["events"] if x["start"] < ev["stop"] and x["stop"] > ev["start"]]
@@ -8755,11 +8809,15 @@ def cyta_pl_live(records):
                     if m:
                         rest = re.sub(r"\s+\d{3,4}[a-z]?$", "", m.group(1))
                         x["title"] = ("Premier League: " if re.search(r"(?i)\bvs?\.?\b", rest) else "Premier League Live: ") + rest
-                        gr = cyta_goal_rush(x, rest)
+                        gr = cyta_goal_rush(x, rest, ev["stop"], re.sub(r"^\s*(?:LIVE\.\s*)?", "", ev.get("desc") or ""))
                         if gr:
                             x.update(gr)
                 out.extend(inside)
                 done += 1
+                continue
+            lone = cyta_long_goal_rush(ev)
+            if lone:
+                out.append(lone)
                 continue
         out.append(ev)
     cy["events"] = sorted(out, key=lambda e: e["start"])
