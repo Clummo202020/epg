@@ -46,4 +46,15 @@ if ie:
         print(f"  first item: {flat(items[0], 1200)!r}" if items else "  no items")
     k = ie.find("schedule")
     print(f"  around the first 'schedule': {flat(ie[max(0, k - 200):k + 1200], 1400)!r}" if k >= 0 else "  no 'schedule' text")
+if ie:
+    for key in ("schedule_list_wrap", "schedule_list_item", "schedule_time", "schedule_ttl", "schedule_team", "alt="):
+        k = ie.find(key)
+        print(f"  [{key}] first at {k}: {flat(ie[max(0, k - 150):k + 700], 850)!r}" if k >= 0 else f"  [{key}] none")
+    print("  alt values:", sorted(set(re.findall(r"alt=.{0,3}?([A-Za-z0-9 ]{2,30})", ie)))[:25])
+    print("  current_date:", re.findall(r"current_date[^<]{0,40}", ie)[:4])
+    print("  script json:", [flat(m, 200) for m in re.findall(r"<script[^>]*application/json[^>]*>(.*?)</script>", ie, re.S)][:2])
+if uk:
+    print("  UK script src:", re.findall(r"<script[^>]+src=.([^'\" ]+)", uk)[:20])
+    print("  UK urls:", sorted(set(re.findall(r"[\"'(](/?[^\"'\s()]*(?:guide|schedule|api|epg|program)[^\"'\s()]*)", uk)))[:25])
+    print("  UK inline script heads:", [flat(m, 260) for m in re.findall(r"<script(?![^>]*src)[^>]*>(.*?)</script>", uk, re.S)][:6])
 print("\nProbe done.")
