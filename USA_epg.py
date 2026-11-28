@@ -28,9 +28,12 @@ import argparse
 import gzip
 import html
 import http.cookiejar
+import json
+import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -734,6 +737,114 @@ def tidy(progs, first, last):
     return [p for p in out if p["stop"] > p["start"] and p["stop"] > first and p["start"] < last]
 
 
+_TEAM_CANON = [(re.compile(p, re.I), r_) for p, r_ in (
+    (r"\b(?:fc )?bayern (?:munchen|munich|monaco|muenchen|monachium|mnichov)\b|\bfc bayern\b", "bayern"),
+    (r"\binternazionale\b|\binter(?: de)? milan[oa]?\b|\binter milano\b|\binter de milao\b", "inter"),
+    (r"\bman(?:\.|chester)? ?(?:utd|united)\b|\bman u\b", "manchester united"), (r"\bman(?:\.)? city\b", "manchester city"),
+    (r"\bspurs\b|\btottenham hotspur\b", "tottenham"), (r"\bwolves\b|\bwolverhampton wanderers\b", "wolverhampton"),
+    (r"\bpsg\b|\bparis sg\b|\bparis saint[ -]germain\b|\bparis st\.? germain\b", "paris saintgermain"),
+    (r"\bsporting (?:cp|lisbon|lisboa|clube de portugal)\b", "sporting"), (r"\bnott'?m forest\b|\bnotts forest\b", "nottingham forest"),
+    (r"\batl(?:etico|\.)? madrid\b|\bathletico madrid\b", "atletico madrid"), (r"\bkoln\b|\bkoeln\b|\bcolonia\b|\bcologne\b", "cologne"),
+    (r"\b(?:borussia )?(?:monchengladbach|moenchengladbach|m'?gladbach|gladbach)\b", "gladbach"),
+    (r"\bsevilla\b|\bseville\b|\bsiviglia\b|\bsevilha\b", "sevilla"), (r"\bnapoli\b|\bnaples\b|\bnapels\b", "napoli"),
+    (r"\bleipzig\b|\blipsia\b|\blipsk\b", "leipzig"), (r"\bstoccarda\b|\bstuttgart\b", "stuttgart"),
+    (r"\bturin\b|\btorino\b", "torino"), (r"\bbrighton (?:and|&) hove albion\b|\bbrighton\b", "brighton"),
+    (r"\bwest bromwich(?: albion)?\b|\bwest brom\b", "westbrom"), (r"\bqueens park rangers\b|\bqpr\b", "qpr"),
+    (r"\bsheffield (?:utd|united)\b|\bsheff utd\b", "sheffield united"), (r"\bsheffield (?:wed|wednesday)\b|\bsheff wed\b", "sheffield wednesday"),
+    (r"\bmilton keynes dons\b|\bmk dons\b", "mkdons"), (r"\bturkiye\b", "turkey"), (r"\bczechia\b", "czech republic"),
+    (r"\bbodo ?[/-]? ?glimt\b", "bodoglimt"), (r"\bolympique (?:de )?marseille\b|\bom\b", "marseille"),
+    (r"\bolympique (?:lyonnais|lyon)\b|\bol\b", "lyon"), (r"\bparis fc\b", "parisfc"),
+)]
+
+
+def _pl_team_key(t):
+    t = "".join(c for c in unicodedata.normalize("NFKD", t or "") if not unicodedata.combining(c))
+    t = re.sub(r"(?i)\bh\.?a\.?\b", "", (t or "").lower().replace("&", " "))
+    t = re.sub(r"\butd\b", "united", t)
+    for pat, rep_ in _TEAM_CANON:         # the same club under another name (28 Nov 2026): Bayern München = Bayern Munich, Man Utd = Manchester United
+        t = re.sub(pat, rep_, t)
+    w = {w for w in re.sub(r"[^a-z0-9 ]+", " ", t).split() if w not in ("fc", "afc", "ac", "as", "ss", "us", "sc", "1907", "1909", "1913")}
+    if "inter" in w:                      # fixtures: "Inter Milan" / "AC Milan"; Astro: "Inter" / "Milan" (28 Nov 2026)
+        w.discard("milan")
+    return frozenset(w)
+
+
+
+FIXTURES_FILE = "liveonsat_fixtures.json"
+FIXTURES_URL = "https://raw.githubusercontent.com/Clummo202020/epg/main/liveonsat_fixtures.json"
+NOT_LIVE_WORDS = re.compile(r"(?i)\b(highlights?|replay(ed|s)?|repeat(ed|s)?|recap|review|rewind|classic|best of|look(s|ing)? back|"
+                            r"catch[- ]?up|relive|archive|delayed|previously|preview|pre-?game|post-?game|pre-?match|post-?match|"
+                            r"show|tonight|countdown|build-?up|magazine|analysis)\b")
+_ALL_FIXTURES = None
+
+
+def load_all_fixtures():
+    """[(kick-off UTC, home, away)] from liveonsat_fixtures.json (the file SPORT_epg.py keeps in the repo): football, rugby, boxing, TV lists."""
+    global _ALL_FIXTURES
+    if _ALL_FIXTURES is not None:
+        return _ALL_FIXTURES
+    _ALL_FIXTURES = []
+    try:
+        if os.path.exists(FIXTURES_FILE):
+            with open(FIXTURES_FILE, encoding="utf-8") as f:
+                data = json.load(f)
+        else:
+            req = urllib.request.Request(FIXTURES_URL, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.loads(r.read().decode("utf-8", "replace"))
+        rows = list((data.get("football") or {}).get("fixtures") or []) + list(data.get("fixtures") or [])
+        tv = data.get("tv") or {}
+        rows += [{"a": x.get("home"), "b": x.get("away"), "start": x.get("start")}
+                 for k in ("prime", "fta") for x in (tv.get(k) or []) if isinstance(x, dict)]
+        for fx in rows:
+            try:
+                ko = datetime.strptime(fx["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            except (KeyError, ValueError, TypeError):
+                continue
+            if fx.get("a") and fx.get("b"):
+                _ALL_FIXTURES.append((ko, fx["a"], fx["b"]))
+    except Exception as err:                        # never lose the guide over this
+        print(f"  NOTE: fixtures list not available for the live check ({err})")
+    return _ALL_FIXTURES
+
+
+def live_from_fixtures(guide):
+    """28 Nov 2026 (user: every match on every channel): TV Passport does not always flag a live match. A sports listing is live when the
+    fixtures list has a match whose two teams (or fighters) are both named in its title / episode title, kicking off from 2 minutes before
+    the listing starts to 30 minutes after it, and the listing runs at least 60 minutes into the match. Studio / highlights / preview /
+    repeat wording rules it out. Football, rugby and boxing: the sports the fixtures list covers."""
+    fx = []
+    for ko, a, b in load_all_fixtures():
+        ka, kb = _pl_team_key(a), _pl_team_key(b)
+        if ka and kb and ka != kb:
+            fx.append((ko, ka, kb))
+    if not fx:
+        return
+    n = 0
+    chans = set()
+    for cid, progs in guide.items():
+        for p in progs:
+            if p["live"] or not p.get("stop") or (p["stop"] - p["start"]).total_seconds() < 60 * 60:
+                continue
+            if not any(c.lower().startswith("sports") for c in p["cats"]):
+                continue
+            near = [(ko, ka, kb) for ko, ka, kb in fx
+                    if p["start"] - timedelta(minutes=2) <= ko <= p["start"] + timedelta(minutes=30)
+                    and p["stop"] >= ko + timedelta(minutes=60)]
+            if not near:
+                continue
+            text = f"{p['title']} {p['sub'] or ''}"
+            if NOT_LIVE_WORDS.search(text) or STUDIO_RE.search(text) or re.match(r"(?i)\s*(repeat|replay|highlights)", p["desc"] or ""):
+                continue
+            words = _pl_team_key(text)
+            if any(ka <= words and kb <= words for ko, ka, kb in near):
+                p["live"] = True
+                n += 1
+                chans.add(cid)
+    if n:
+        print(f"  Fixtures: {n} listing(s) on {len(chans)} channel(s) kick off with a real fixture and are now shown live")
+
+
 def find_days_ahead(today):
     """How many days ahead TV Passport has listings: checks a few big channels day by day
     and stops at the first day none of them has."""
@@ -1053,6 +1164,7 @@ def main():
         print("ERROR: no programmes at all - TV Passport may be blocking or has changed. "
               "Not writing the file.")
         sys.exit(1)
+    live_from_fixtures(guide)                        # a listing that kicks off with a real fixture is live (28 Nov 2026)
     names = {c[0]: c[1] for c in every}
     for cid in blank:                                # nothing listed: the standard "no schedule" blocks
         guide[cid] = empty_blocks(names[cid])

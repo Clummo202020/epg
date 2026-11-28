@@ -5545,7 +5545,7 @@ EVENT_RE = re.compile(
     r"league|liga|ligue|serie a|bundesliga|eredivisie|euroleague|nba|nfl|nhl|mlb|f1|formula \d|"
     r"moto ?gp|moto[23]|indycar|nascar|superbike|wrc|football|soccer|futsal|basketball|handball|"
     r"volleyball|hockey|rugby|cricket|baseball|cycling|athletics|swimming|biathlon|skiing|ski|"
-    r"table tennis|badminton|squash|wrestling|mma|tournament|grand slam|judo|karate|taekwondo|"
+    r"table tennis|badminton|squash|wrestling|mma|cage warriors|bellator|pfl|one championship|ksw|oktagon|tournament|grand slam|judo|karate|taekwondo|"
     r"weightlifting|fencing|rowing|sailing|triathlon|gravel\w*|motorsport|cykel|giro|wtcr|trail|"
     r"(?<!['\u2019])pool|billiards|(?:8|9|nine|eight)-?ball|abu dhabi t10|t10 (?:league|cup|cricket|blast|world)|ferrari challenge|carrera cup|supercars|btcc|dtm|formula e|"   # 17 Nov 2026 (user: "LIVE: Ultimate Pool" had no red ball)
     r"netball|lacrosse|bowls|pickleball)\b")
@@ -7920,8 +7920,195 @@ def astro_day_titles(records):
 
 
 # Astro Premier League replays (27 Nov 2026, user): a match that is not live, whose description names the Match Week, gets
-# "Full match replay." on the end of the description. Highlights shows are shorter than 80 minutes and have no "vs" title.
+# "(Full match replay)" on the end of the title (28 Nov 2026: no longer in the description). Highlights shows are shorter than 80 minutes and have no "vs" title.
 ASTRO_REPLAY_RE = re.compile(r"(?i)Premier League.*Match ?Week \d+:")
+
+
+_TEAM_CANON = [(re.compile(p, re.I), r_) for p, r_ in (
+    (r"\b(?:fc )?bayern (?:munchen|munich|monaco|muenchen|monachium|mnichov)\b|\bfc bayern\b", "bayern"),
+    (r"\binternazionale\b|\binter(?: de)? milan[oa]?\b|\binter milano\b|\binter de milao\b", "inter"),
+    (r"\bman(?:\.|chester)? ?(?:utd|united)\b|\bman u\b", "manchester united"), (r"\bman(?:\.)? city\b", "manchester city"),
+    (r"\bspurs\b|\btottenham hotspur\b", "tottenham"), (r"\bwolves\b|\bwolverhampton wanderers\b", "wolverhampton"),
+    (r"\bpsg\b|\bparis sg\b|\bparis saint[ -]germain\b|\bparis st\.? germain\b", "paris saintgermain"),
+    (r"\bsporting (?:cp|lisbon|lisboa|clube de portugal)\b", "sporting"), (r"\bnott'?m forest\b|\bnotts forest\b", "nottingham forest"),
+    (r"\batl(?:etico|\.)? madrid\b|\bathletico madrid\b", "atletico madrid"), (r"\bkoln\b|\bkoeln\b|\bcolonia\b|\bcologne\b", "cologne"),
+    (r"\b(?:borussia )?(?:monchengladbach|moenchengladbach|m'?gladbach|gladbach)\b", "gladbach"),
+    (r"\bsevilla\b|\bseville\b|\bsiviglia\b|\bsevilha\b", "sevilla"), (r"\bnapoli\b|\bnaples\b|\bnapels\b", "napoli"),
+    (r"\bleipzig\b|\blipsia\b|\blipsk\b", "leipzig"), (r"\bstoccarda\b|\bstuttgart\b", "stuttgart"),
+    (r"\bturin\b|\btorino\b", "torino"), (r"\bbrighton (?:and|&) hove albion\b|\bbrighton\b", "brighton"),
+    (r"\bwest bromwich(?: albion)?\b|\bwest brom\b", "westbrom"), (r"\bqueens park rangers\b|\bqpr\b", "qpr"),
+    (r"\bsheffield (?:utd|united)\b|\bsheff utd\b", "sheffield united"), (r"\bsheffield (?:wed|wednesday)\b|\bsheff wed\b", "sheffield wednesday"),
+    (r"\bmilton keynes dons\b|\bmk dons\b", "mkdons"), (r"\bturkiye\b", "turkey"), (r"\bczechia\b", "czech republic"),
+    (r"\bbodo ?[/-]? ?glimt\b", "bodoglimt"), (r"\bolympique (?:de )?marseille\b|\bom\b", "marseille"),
+    (r"\bolympique (?:lyonnais|lyon)\b|\bol\b", "lyon"), (r"\bparis fc\b", "parisfc"),
+)]
+
+
+def _pl_team_key(t):
+    t = "".join(c for c in unicodedata.normalize("NFKD", t or "") if not unicodedata.combining(c))
+    t = re.sub(r"(?i)\bh\.?a\.?\b", "", (t or "").lower().replace("&", " "))
+    t = re.sub(r"\butd\b", "united", t)
+    for pat, rep_ in _TEAM_CANON:         # the same club under another name (28 Nov 2026): Bayern München = Bayern Munich, Man Utd = Manchester United
+        t = re.sub(pat, rep_, t)
+    w = {w for w in re.sub(r"[^a-z0-9 ]+", " ", t).split() if w not in ("fc", "afc", "ac", "as", "ss", "us", "sc", "1907", "1909", "1913")}
+    if "inter" in w:                      # fixtures: "Inter Milan" / "AC Milan"; Astro: "Inter" / "Milan" (28 Nov 2026)
+        w.discard("milan")
+    return frozenset(w)
+
+
+_ALL_FIXTURES = None
+
+
+def load_all_fixtures():
+    """[(kick-off UTC, home, away)] from every list in liveonsat_fixtures.json: football, rugby / boxing ("fixtures") and the TV lists"""
+    global _ALL_FIXTURES
+    if _ALL_FIXTURES is not None:
+        return _ALL_FIXTURES
+    out = [(ko, a, b) for ko, comp, a, b in load_code_fixtures()]
+    try:
+        if os.path.exists(LIVEONSAT_FIXTURES):
+            with open(LIVEONSAT_FIXTURES, encoding="utf-8") as f:
+                data = json.load(f)
+        else:
+            req = urllib.request.Request(LIVEONSAT_FIXTURES_URL, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.loads(r.read().decode("utf-8", "replace"))
+        rows = list(data.get("fixtures") or [])
+        tv = data.get("tv") or {}
+        rows += [{"a": x.get("home"), "b": x.get("away"), "start": x.get("start")}
+                 for k in ("prime", "fta") for x in (tv.get(k) or []) if isinstance(x, dict)]
+        for fx in rows:
+            try:
+                ko = datetime.strptime(fx["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            except (KeyError, ValueError, TypeError):
+                continue
+            if fx.get("a") and fx.get("b"):
+                out.append((ko, fx["a"], fx["b"]))
+    except Exception as err:
+        print(f"  NOTE: LiveOnSat fixtures (rugby, boxing, TV lists) not available ({err})")
+    _ALL_FIXTURES = out
+    return out
+
+
+def live_from_fixtures_all(records):
+    """28 Nov 2026 (user: do this for every match on every channel and streaming service): a source does not always flag a live match. A listing
+    is live when the fixtures list has a match whose two teams (or fighters) are both named in its title or secondary title, kicking off from
+    2 minutes before the listing starts to 30 minutes after it, and the listing runs at least 60 minutes into the match. Studio, highlights,
+    preview and repeat wording rules it out. Football, rugby and boxing only: those are the sports the fixtures list covers."""
+    fx = []
+    for ko, a, b in load_all_fixtures():
+        ka, kb = _pl_team_key(a), _pl_team_key(b)
+        if ka and kb and ka != kb:
+            fx.append((ko, ka, kb))
+    if not fx:
+        return
+    n = 0
+    seen = {}
+    for rec in records:
+        for ev in rec["events"]:
+            if ev.get("live") or ev.get("never_live") or (ev["stop"] - ev["start"]).total_seconds() < 60 * 60:
+                continue
+            near = [(ko, ka, kb) for ko, ka, kb in fx
+                    if ev["start"] - timedelta(minutes=2) <= ko <= ev["start"] + timedelta(minutes=30)
+                    and ev["stop"] >= ko + timedelta(minutes=60)]
+            if not near:
+                continue
+            text = f"{ev.get('title') or ''} {ev.get('sub') or ''}"
+            if NOT_LIVE_WORDS.search(text) or STUDIO_RE.search(text) or re.match(r"(?i)\s*(repeat|replay|highlights)", ev.get("desc") or ""):
+                continue
+            words = _pl_team_key(text)
+            if any(ka <= words and kb <= words for ko, ka, kb in near):
+                ev["live"] = True
+                n += 1
+                seen[rec.get("id", "")] = seen.get(rec.get("id", ""), 0) + 1
+    if n:
+        print(f"  Fixtures: {n} listing(s) on {len(seen)} channel(s) kick off with a real fixture and are now shown live")
+
+
+def astro_live_from_fixtures(records):
+    """28 Nov 2026 (user: Astro Premier League 2's Sunderland vs Tottenham was a live match, shown as a replay): Astro does not always mark a
+    live match "(L)". A match ("Competition: A vs B") listed on an Astro channel is live when the fixtures list has that same match kicking off
+    between the listing's start and 30 minutes after it (Astro starts about 10 minutes early); a repeat never lines up with the kick-off."""
+    fx = [(ko, _pl_team_key(a), _pl_team_key(b)) for ko, comp, a, b in load_code_fixtures()]
+    if not fx:
+        return
+    n = 0
+    for rec in records:
+        if not rec.get("id", "").startswith("MY.Astro"):
+            continue
+        for ev in rec["events"]:
+            if ev.get("live") or ev.get("never_live"):
+                continue
+            m = re.match(r"(?i)^\s*[^:]{3,60}:\s*(.+?)\s+vs\s+(.+?),?\s*$", ev.get("title") or "")
+            if not m or re.search(r"(?i)highlights|replay", ev.get("title") or ""):
+                continue
+            ka, kb = _pl_team_key(m.group(1)), _pl_team_key(m.group(2))
+            if not ka or not kb:
+                continue
+            if any({ka, kb} == {fa, fb} and ev["start"] - timedelta(minutes=2) <= ko <= ev["start"] + timedelta(minutes=30)
+                   for ko, fa, fb in fx):
+                ev["live"] = True
+                n += 1
+    if n:
+        print(f"  Astro: {n} Premier League listing(s) matched a real kick-off and are shown live")
+
+
+_ASTRO_STOP_WORDS = {"italian", "english", "spanish", "german", "french", "dutch", "portuguese", "scottish", "league", "phase", "2026", "27",
+                     "cup", "the", "of", "primera", "bkt", "week", "round", "md", "matchday"}
+_ASTRO_ROUND_RE = re.compile(r"(?i)\b(Match ?Week|Round|MD|Matchday)\s*(\d+)\s*:")
+
+
+def _comp_tokens(name):
+    return frozenset(re.sub(r"[^a-z0-9 ]+", " ", (name or "").lower()).split()) - {"2026", "27"}
+
+
+def astro_replays_all(records):
+    """28 Nov 2026 (user: "can't you check by time whether a match is actually live?"): "(Full match replay)" for every competition on the
+    Astro channels, not only the Premier League. A non-live "Competition: A vs B" listing of 80 minutes or more is a replay when
+      1. the fixtures list has that match kicking off at least 90 minutes before the listing starts, or
+      2. its round / match week / matchday is lower than the earliest round the fixtures list has for that one competition (an older round).
+    Anything else is left alone: a wrong "replay" on a live match is worse than a missing label. The title gets "(Full match replay)" and the
+    description "Full match replay of" before the fixture ("Round 11: Full match replay of Parma vs Bologna, from ...")."""
+    fixtures = load_code_fixtures()
+    if not fixtures:
+        return
+    played = {}
+    first_round = {}
+    for ko, comp, a, b in fixtures:
+        played.setdefault(frozenset((_pl_team_key(a), _pl_team_key(b))), []).append(ko)
+        fam = comp.split(" - ")[0]
+        wk = re.search(r"(?i)(?:week|round|matchday)\s*(\d+)", comp)
+        if wk:
+            first_round[fam] = min(first_round.get(fam, 999), int(wk.group(1)))
+    n = 0
+    for rec in records:
+        if not rec.get("id", "").startswith("MY.Astro"):
+            continue
+        for ev in rec["events"]:
+            t, d = (ev.get("title") or ""), (ev.get("desc") or "")
+            if (ev.get("live") or ev.get("never_live") or re.search(r"(?i)replay|highlights|^\s*live\b", t + " " + d[:12])
+                    or (ev["stop"] - ev["start"]).total_seconds() < 80 * 60):
+                continue
+            m = re.match(r"(?i)^\s*([^:]{3,60}):\s*(.+?)\s+vs\s+(.+?),?\s*$", t)
+            rd = _ASTRO_ROUND_RE.search(d)
+            if not m or not rd:
+                continue
+            ka, kb = _pl_team_key(m.group(2)), _pl_team_key(m.group(3))
+            replay = False
+            if ka and kb and any(ko <= ev["start"] - timedelta(minutes=90) for ko in played.get(frozenset((ka, kb)), [])):
+                replay = True
+            else:
+                want = _comp_tokens(m.group(1)) - _ASTRO_STOP_WORDS
+                fams = [f for f in first_round if want and (_comp_tokens(f) - _ASTRO_STOP_WORDS) == want]
+                if len(fams) == 1 and int(rd.group(2)) < first_round[fams[0]]:
+                    replay = True
+            if not replay:
+                continue
+            ev["title"] = f"{t.rstrip().rstrip(',')} (Full match replay)"
+            ev["desc"] = _ASTRO_ROUND_RE.sub(lambda x: f"{x.group(1)} {x.group(2)}: Full match replay of", d, count=1).replace("of  ", "of ")
+            n += 1
+    if n:
+        print(f"  Astro: {n} replay(s) of other competitions labelled \"(Full match replay)\" from the fixtures list")
 
 
 def astro_replays(records):
@@ -7935,7 +8122,9 @@ def astro_replays(records):
                     or not re.search(r"(?i)\b(?:vs|v)\b", ev.get("title") or "")
                     or (ev["stop"] - ev["start"]).total_seconds() < 80 * 60):
                 continue
-            ev["desc"] = d + (" " if d.endswith((".", "!", "?")) else ". ") + "Full match replay."
+            ev["desc"] = re.sub(r"(?i)(Match ?Week \d+:)\s*", r"\1 Full match replay of ", d, count=1)   # "Match Week 12: Full match replay of A vs B, ..." (28 Nov 2026, user)
+            if "replay" not in (ev.get("title") or "").lower():
+                ev["title"] = f"{ev['title'].rstrip()} (Full match replay)"      # 28 Nov 2026 (user): also in the title
 
 
 # Astro Malaysia writes many titles and descriptions in Malay (27 Nov 2026, user). Descriptions that are Malay go to the translator
@@ -8079,7 +8268,9 @@ def astro_descriptions(records):
                 if ev.get("live"):
                     new = f"Live {comp}: {match}."
                 elif mins >= 80:
-                    new = f"{comp}: {match}. Full match replay."
+                    new = f"{comp}: Full match replay of {match}."
+                    if "replay" not in (ev.get("title") or "").lower():
+                        ev["title"] = f"{ev['title'].rstrip()} (Full match replay)"      # in the title, not the description (28 Nov 2026, user)
                 else:
                     new = f"{comp}: {match}."
             elif hl and mins <= 70:
@@ -8825,6 +9016,25 @@ def cyta_pl_live(records):
 
 
 
+def astro_trim_popup(records):
+    """28 Nov 2026 (user: Astro Premier League 4 had Fulham vs Bournemouth as an 8 hour live block): on the pop-up channels (Astro Premier
+    League 3 / 4 / 5) Astro lists the live match as one block that lasts until its next programme (13:55 to 22:00, or to the next morning).
+    A match block is cut to a normal length (listing start + ASTRO_MATCH_MINUTES + the 10 minutes it starts early = 140 minutes); the gap
+    that leaves is filled by astro_idle_fill ("No live match scheduled at this time")."""
+    cut = 0
+    for cid in ASTRO_IDLE_CHANNELS:
+        rec = next((r for r in records if r.get("id") == cid), None)
+        if rec is None:
+            continue
+        for ev in rec["events"]:
+            if (ev.get("live") and re.search(r"(?i)\bvs?\.?\b", ev.get("title") or "")
+                    and (ev["stop"] - ev["start"]).total_seconds() > (ASTRO_MATCH_MINUTES + ASTRO_LIVE_EARLY + 15) * 60):
+                ev["stop"] = ev["start"] + timedelta(minutes=ASTRO_MATCH_MINUTES + ASTRO_LIVE_EARLY)
+                cut += 1
+    if cut:
+        print(f"  Astro: {cut} over-long live match block(s) on the pop-up Premier League channels cut to match length")
+
+
 def astro_idle_fill(records):
     now = datetime.now(timezone.utc).replace(minute=0, second=0, microsecond=0)
     for cid, name in ASTRO_IDLE_CHANNELS.items():
@@ -9077,6 +9287,7 @@ def build_xmltv(records, suffix, minutes):
             red = is_live and (general or cid.startswith(tuple(EVENT_LIVE_PREFIX)) or live_event(title, sub))
             if red:                                            # 🔴: no "LIVE." in the description, plus
                 desc = re.sub(r"^LIVE\.\s*", "", desc)        # kick-off/venue or the start time
+                desc = re.sub(r"(?i)^live:\s+(?=\S)", "", desc)   # Astro's own "LIVE: " repeats the title's tag
                 more = event_start_info(title, ev["start"])
                 if more.startswith("Coverage from") and sub:   # teams in the secondary title
                     alt = event_start_info(f"{title}: {sub}", ev["start"])
@@ -10237,8 +10448,12 @@ def main():
     bein_fixture_titles(records)                    # beIN Malaysia "A vs B - MD5" -> live / competition / description (26 Nov 2026)
     code_titles(records)                            # beIN Indonesia "UEL 2026/27: CRY Vs RSO (L)" (26 Nov 2026)
     astro_malay_titles(records)                     # Astro MY titles in Malay -> English (27 Nov 2026)
-    astro_replays(records)                          # Astro PL matches that are not live: 'Full match replay.' (27 Nov 2026)
+    live_from_fixtures_all(records)                 # every channel: a listing that kicks off with a real fixture is live (28 Nov 2026)
+    astro_live_from_fixtures(records)               # Astro PL matches that kick off in the fixtures list are live (28 Nov 2026)
+    astro_replays(records)                          # Astro PL matches that are not live
+    astro_replays_all(records)                      # the same for every other competition, checked against the fixtures list (28 Nov 2026): 'Full match replay.' (27 Nov 2026)
     astro_descriptions(records)                     # Astro sparse descriptions (27 Nov 2026)
+    astro_trim_popup(records)                       # over-long live match blocks on Astro PL 3 / 4 / 5 (28 Nov 2026)
     astro_idle_fill(records)                        # PL 3 / 4 / 5: 'No live match scheduled' between matches (5 Nov 2026)
     records.extend(divider_records())               # country dividers '### FRANCE ###' -> DIV.FRANCE (5 Nov 2026)
     collect_match_pairs(records)                    # strong fixtures -> short replays of the same match get 'vs' too (5 Nov 2026)
