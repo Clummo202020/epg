@@ -8573,7 +8573,7 @@ def parse_premier_sports(page, today):
     return out
 
 
-def premier_merge(sky, theirs_by_id, label):
+def premier_merge(sky, theirs_by_id, label, min_agree=0.5):
     """Premier Sports' own listing is the primary source for its channels; Sky's is the backup.
     Per channel: if the site's rows agree with Sky's (at least half of Sky's programmes start within 2 minutes of one of the site's)
     every Sky programme inside the site's time span is replaced by the site's, keeping Sky's description where the start matches
@@ -8590,7 +8590,7 @@ def premier_merge(sky, theirs_by_id, label):
         real = [e for e in evs if lo <= e["start"] < hi and not PREMIER_FILLER_RE.match(e.get("title") or "")]
         near = lambda a, b: abs((a - b).total_seconds()) <= 120
         agree = sum(1 for e in real if any(near(e["start"], t["start"]) for t in theirs))
-        if len(real) < 5 or agree < len(real) / 2:
+        if len(real) < 5 or agree < len(real) * min_agree:
             print(f"  Premier Sports {label}: {cid} does not match Sky's listing ({agree} of {len(real)} start times agree)"
                   " - Sky's listing kept")
             continue
@@ -8690,7 +8690,7 @@ def premier_ireland_fix(sky):
     rows = parse_premier_ireland(page, datetime.now(LONDON))
     print(f"  Premier Sports Ireland guide: page read ({len(page)} characters), programmes found: "
           + (", ".join(f"{c} {len(v)}" for c, v in rows.items()) or "none"))
-    premier_merge(sky, rows, "Ireland guide")
+    premier_merge(sky, rows, "Ireland guide", min_agree=0.2)   # the Irish site is the more complete one (28 Nov 2026: it carries Premier League / Champions League matches Sky lacks)
 
 
 # Astro Premier League 3 / 4 / 5 idle listing (5 Nov 2026, user request): these pop-up channels only have programmes on match days
