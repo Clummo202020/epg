@@ -9787,6 +9787,35 @@ def add_next_match_blocks(tv):
     return sorted(done.items())
 
 
+# Now Sports Premier League 1-9 (29 Nov 2026, user): a live match's description ends "Coverage from 7:20pm." (the start of the pre-match show). When the
+# fixtures list knows the kick-off, the line says "Kick Off 7:30pm." instead - the same wording as the Next Match blocks.
+NOW_KICKOFF_CHANNELS = ("HK.NowSportsPL",)
+NOW_COVERAGE_RE = re.compile(r"Coverage from:?\s*\d{1,2}(?::\d{2})?\s*[ap]m\.?", re.I)
+
+
+def add_now_kickoff_lines(tv):
+    """number of descriptions changed"""
+    n = 0
+    for p in tv.findall("programme"):
+        if not p.get("channel", "").startswith(NOW_KICKOFF_CHANNELS) or not any(c.text == "Live" for c in p.findall("category")):
+            continue
+        d = p.find("desc")
+        if d is None or not d.text or not NOW_COVERAGE_RE.search(d.text):
+            continue
+        title = re.sub(r"^\U0001F534\s*LIVE:\s*", "", p.findtext("title") or "").strip()
+        title = re.sub(r"\s+[-\u2013]\s+20\d\d/\d\d.*$", "", title)
+        try:
+            s = datetime.strptime(p.get("start"), "%Y%m%d%H%M%S %z")
+        except (TypeError, ValueError):
+            continue
+        ko = kickoff_of(title, s)
+        if not ko:
+            continue
+        d.text = NOW_COVERAGE_RE.sub(f"Kick Off {kickoff_text(ko).split(', ', 1)[1]}.", d.text, count=1)
+        n += 1
+    return n
+
+
 # "(Full match replay)" on Premier Sports (28 Nov 2026, user: "check Premier" found 94 repeats of matches already played with no label, Astro has it).
 # A non-live "Competition: A v B" listing of 80 minutes or more is a replay when the fixtures list has that match kicking off at least 90 minutes
 # before the listing starts (and no more than 14 days). Highlights, previews, magazine and studio shows, and anything marked live, are left alone.
@@ -10860,6 +10889,9 @@ def main():
         nm = add_next_match_blocks(tv)
         if nm:
             print(f"Next Match blocks: {sum(n for _, n in nm)} on {len(nm)} channel(s)")
+        nk = add_now_kickoff_lines(tv)
+        if nk:
+            print(f"Now Sports Premier League: {nk} live description(s) given the kick-off time instead of 'Coverage from'")
     if not suffix:
         add_alternatives(tv)
     out_path = unique_path(args.out) if args.unique else args.out
