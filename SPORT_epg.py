@@ -8104,6 +8104,100 @@ def live_from_fixtures_all(records):
         print(f"  Fixtures: {n} listing(s) on {len(seen)} channel(s) kick off with a real fixture and are now shown live")
 
 
+# Channel-aware live marking (28 Nov 2026, user: Premier Sports 1 Ireland's "Scottish Premiership / Coverage of the SPFL." 17:15-20:15 was Motherwell v
+# Hibernian, shown as a plain unmarked block although LiveOnSat lists the match on that channel): LiveOnSat names the channels each football fixture is
+# on ("Premier Sports 1 Ireland HD"). A listing on such a channel is live when that fixture kicks off from 30 minutes before to 60 minutes after the
+# listing starts (it began up to an hour before the match, or up to half an hour into it), the listing runs at least 60 minutes into the match, and
+# its title is the competition (or names the same two teams) - never a different match, a studio show, a highlights or a repeat. If it names no teams,
+# the title becomes "Scottish Premiership: Motherwell v Hibernian". Two fixtures on the one channel in that window = left alone.
+_CHANNEL_FIXTURES = None
+_CH_NOISE = re.compile(r"(?i)\b(hd|uhd|sd|4k)\b|\([^)]*\)")
+
+
+def _ch_norm(name):
+    name = "".join(c for c in unicodedata.normalize("NFKD", name or "") if not unicodedata.combining(c)).lower()
+    return re.sub(r"\s+", " ", _CH_NOISE.sub(" ", name)).strip()
+
+
+def load_channel_fixtures():
+    """[(kick-off UTC, home, away, competition, {normalised channel names})] of the fixtures LiveOnSat lists with channels"""
+    global _CHANNEL_FIXTURES
+    if _CHANNEL_FIXTURES is not None:
+        return _CHANNEL_FIXTURES
+    _CHANNEL_FIXTURES = []
+    try:
+        if os.path.exists(LIVEONSAT_FIXTURES):
+            with open(LIVEONSAT_FIXTURES, encoding="utf-8") as f:
+                data = json.load(f)
+        else:
+            req = urllib.request.Request(LIVEONSAT_FIXTURES_URL, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.loads(r.read().decode("utf-8", "replace"))
+        for x in list((data.get("football") or {}).get("fixtures") or []) + list(data.get("fixtures") or []):
+            try:
+                ko = datetime.strptime(x["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            except (KeyError, ValueError, TypeError):
+                continue
+            chans = {_ch_norm(c) for c in (x.get("ch") or []) if isinstance(c, str)}
+            if chans and x.get("a") and x.get("b"):
+                _CHANNEL_FIXTURES.append((ko, x["a"], x["b"], x.get("comp") or "", chans))
+    except Exception as err:
+        print(f"  NOTE: channel fixtures not available ({err})")
+    return _CHANNEL_FIXTURES
+
+
+def live_from_channel_fixtures(records):
+    fixtures = load_channel_fixtures()
+    if not fixtures:
+        return
+    n, named, seen = 0, 0, set()
+    for rec in records:
+        name = _ch_norm(rec.get("name") or "")
+        rid = rec.get("id", "")
+        if not name:
+            continue
+        names = {name}
+        if rid.startswith("IE.") and not name.endswith("ireland"):
+            names.add(name + " ireland")
+        if rid.startswith("UK.") and not name.endswith(" uk"):
+            names.add(name + " uk")
+        mine = [f for f in fixtures if f[4] & names]
+        if not mine:
+            continue
+        ordered = sorted((e for e in rec["events"] if e.get("start")), key=lambda e: e["start"])
+        for i, ev in enumerate(ordered):
+            stop = ev.get("stop") or (ordered[i + 1]["start"] if i + 1 < len(ordered) else None)
+            if not stop or ev.get("live") or ev.get("never_live") or (stop - ev["start"]).total_seconds() < 60 * 60:
+                continue
+            text = f"{ev.get('title') or ''} {ev.get('sub') or ''}"
+            if NOT_LIVE_WORDS.search(text) or STUDIO_RE.search(text) or re.search(r"(?i)\b(pre|post)[- ]?match\b", text) \
+                    or re.match(r"(?i)\s*(repeat|replay|highlights)", ev.get("desc") or ""):
+                continue
+            near = [f for f in mine if ev["start"] - timedelta(minutes=30) <= f[0] <= ev["start"] + timedelta(minutes=60)
+                    and stop >= f[0] + timedelta(minutes=60)]
+            if len(near) != 1:
+                continue
+            ko, a, b, comp, _ch = near[0]
+            words = _pl_team_key(text)
+            ka, kb = _pl_team_key(a), _pl_team_key(b)
+            teams_named = bool(ka and kb and ka <= words and kb <= words)
+            if not teams_named:
+                dash = re.search(r"([A-ZÀ-Ý][\w' .]+?)\s+[-\u2013]\s+([A-ZÀ-Ý][\w' .]+)$", text.strip())
+                if re.search(r"\w\s+(?:v|vs\.?)\s+\w", text) or (dash and not re.search(r"(?i)round|match ?day|week|day|session|group|stage|final|leg", dash.group(0))):
+                    continue                                     # it names a match already (a different one, or the same under other names)
+                fam = _comp_tokens(comp.split(" - ")[0]) - _ASTRO_STOP_WORDS
+                have = _comp_tokens(ev.get("title") or "") - _ASTRO_STOP_WORDS
+                if not fam or not have or not (fam <= have or have <= fam):
+                    continue                                     # not the competition
+                ev["title"] = f"{(ev.get('title') or '').rstrip(': ')}: {a} v {b}"
+                named += 1
+            ev["live"] = True
+            n += 1
+            seen.add(rid)
+    if n:
+        print(f"  Channel fixtures: {n} listing(s) on {len(seen)} channel(s) are the match LiveOnSat lists on that channel and are now shown live ({named} given the teams in the title)")
+
+
 def astro_live_from_fixtures(records):
     """28 Nov 2026 (user: Astro Premier League 2's Sunderland vs Tottenham was a live match, shown as a replay): Astro does not always mark a
     live match "(L)". A match ("Competition: A vs B") listed on an Astro channel is live when the fixtures list has that same match kicking off
@@ -9615,6 +9709,49 @@ def add_next_match_blocks(tv):
     return sorted(done.items())
 
 
+# "(Full match replay)" on Premier Sports (28 Nov 2026, user: "check Premier" found 94 repeats of matches already played with no label, Astro has it).
+# A non-live "Competition: A v B" listing of 80 minutes or more is a replay when the fixtures list has that match kicking off at least 90 minutes
+# before the listing starts (and no more than 14 days). Highlights, previews, magazine and studio shows, and anything marked live, are left alone.
+REPLAY_LABEL_CHANNELS = ("UK.PremierSports", "IE.PremierSports")
+REPLAY_SKIP_RE = re.compile(r"(?i)replay|highlights|preview|review|magazine|show\b|pre-match|post-match|classic|greatest|on the fly")
+
+
+def add_replay_labels(tv):
+    """number of titles labelled"""
+    try:
+        rows = [(ko, _pl_team_key(a), _pl_team_key(b)) for ko, a, b, _w in load_all_fixtures()]
+    except Exception:
+        return 0
+    rows = [r for r in rows if r[1] and r[2]]
+    if not rows:
+        return 0
+    same = lambda p_, q_: bool(p_) and bool(q_) and (p_ <= q_ or q_ <= p_)
+    n = 0
+    for p in tv.findall("programme"):
+        if not p.get("channel", "").startswith(REPLAY_LABEL_CHANNELS) or any(c.text == "Live" for c in p.findall("category")):
+            continue
+        ti = p.find("title")
+        title = (ti.text or "") if ti is not None else ""
+        if REPLAY_SKIP_RE.search(title):
+            continue
+        m = re.match(r"^[^:]{3,60}:\s*(.+?)\s+(?:v|vs\.?)\s+(.+?)\s*$", title)
+        if not m:
+            continue
+        try:
+            s = datetime.strptime(p.get("start"), "%Y%m%d%H%M%S %z")
+            e = datetime.strptime(p.get("stop"), "%Y%m%d%H%M%S %z")
+        except (TypeError, ValueError):
+            continue
+        if e - s < timedelta(minutes=80):
+            continue
+        ka, kb = _pl_team_key(m.group(1)), _pl_team_key(m.group(2))
+        if any(s - timedelta(days=14) <= ko <= s - timedelta(minutes=90)
+               and ((same(ka, xa) and same(kb, xb)) or (same(ka, xb) and same(kb, xa))) for ko, xa, xb in rows):
+            ti.text = f"{title} (Full match replay)"
+            n += 1
+    return n
+
+
 # Safeguard (28 Oct 2026): when a source fails for one run (seen 28 Oct 16:03 UTC: Cyta and the
 # Bulgarian site both returned nothing, so 30 channels vanished from the guide until the next run),
 # the channels missing from this run are kept from the previous guide - only their programmes that
@@ -10601,6 +10738,7 @@ def main():
     bein_fixture_titles(records)                    # beIN Malaysia "A vs B - MD5" -> live / competition / description (26 Nov 2026)
     code_titles(records)                            # beIN Indonesia "UEL 2026/27: CRY Vs RSO (L)" (26 Nov 2026)
     astro_malay_titles(records)                     # Astro MY titles in Malay -> English (27 Nov 2026)
+    live_from_channel_fixtures(records)             # the match LiveOnSat lists on this very channel (28 Nov 2026: Premier Sports 1 IE, Motherwell v Hibernian)
     live_from_fixtures_all(records)                 # every channel: a listing that kicks off with a real fixture is live (28 Nov 2026)
     astro_live_from_fixtures(records)               # Astro PL matches that kick off in the fixtures list are live (28 Nov 2026)
     astro_replays(records)                          # Astro PL matches that are not live
@@ -10638,6 +10776,9 @@ def main():
             if idle:
                 count += sum(n for _, n in idle)
                 print(f"Idle-gap fillers: {sum(n for _, n in idle)} blocks on {len(idle)} channel(s)")
+        nr = add_replay_labels(tv)
+        if nr:
+            print(f"Full match replay labels (Premier Sports): {nr}")
         nm = add_next_match_blocks(tv)
         if nm:
             print(f"Next Match blocks: {sum(n for _, n in nm)} on {len(nm)} channel(s)")
