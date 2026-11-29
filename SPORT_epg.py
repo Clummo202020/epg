@@ -476,7 +476,7 @@ SE_CHANNELS = {          # Allente channel number -> (id part, channel name)
     # their numbers aren't known - see FI_CHANNELS)
     # (ATG Live: not in Allente's Swedish guide - removed 30 Oct 2026)
     # (Motorvision TV: not in Allente's guides - it comes from blue TV, CH.MotorvisionTV, see CH_CHANNELS)
-    **{rf"re:TV4\s*Sport\s*Live\s*{n}\b": (f"TV4SportLive{n}", f"TV4 Sport Live {n}") for n in range(1, 5)},
+    # (TV4 Sport Live 1-4: removed 29 Nov 2026 - Allente dropped them and the user deleted them from the playlists)
 }
 NO_CHANNELS = {
     "10099": ("TV2Sport1", "TV 2 Sport 1"), "10021": ("TV2Sport2", "TV 2 Sport 2"),
@@ -2801,6 +2801,66 @@ def _in_live_title(title):
     return title, live
 
 
+# Team abbreviations in Airtel's cricket titles ("IND v AUS", "RR v RCB", "TN v KER") spelled out (29 Nov 2026, user gave the state list).
+# Only when BOTH sides are known, so a title is never half expanded. "NZ" is the North Zone only in a Duleep Trophy title, otherwise New Zealand.
+_IN_TEAMS = {
+    "IND": "India", "AUS": "Australia", "ENG": "England", "SA": "South Africa", "WI": "West Indies", "AFG": "Afghanistan", "BAN": "Bangladesh",
+    "ZIM": "Zimbabwe", "PAK": "Pakistan", "SL": "Sri Lanka", "NEP": "Nepal", "NED": "Netherlands", "USA": "USA", "NZ": "New Zealand",
+    "CSK": "Chennai Super Kings", "DC": "Delhi Capitals", "GT": "Gujarat Titans", "KKR": "Kolkata Knight Riders", "LSG": "Lucknow Super Giants",
+    "MI": "Mumbai Indians", "PBKS": "Punjab Kings", "RCB": "Royal Challengers Bengaluru", "RR": "Rajasthan Royals", "SRH": "Sunrisers Hyderabad",
+    **{k: "Andhra" for k in ("AP", "AND")}, **{k: "Arunachal Pradesh" for k in ("ARUN", "ARP")}, **{k: "Assam" for k in ("ASM", "ASSAM")},
+    **{k: "Baroda" for k in ("BDA", "BRD")}, **{k: "Bengal" for k in ("BEN", "BENG")}, "BIH": "Bihar", **{k: "Chandigarh" for k in ("CDG", "CHD")},
+    **{k: "Chhattisgarh" for k in ("CG", "CHH")}, "DEL": "Delhi", "GOA": "Goa", "GUJ": "Gujarat", **{k: "Haryana" for k in ("HAR", "HRY")},
+    "HP": "Himachal Pradesh", "HYD": "Hyderabad", **{k: "Jammu & Kashmir" for k in ("JK", "J&K")}, **{k: "Jharkhand" for k in ("JHA", "JHK")},
+    **{k: "Karnataka" for k in ("KAR", "KNT")}, "KER": "Kerala", "MP": "Madhya Pradesh", **{k: "Maharashtra" for k in ("MAH", "MAHA")},
+    **{k: "Manipur" for k in ("MNP", "MAN")}, **{k: "Meghalaya" for k in ("MEG", "MGH")}, "MIZ": "Mizoram", "MUM": "Mumbai", "NAG": "Nagaland",
+    **{k: "Odisha" for k in ("ODI", "ORI")}, **{k: "Puducherry" for k in ("PDC", "PON")}, **{k: "Punjab" for k in ("PUN", "PNJ")},
+    **{k: "Railways" for k in ("RLY", "RLYS")}, "RAJ": "Rajasthan", "SAU": "Saurashtra", **{k: "Services" for k in ("SER", "SVCS")}, "SIK": "Sikkim",
+    "TN": "Tamil Nadu", **{k: "Tripura" for k in ("TRI", "TRP")}, "UP": "Uttar Pradesh", **{k: "Uttarakhand" for k in ("UTK", "UKD")}, "VID": "Vidarbha",
+    "ROI": "Rest of India", **{k: "Central Zone" for k in ("CEN", "CZ")}, **{k: "East Zone" for k in ("EST", "EZ")},
+    **{k: "North Zone" for k in ("NTH",)}, "NEZ": "North East Zone", **{k: "South Zone" for k in ("STH", "SZ")}, **{k: "West Zone" for k in ("WST", "WZ")},
+}
+_IN_LIGUE1 = {"OL": "Olympique Lyonnais", "ASM": "AS Monaco", "PSG": "Paris Saint-Germain", "OM": "Marseille", "LOSC": "Lille"}
+_IN_NOT_STATE = {"India", "Australia", "England", "South Africa", "West Indies", "Afghanistan", "Bangladesh", "Zimbabwe", "Pakistan", "Sri Lanka", "Nepal",
+                 "Netherlands", "USA", "New Zealand", "Chennai Super Kings", "Delhi Capitals", "Gujarat Titans", "Kolkata Knight Riders", "Lucknow Super Giants",
+                 "Mumbai Indians", "Punjab Kings", "Royal Challengers Bengaluru", "Rajasthan Royals", "Sunrisers Hyderabad"}
+_IN_STATES = {v for v in _IN_TEAMS.values() if v not in _IN_NOT_STATE}
+_IN_FULL = {**{v.upper(): v for v in _IN_STATES}, "RAILWAY": "Railways", "J&K": "Jammu & Kashmir", "JAMMU AND KASHMIR": "Jammu & Kashmir", "UTTAR PRADESH": "Uttar Pradesh"}
+_IN_VS_RE = re.compile(r"(?<![\w&])([A-Z][A-Za-z&]{1,8}|[A-Z][a-z]+(?: [A-Z][a-z]+)?)(\s+vs?\.?\s+)([A-Z][A-Za-z&]{1,8}|[A-Z][a-z]+(?: [A-Z][a-z]+)?)(?![\w&])")
+
+
+def _in_side(token, title, ligue):
+    zone = re.search(r"(?i)duleep", title) is not None
+    if zone and token == "NZ":
+        return "North Zone"
+    return ligue.get(token) or _IN_TEAMS.get(token) or _IN_FULL.get(token.upper())
+
+
+def _in_domestic(title):
+    """competition note when the title is a state / zone cricket match, else ''"""
+    for m in _IN_VS_RE.finditer(title):
+        a, b = _in_side(m.group(1), title, {}), _in_side(m.group(3), title, {})
+        if a in _IN_STATES and b in _IN_STATES and not re.search(r"(?i)ligue|football|soccer|isl\b", title):
+            comp = ("Syed Mushtaq Ali Trophy (the state T20 competition)" if re.search(r"(?i)SMAT|mushtaq", title)
+                    else "Ranji Trophy (the state first-class competition)" if re.search(r"(?i)ranji", title)
+                    else "Vijay Hazare Trophy (the state one-day competition)" if re.search(r"(?i)vijay\s*hazare|\bVHT\b", title)
+                    else "Duleep Trophy (the zonal first-class competition)" if re.search(r"(?i)duleep", title)
+                    else "Irani Cup (Rest of India v the Ranji Trophy champions)" if re.search(r"(?i)irani", title) else "")
+            return "Indian domestic state cricket" + (f": {comp}" if comp else "") + "."
+    return ""
+
+
+def _in_expand_teams(title):
+    if re.search(r"\b(FC|ISL|SC|AFC)\b", title) and not re.search(r"(?i)ligue\s*1", title):
+        return title                                      # club football ("FC GOA vs Kerala Blasters FC"): left as the channel wrote it
+    def rep(m):
+        a, b = m.group(1), m.group(3)
+        ligue = _IN_LIGUE1 if re.search(r"(?i)ligue\s*1", title) else {}          # football: "OL v ASM" is Lyon v Monaco, not Odisha v Assam
+        la, lb = _in_side(a, title, ligue), _in_side(b, title, ligue)
+        return f"{la}{m.group(2)}{lb}" if la and lb else m.group(0)
+    return _IN_VS_RE.sub(rep, title)
+
+
 def fetch_india_airtel(days, ids, debug=False):
     """{channel number: [{start, stop, title, sub, live, desc}]} from Airtel Xstream (one request per channel and Indian day)"""
     out = {}
@@ -2830,8 +2890,14 @@ def fetch_india_airtel(days, ids, debug=False):
                 if not title or stop <= start:
                     continue
                 title, live = _in_live_title(title)
-                evs[start] = {"start": start, "stop": stop, "title": title, "sub": "", "live": live,
-                              "desc": pick_desc(pr, "desc", "description")}
+                title = re.sub(r"(?i)\bhl(?:ts?|s)\b", "Highlights", title)      # Airtel writes "HLs", "Hlts", "HLTS" (29 Nov 2026, user)
+                title = title.replace("Highlightss", "Highlights")
+                note = _in_domestic(title)                                       # before the teams are spelled out ("JHA v BDA" and "TN v Bihar")
+                title = _in_expand_teams(title)
+                desc = pick_desc(pr, "desc", "description")
+                if note and note.lower() not in (desc or "").lower():
+                    desc = f"{desc.rstrip()} {note}".strip() if desc else note
+                evs[start] = {"start": start, "stop": stop, "title": title, "sub": "", "live": live, "desc": desc}
         if evs:
             out[cid] = [evs[k] for k in sorted(evs)]
     return out
