@@ -2779,7 +2779,80 @@ def tataplay_time(value):
     return datetime.fromisoformat(str(value).replace("Z", "+00:00")).astimezone(timezone.utc)
 
 
+# India, second source (29 Nov 2026): Tata Play's API refuses GitHub's servers (HTTP 403). A probe on the runner showed Airtel Xstream's guide answers,
+# with descriptions (JioTV: HTTP 450, Dish TV: 403). Airtel ids per Tata channel number; the SD feed is used (the HD feed lists the same programmes).
+AIRTEL_EPG = "https://epg.airtel.tv/app/v2/content/channel/epg?channelId={cid}&startTime={start}&endTime={end}"
+AIRTEL_HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+                  "Referer": "https://www.airtelxstream.in/"}
+AIRTEL_IN = {            # Tata Play channel number -> Airtel Xstream channel id
+    "600": "STAR_SPORTS_1", "609": "STAR_SPORTS_2", "664": "STAR_SPORTS_3",
+    "141": "STAR_SPORTS_SELECT_1", "603": "STAR_SPORTS_SELECT_2",
+    "601": "STAR_SPORTS_1_HINDI", "980": "SPORTS18SYMHYP1", "1494": "STAR_SPORTS_KHEL",
+    "150": "SONY_SPORTS_TEN_1", "170": "SONY_SPORTS_TEN_2", "171": "SONY_SPORTS_TEN_3", "610": "SONY_SPORTS_TEN_5",
+    "223": "DD_SPORTS", "693": "EUROSPORT",
+}
+_LIVE_RX = r"\b(live)\b"
+
+
+def _in_live_title(title):
+    """(title without the LIVE tag, live?)"""
+    live = bool(re.match(r"\s*" + _LIVE_RX, title, re.I) or re.search(r"[(\-:]\s*" + _LIVE_RX + r"\s*\)?\s*$", title, re.I))
+    title = re.sub(r"^\s*" + _LIVE_RX + r"\s*[:\-]?\s*|\s*[(\-:]\s*" + _LIVE_RX + r"\s*\)?\s*$", "", title, flags=re.I).strip() or title
+    return title, live
+
+
+def fetch_india_airtel(days, ids, debug=False):
+    """{channel number: [{start, stop, title, sub, live, desc}]} from Airtel Xstream (one request per channel and Indian day)"""
+    out = {}
+    for cid in [c.strip() for c in ids.split(",") if c.strip()]:
+        aid = AIRTEL_IN.get(cid)
+        if not aid:
+            continue
+        evs = {}
+        for day in days:
+            lo = datetime(day.year, day.month, day.day, tzinfo=KOLKATA)
+            ms = lambda d: int(d.timestamp() * 1000)
+            url = AIRTEL_EPG.format(cid="LIVETV_LIVETVCHANNEL_" + aid, start=ms(lo), end=ms(lo + timedelta(days=1)))
+            data = get_json_url(url, AIRTEL_HEADERS, quiet=True) or {}
+            time.sleep(0.5)
+            guide = (data.get("programGuide") if isinstance(data, dict) else None) or {}
+            items = next(iter(guide.values()), []) if isinstance(guide, dict) and guide else []
+            if debug:
+                print(f"  Airtel {IN_CHANNELS.get(cid, (0, cid))[1]} {day}: {len(items)} programmes")
+            if not items and day == days[0]:
+                break
+            for pr in items:
+                try:
+                    start, stop = tataplay_time(pr["startTime"]), tataplay_time(pr["endTime"])
+                except (KeyError, TypeError, ValueError):
+                    continue
+                title = re.sub(r"\s+", " ", pr.get("title") or "").strip()
+                if not title or stop <= start:
+                    continue
+                title, live = _in_live_title(title)
+                evs[start] = {"start": start, "stop": stop, "title": title, "sub": "", "live": live,
+                              "desc": pick_desc(pr, "desc", "description")}
+        if evs:
+            out[cid] = [evs[k] for k in sorted(evs)]
+    return out
+
+
 def fetch_india(days, ids, debug=False):
+    """{channel number: [...]}: Airtel Xstream first, Tata Play for any channel Airtel did not return"""
+    out = {}
+    try:
+        out = fetch_india_airtel(days, ids, debug)
+    except Exception as err:
+        print(f"  India: Airtel Xstream failed ({type(err).__name__}: {err})")
+    left = [c.strip() for c in ids.split(",") if c.strip() and c.strip() not in out]
+    print(f"  India: Airtel Xstream gave {len(out)} channel(s), {sum(len(v) for v in out.values())} programmes"
+          + (f"; Tata Play tried for the other {len(left)}" if left else ""))
+    if left:
+        out.update(fetch_india_tata(days, ",".join(left), debug))
+    return out
+
+
+def fetch_india_tata(days, ids, debug=False):
     """{channel number: [{start, stop, title, sub, live}]}"""
     out = {}
     for cid in [c.strip() for c in ids.split(",") if c.strip()]:
@@ -9651,7 +9724,12 @@ def kickoff_text(dt):
 
 def kickoff_of(match_txt, start):
     """the real kick-off (UTC) of "A vs B" from the fixtures list, within 5 minutes before to 45 minutes after the coverage start - or None"""
-    sides = re.split(r"\s+(?:vs?\.?|-)\s+", match_txt or "", maxsplit=1)
+    txt = match_txt or ""
+    if re.search(r"\s(?:vs?\.?)\s", txt):                 # "Premier League Xtra Select - Arsenal vs Manchester City": drop the part before the dash / full stop
+        txt = re.split(r"\s+-\s+|\.\s+", txt)[-1] if re.search(r"\s+-\s+|\.\s+", txt) else txt
+        sides = re.split(r"\s+vs?\.?\s+", txt, maxsplit=1)
+    else:
+        sides = re.split(r"\s+-\s+", txt, maxsplit=1)
     if len(sides) != 2:
         return None
     ka, kb = _pl_team_key(sides[0]), _pl_team_key(sides[1])
@@ -10317,7 +10395,7 @@ def main():
     ind = {}
     if not args.no_india:
         in_days = [datetime.now(KOLKATA).date() + timedelta(days=i) for i in range(max(args.days, 1))]
-        print(f"India: reading Tata Play guide {in_days[0]} to {in_days[-1]} ...")
+        print(f"India: reading Airtel Xstream (Tata Play as backup) guide {in_days[0]} to {in_days[-1]} ...")
         ind = fetch_india(in_days, args.in_channels, args.debug)
         print(f"  {sum(len(v) for v in ind.values())} programmes on {len(ind)} channel(s)")
     swi = {}
