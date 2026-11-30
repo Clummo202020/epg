@@ -6494,6 +6494,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261201003000 +0000" stop="20261201023000 +0000" channel="MParamount009.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="MParamount010.us">
     <title lang="en">Next Match: Cagliari vs Milan (Mon 30 Nov, 7:45pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -13053,6 +13058,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261201002000 +0000" stop="20261201022000 +0000" channel="MPeacock031.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="MPeacock032.us">
     <title lang="en">Next Event: Sunday Night Football Final (Mon 30 Nov, 4:30am)</title>
     <desc lang="en">Sunday Night Football Final. Starts Mon 30 Nov, 4:30am UK time.</desc>
@@ -13266,10 +13276,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261201000000 +0000" stop="20261201003000 +0000" channel="MPeacock034.us">
-    <title lang="en">Next up: LIVE – NBA. Los Angeles Lakers @ Houston Rockets Rockets (Tue 1 Dec, 12:30am)</title>
+    <title lang="en">Next up: LIVE – NBA. Los Angeles Lakers @ Houston Rockets Rockets (12:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NBA. Los Angeles Lakers @ Houston Rockets Rockets starts Tue 1 Dec, 12:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NBA. Los Angeles Lakers @ Houston Rockets Rockets starts at 12:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261201003000 +0000" stop="20261201023000 +0000" channel="MPeacock034.us">
+    <title lang="en">🔴 LIVE: NBA. Los Angeles Lakers @ Houston Rockets Rockets</title>
+    <sub-title lang="en">NBA</sub-title>
+    <desc lang="en">NBA. Los Angeles Lakers @ Houston Rockets Rockets. Starts Tue 1 Dec, 12:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="MPeacock035.us">
     <title lang="en">Next Game: Performance View: New York Knicks @ Chicago Bulls (Wed 2 Dec, Midnight)</title>
@@ -22826,6 +22843,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261201003000 +0000" stop="20261201023000 +0000" channel="Paramount009.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="Paramount010.us">
     <title lang="en">Next Match: Cagliari vs Milan (Mon 30 Nov, 7:45pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -29385,6 +29407,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261201002000 +0000" stop="20261201022000 +0000" channel="Peacock031.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="Peacock032.us">
     <title lang="en">Next Event: Sunday Night Football Final (Mon 30 Nov, 4:30am)</title>
     <desc lang="en">Sunday Night Football Final. Starts Mon 30 Nov, 4:30am UK time.</desc>
@@ -29598,10 +29625,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261201000000 +0000" stop="20261201003000 +0000" channel="Peacock034.us">
-    <title lang="en">Next up: LIVE – NBA. Los Angeles Lakers @ Houston Rockets Rockets (Tue 1 Dec, 12:30am)</title>
+    <title lang="en">Next up: LIVE – NBA. Los Angeles Lakers @ Houston Rockets Rockets (12:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NBA. Los Angeles Lakers @ Houston Rockets Rockets starts Tue 1 Dec, 12:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NBA. Los Angeles Lakers @ Houston Rockets Rockets starts at 12:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261201003000 +0000" stop="20261201023000 +0000" channel="Peacock034.us">
+    <title lang="en">🔴 LIVE: NBA. Los Angeles Lakers @ Houston Rockets Rockets</title>
+    <sub-title lang="en">NBA</sub-title>
+    <desc lang="en">NBA. Los Angeles Lakers @ Houston Rockets Rockets. Starts Tue 1 Dec, 12:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="Peacock035.us">
     <title lang="en">Next Game: Performance View: New York Knicks @ Chicago Bulls (Wed 2 Dec, Midnight)</title>
