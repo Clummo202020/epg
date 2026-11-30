@@ -12995,6 +12995,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261201013000 +0000" stop="20261201033000 +0000" channel="MPeacock032.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="MPeacock033.us">
     <title lang="en">Next Game: Performance View: Los Angeles Lakers @ Houston Rockets Rockets (Tue 1 Dec, Midnight)</title>
     <desc lang="en">Performance View: Los Angeles Lakers @ Houston Rockets Rockets. Starts Tue 1 Dec, Midnight UK time.</desc>
@@ -22460,10 +22465,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261201000000 +0000" stop="20261201011500 +0000" channel="NFL16.uk">
-    <title lang="en">Next up: LIVE – NFL. Panthers at Buccaneers (Tue 1 Dec, 1:15am)</title>
+    <title lang="en">Next up: LIVE – NFL. Panthers at Buccaneers (1:15am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NFL. Panthers at Buccaneers starts Tue 1 Dec, 1:15am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NFL. Panthers at Buccaneers starts at 1:15am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261201011500 +0000" stop="20261201031500 +0000" channel="NFL16.uk">
+    <title lang="en">🔴 LIVE: NFL. Panthers at Buccaneers</title>
+    <sub-title lang="en">NFL</sub-title>
+    <desc lang="en">NFL. Panthers at Buccaneers. Monday Night Football. Starts Tue 1 Dec, 1:15am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="Paramount009.us">
     <title lang="en">Next Match: Lecce vs Atalanta (Mon 30 Nov, 5:30pm)</title>
@@ -29118,6 +29130,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261201013000 +0000" stop="20261201033000 +0000" channel="Peacock032.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="Peacock033.us">
     <title lang="en">Next Game: Performance View: Los Angeles Lakers @ Houston Rockets Rockets (Tue 1 Dec, Midnight)</title>
     <desc lang="en">Performance View: Los Angeles Lakers @ Houston Rockets Rockets. Starts Tue 1 Dec, Midnight UK time.</desc>
@@ -34355,10 +34372,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261201000000 +0000" stop="20261201011500 +0000" channel="TSN085.ca">
-    <title lang="en">Next up: LIVE – Field Pass with The Pat McAfee Show: Carolina Panthers vs Tampa Bay Buccaneers (Tue 1 Dec, 1:15am)</title>
+    <title lang="en">Next up: LIVE – Field Pass with The Pat McAfee Show: Carolina Panthers vs Tampa Bay Buccaneers (1:15am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Field Pass with The Pat McAfee Show: Carolina Panthers vs Tampa Bay Buccaneers starts Tue 1 Dec, 1:15am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Field Pass with The Pat McAfee Show: Carolina Panthers vs Tampa Bay Buccaneers starts at 1:15am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261201011500 +0000" stop="20261201031500 +0000" channel="TSN085.ca">
+    <title lang="en">🔴 LIVE: Field Pass with The Pat McAfee Show: Carolina Panthers vs Tampa Bay Buccaneers</title>
+    <desc lang="en">Field Pass with The Pat McAfee Show: Carolina Panthers vs Tampa Bay Buccaneers. Starts Tue 1 Dec, 1:15am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261130000000 +0000" stop="20261130020000 +0000" channel="TSN086.ca">
     <title lang="en">Next Match: NCAA Women's Hockey: RPI vs Union (Tue 1 Dec, 4pm)</title>
