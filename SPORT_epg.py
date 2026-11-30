@@ -2840,7 +2840,7 @@ def _in_domestic(title):
     """competition note when the title is a state / zone cricket match, else ''"""
     for m in _IN_VS_RE.finditer(title):
         a, b = _in_side(m.group(1), title, {}), _in_side(m.group(3), title, {})
-        if a in _IN_STATES and b in _IN_STATES and not re.search(r"(?i)ligue|football|soccer|isl\b", title):
+        if a in _IN_STATES and b in _IN_STATES and not re.search(r"(?i)ligue|football|soccer|\bISL\b|\b(?:FC|SC|AFC)\b|super\s+league", title):
             comp = ("Syed Mushtaq Ali Trophy (the state T20 competition)" if re.search(r"(?i)SMAT|mushtaq", title)
                     else "Ranji Trophy (the state first-class competition)" if re.search(r"(?i)ranji", title)
                     else "Vijay Hazare Trophy (the state one-day competition)" if re.search(r"(?i)vijay\s*hazare|\bVHT\b", title)
