@@ -2407,7 +2407,7 @@ def build_xmltv(channels, filler):
 
 # 4K copies of the Premier League clubs' channels (30 Nov 2026, user): every channel of the 20 clubs in PL_TOKEN_CLUBS, in every competition
 # (Prem, Champions League, Europa, Conference, Carabao, FA Cup), is copied under the same id + "4k" ("Arsenal.Prem.9rtt" -> "Arsenal.Prem.9rtt4k").
-# The copy has the same programmes with the 4K sentence added to the END of each description, so a stream that really is 4K UHD is linked by typing
+# The copy has the same programmes; the 4K sentence ends each description, and the "| This match is available on ..." part (the other channels) is dropped, so a stream that really is 4K UHD is linked by typing
 # the id with "4k" on the end. Nothing else about the ids changes. The display name gets " 4K" so the copy can be told apart in any list.
 FOUR_K_SUFFIX = "4k"
 FOUR_K_TEXT = "This stream is broadcast in 4K UHD with Dolby Digital 5.1 audio."
@@ -2438,7 +2438,10 @@ def add_4k_copies(tv):
             q.remove(d)
             q.insert(list(q).index(q.find("title")) + 1 + (1 if q.find("sub-title") is not None else 0), d)
         base = (d.text or "").rstrip()
-        d.text = (base + ("" if not base or base[-1] in ".!?" else ".") + " " if base else "") + FOUR_K_TEXT
+        if " | " in base:                                  # 30 Nov 2026 (user): the "This match is available on ..." part (the other channels) goes; the 4K line takes its place
+            d.text = base.split(" | ", 1)[0].rstrip() + " | " + FOUR_K_TEXT
+        else:
+            d.text = (base + ("" if not base or base[-1] in ".!?" else ".") + " " if base else "") + FOUR_K_TEXT
         tv.append(q)
         added += 1
     return len(chans), added
