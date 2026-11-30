@@ -8371,7 +8371,7 @@ _ASTRO_ROUND_RE = re.compile(r"(?i)\b(Match ?Week|Round|MD|Matchday)\s*(\d+)\s*:
 
 
 def _comp_tokens(name):
-    return frozenset(re.sub(r"[^a-z0-9 ]+", " ", (name or "").lower()).split()) - {"2026", "27"}
+    return frozenset(re.sub(r"[^a-z0-9 ]+", " ", (name or "").lower()).split()) - {"2026", "27", "26"}      # "Premier League 26/27" = the same competition (30 Nov 2026)
 
 
 def astro_replays_all(records):
@@ -9530,6 +9530,9 @@ def build_xmltv(records, suffix, minutes):
             if (cid in PART_TIME_CHANNELS or cid.startswith("CY.")) and PART_TIME_FILLER_RE.match(title or ""):    # the standard "no schedule" wording
                 title, sub = EMPTY_FILLER_SUB, ""
                 about = EMPTY_FILLER_DESC.format(name=name)
+                if cid.startswith("HK.NowSports4K"):                     # 30 Nov 2026 (user)
+                    about = ("No 4K broadcast is listed for this channel at the moment. Live 4K events (Premier League matches, Formula 1 "
+                             "and other big events) will appear here when Now Sports publishes the schedule.")
                 if re.fullmatch(r"HK\.NowSportsPL[1-9]", cid):          # Premier League match channels (27 Nov 2026, user)
                     about = ("No Premier League matches are listed for this channel at the moment. Matches will appear here when "
                              "Now Sports publishes the schedule (the channel only runs when a match is on).")
@@ -9693,6 +9696,7 @@ CY_CLUB_TV_NAMES["manutd"] = CY_CLUB_TV_NAMES["man utd"]
 PART_TIME_CHANNELS = (
                       # Hong Kong, Now Sports Premier League 1-9 / TV (27 Nov 2026, user): "Stay tuned for the next broadcast" between matches
                       *(f"HK.NowSportsPL{n}" for n in range(1, 10)), "HK.NowSportsPLTV",
+                      "HK.NowSports4K1", "HK.NowSports4K2", "HK.NowSports4K3",           # 30 Nov 2026 (user): a "Next ..." filler on Now Sports 4K 1 and 2
                       "SG.beINSPORTS4", "SG.beINSPORTS5", "HK.beINSPORTS3", "HK.beINSPORTS4", "HK.beINSPORTS5",
                       # StarHub's own "End of Transmission" blocks (3 Nov 2026: user asked for Hub Premier 2 and Hub Sports 8;
                       # the same blocks are on Hub Premier 2-6 and Hub Sports 3-8, so all of them)
@@ -9778,7 +9782,7 @@ def add_idle_gap_fillers(tv):
 # standard "no schedule" block that is followed by a live programme names it instead - "Crystal Palace vs Hull City (Sun 29 Nov, 1:55pm)" with the
 # description "Next Match: Crystal Palace vs Hull City, Premier League 2026/27 - MW12. Coverage from Sun 29 Nov, 1:55pm UK time." Astro's pop-up Premier
 # League channels get the same wording from astro_matchday(). Runs on the finished guide, after the idle-gap fillers. Log: "Next Match blocks: N on M channel(s)".
-NEXT_MATCH_CHANNELS = ("SG.HubPremier", "SG.HubSports", "HK.NowSportsPL")
+NEXT_MATCH_CHANNELS = ("SG.HubPremier", "SG.HubSports", "HK.NowSportsPL", "HK.NowSports4K")   # Now Sports 4K 1-3 added 30 Nov 2026 (user)
 NEXT_MATCH_ROUND_RE = re.compile(r"^(.*?)\s*\((MW\d+|Round \d+|Match Week \d+)\)\s*[-\u2013]\s*(.+)$")
 
 
@@ -9839,6 +9843,12 @@ def add_next_match_blocks(tv):
             continue
         mm = NEXT_MATCH_ROUND_RE.match(nxt[1])
         match_txt, extra = (mm.group(1), f"{mm.group(3)} \u2013 {mm.group(2)}") if mm else (nxt[1], "")
+        label = "Next Match"
+        if cid.startswith("HK.NowSports4K"):                 # "Premier League. A v B" -> "A v B" + "Premier League"; "[4K] Formula 1 ..." is not a match
+            t4 = re.sub(r"^\[4K\]\s*", "", match_txt)
+            m4 = re.match(r"^(Premier League)\.\s+(.+)$", t4)
+            match_txt, extra = (m4.group(2), m4.group(1)) if m4 else (t4, extra)
+            label = "Next Match" if re.search(r"\sv(?:s\.?)?\s", match_txt) else "Next Live Event"
         ko = kickoff_of(match_txt, nxt[0])
         when_txt = kickoff_text(ko) if ko else kickoff_text(nxt[0])
         tail = f"{when_txt.replace(', ', ', Kick Off ', 1)}." if ko else f"Coverage from {when_txt}."          # no kick-off known: the coverage start
@@ -9847,7 +9857,7 @@ def add_next_match_blocks(tv):
             for el in p.findall(tag):
                 p.remove(el)
         d = ET.Element("desc", {"lang": "en"})
-        d.text = f"Next Match: {match_txt}{', ' + extra if extra else ''}. {tail}"
+        d.text = f"{label}: {match_txt}{', ' + extra if extra else ''}. {tail}"
         p.insert(list(p).index(p.find("title")) + 1, d)
         done[cid] = done.get(cid, 0) + 1
     return sorted(done.items())
@@ -9855,7 +9865,7 @@ def add_next_match_blocks(tv):
 
 # Now Sports Premier League 1-9 (29 Nov 2026, user): a live match's description ends "Coverage from 7:20pm." (the start of the pre-match show). When the
 # fixtures list knows the kick-off, the line says "Kick Off 7:30pm." instead - the same wording as the Next Match blocks.
-NOW_KICKOFF_CHANNELS = ("HK.NowSportsPL",)
+NOW_KICKOFF_CHANNELS = ("HK.NowSportsPL", "HK.NowSports4K")       # 4K 1-3 added 30 Nov 2026
 NOW_COVERAGE_RE = re.compile(r"Coverage from:?\s*\d{1,2}(?::\d{2})?\s*[ap]m\.?", re.I)
 
 
