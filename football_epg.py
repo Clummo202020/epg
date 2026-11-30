@@ -49,6 +49,7 @@ used for SSL certificates if installed). On Windows: pip install tzdata
 """
 
 import argparse
+import copy
 import csv
 import json
 import os
@@ -1568,11 +1569,9 @@ def setanta_channel(matches):
 # One-off listings (21 Nov 2026, user): a single match on its own channel with its own id (random 4-character token). Shown as
 # "Next Match: A v B (Tue 24 Nov, 1pm)" until 10 minutes before kick-off, "LIVE: A v B" for the match, then the idle text. Add a row to ONE_OFFS;
 # remove it after the match (the channel then disappears from the guide).
-ONE_OFFS = [
-    {"id": "ArsenalU19DortmundU19.p5w2", "name": "Arsenal U19 v Dortmund U19", "comp": "UEFA Youth League",
-     "title": "Arsenal U19 v Dortmund U19", "kickoff": (2026, 11, 24, 13, 0), "minutes": 120, "on": "TNT Sports 2",
-     "where": "Meadow Park"},
-]
+ONE_OFFS = []       # empty 30 Nov 2026 (user): the Arsenal U19 v Dortmund U19 row (ArsenalU19DortmundU19.p5w2, Tue 24 Nov) is removed - the match was over.
+#   Row format, for the next one: {"id": "<Name>.<token>", "name": "A v B", "comp": "UEFA Youth League", "title": "A v B",
+#   "kickoff": (2026, 11, 24, 13, 0), "minutes": 120, "on": "TNT Sports 2", "where": "Meadow Park"}
 
 
 def one_off_channel(o):
@@ -2406,6 +2405,45 @@ def build_xmltv(channels, filler):
     return tv, count
 
 
+# 4K copies of the Premier League clubs' channels (30 Nov 2026, user): every channel of the 20 clubs in PL_TOKEN_CLUBS, in every competition
+# (Prem, Champions League, Europa, Conference, Carabao, FA Cup), is copied under the same id + "4k" ("Arsenal.Prem.9rtt" -> "Arsenal.Prem.9rtt4k").
+# The copy has the same programmes with the 4K sentence added to the END of each description, so a stream that really is 4K UHD is linked by typing
+# the id with "4k" on the end. Nothing else about the ids changes. The display name gets " 4K" so the copy can be told apart in any list.
+FOUR_K_SUFFIX = "4k"
+FOUR_K_TEXT = "This stream is broadcast in 4K UHD with Dolby Digital 5.1 audio."
+
+
+def add_4k_copies(tv):
+    """(channels added, programmes added)"""
+    exts = {v[1] for v in COMPETITIONS.values()} | {"FACup", "Carabao"}
+    want = {club_id(club, ext) for club in PL_TOKEN_CLUBS for ext in exts}
+    is_pl = lambda cid: any(cid == w or re.fullmatch(re.escape(w) + r"Run\d+", cid) for w in want)
+    chans = [c for c in tv.findall("channel") if is_pl(c.get("id", ""))]
+    ids = {c.get("id") for c in chans}
+    last = max((i for i, el in enumerate(list(tv)) if el.tag == "channel"), default=-1)
+    for k, c in enumerate(chans, 1):                              # new channels directly after the last channel (XMLTV: channels, then programmes)
+        n = copy.deepcopy(c)
+        n.set("id", c.get("id") + FOUR_K_SUFFIX)
+        dn = n.find("display-name")
+        if dn is not None and dn.text:
+            dn.text = f"{dn.text} 4K"
+        tv.insert(last + k, n)
+    added = 0
+    for p in [p for p in tv.findall("programme") if p.get("channel") in ids]:
+        q = copy.deepcopy(p)
+        q.set("channel", p.get("channel") + FOUR_K_SUFFIX)
+        d = q.find("desc")
+        if d is None:
+            d = ET.SubElement(q, "desc", {"lang": "en"})
+            q.remove(d)
+            q.insert(list(q).index(q.find("title")) + 1 + (1 if q.find("sub-title") is not None else 0), d)
+        base = (d.text or "").rstrip()
+        d.text = (base + ("" if not base or base[-1] in ".!?" else ".") + " " if base else "") + FOUR_K_TEXT
+        tv.append(q)
+        added += 1
+    return len(chans), added
+
+
 def write_xml(tv, path):
     ET.indent(tv, space="  ")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
@@ -2502,6 +2540,9 @@ def main():
         sys.exit("No fixtures found in this date range - try a longer --days.")
 
     tv, count = build_xmltv(channels, filler=not args.no_filler)
+    n4k, p4k = add_4k_copies(tv)
+    print(f"4K copies (ids ending {FOUR_K_SUFFIX}): {n4k} channel(s), {p4k} programme(s)")
+    count += p4k
     if args.unique:
         out_path = unique_path("football_epg.xml" if args.out == OUTPUT_NAME else args.out)
     else:
