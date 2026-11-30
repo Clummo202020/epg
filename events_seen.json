@@ -1,73 +1,37 @@
 {
- "CASOCCERPPV25.ca": {
-  "name": "Live | HSBC Rugby SVNS 3 Dubai: Day 1 - Pool Play | all | 8K EXCLUSIVE | CA: SOCCER PPV 25",
-  "seen": "2026-11-27T16:37:38+00:00"
+ "CASOCCERPPV35.ca": {
+  "name": "Live | Final: Italy vs. Spain | all | 8K EXCLUSIVE | CA: SOCCER PPV 35",
+  "seen": "2026-11-30T10:07:30+00:00"
  },
- "CASOCCERPPV26.ca": {
-  "name": "Live | The Crown Prince Cup | all | 8K EXCLUSIVE | CA: SOCCER PPV 26",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV27.ca": {
-  "name": "Live | Formula 1 Driver Tracker-Qatar Grand Prix, Practice 1 | all | 8K EXCLUSIVE | CA: SOCCER PPV 27",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV28.ca": {
-  "name": "Live | Formula 1 Bonus Pit Lane-Qatar Grand Prix, Practice 1 | all | 8K EXCLUSIVE | CA: SOCCER PPV 28",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV29.ca": {
-  "name": "Live | Formula 1 Bonus On-Board Camera-Lando Norris: Qatar Grand Prix, Practice 1 | all | 8K EXCLUSIVE | CA: SOCCER PPV 29",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV30.ca": {
-  "name": "Live | Formula 1 Bonus On-Board Camera-Max Verstappen: Qatar Grand Prix, Practice 1 | all | 8K EXCLUSIVE | CA: SOCCER PPV 30",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV31.ca": {
-  "name": "Live | Formula 1 Bonus On-Board Camera-Lance Stroll: Qatar Grand Prix, Practice 1 | all | 8K EXCLUSIVE | CA: SOCCER PPV 31",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV32.ca": {
-  "name": "Live | Formula 1 Timing Channel-Qatar Grand Prix, Practice 1 | all | 8K EXCLUSIVE | CA: SOCCER PPV 32",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV33.ca": {
-  "name": "Live | Formula 1 Mixed On-Board Camera-Qatar Grand Prix, Practice 1 | all | 8K EXCLUSIVE | CA: SOCCER PPV 33",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV4.ca": {
-  "name": "Live | ACC Mens Asia Cup Rising Stars 2026 - 2nd Semi-Final - Pakistan A vs Bangladesh A | all | 8K EXCLUSIVE | CA: SOCCER PPV 4",
-  "seen": "2026-11-27T16:37:38+00:00"
- },
- "CASOCCERPPV6.ca": {
-  "name": "Live | China vs. Great Britain | all | 8K EXCLUSIVE | CA: SOCCER PPV 6",
-  "seen": "2026-11-27T16:37:38+00:00"
+ "CASOCCERPPV68.ca": {
+  "name": "Live | India tour of New Zealand 2026 - 2nd Test - New Zealand vs India | all | 8K EXCLUSIVE | CA: SOCCER PPV 68",
+  "seen": "2026-11-30T10:07:30+00:00"
  },
  "_timing": {
-  "updated": "2026-11-30T09:37:20Z",
+  "updated": "2026-11-30T10:07:19Z",
   "groups": {
    "AppleMLS": {
     "n": 8,
-    "missed": 24,
+    "missed": 20,
     "applied": true,
     "median": -5,
     "min": -5,
     "max": -5
    },
    "CASOCCERPPV": {
-    "n": 3,
-    "missed": 21,
+    "n": 5,
+    "missed": 64,
     "applied": true,
-    "median": 60,
-    "min": -34,
-    "max": 668
+    "median": 45,
+    "min": -79,
+    "max": 60
    },
    "ESPNPPV": {
-    "n": 10,
-    "missed": 58,
+    "n": 6,
+    "missed": 94,
     "applied": false,
-    "median": -30,
-    "min": -30,
+    "median": -5,
+    "min": -10,
     "max": 0
    },
    "MLB": {
@@ -76,61 +40,59 @@
     "applied": false
    },
    "NBA": {
-    "n": 0,
-    "missed": 9,
-    "applied": false
-   },
-   "NFL": {
-    "n": 11,
-    "missed": 1,
+    "n": 10,
+    "missed": 0,
     "applied": false,
     "median": 0,
     "min": 0,
     "max": 0
    },
-   "PPVEVENT": {
-    "n": 0,
-    "missed": 5,
-    "applied": false
+   "NFL": {
+    "n": 2,
+    "missed": 0,
+    "applied": false,
+    "median": 0,
+    "min": 0,
+    "max": 0
    },
    "Paramount": {
     "n": 38,
-    "missed": 76,
+    "missed": 56,
     "applied": true,
     "median": 50,
     "min": 0,
     "max": 50
    },
    "Peacock": {
-    "n": 12,
-    "missed": 50,
+    "n": 20,
+    "missed": 42,
     "applied": true,
     "median": -10,
     "min": -80,
     "max": 0
    },
    "SN": {
-    "n": 16,
-    "missed": 1,
+    "n": 14,
+    "missed": 2,
     "applied": true,
     "median": 0,
-    "min": 0,
+    "min": -30,
     "max": 0
    },
    "STAN": {
-    "n": 22,
-    "missed": 45,
+    "n": 30,
+    "missed": 38,
     "applied": true,
     "median": -10,
     "min": -75,
     "max": -5
    },
    "TSN": {
-    "n": 2,
-    "missed": 49,
+    "n": 7,
+    "missed": 35,
     "applied": true,
-    "median": -8,
-    "min": -12,
+    "median": -12,
+    "min": -30,
     "max": -5
    },
    "UEFA": {
@@ -140,7 +102,7 @@
    }
   },
   "check": {
-   "compared": 39,
+   "compared": 50,
    "differ": 0,
    "examples": []
   }
