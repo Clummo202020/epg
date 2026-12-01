@@ -6412,6 +6412,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261202001500 +0000" stop="20261202021500 +0000" channel="CASOCCERPPV78.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261130194500 +0000" stop="20261130214500 +0000" channel="CASOCCERPPV84.ca">
     <title lang="en">🔴 LIVE: Cagliari vs Milan</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -39469,6 +39474,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261202001500 +0000" stop="20261202021500 +0000" channel="TSN029.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261201000000 +0000" stop="20261201020000 +0000" channel="TSN030.ca">
     <title lang="en">Next Match: NCAA Women's Hockey: RPI vs Union (Tue 1 Dec, 4pm)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -39844,10 +39854,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261202000000 +0000" stop="20261202003000 +0000" channel="TSN035.ca">
-    <title lang="en">Next up: LIVE – NCAA Men's Basketball: Arkansas vs North Carolina (Wed 2 Dec, 12:30am)</title>
+    <title lang="en">Next up: LIVE – NCAA Men's Basketball: Arkansas vs North Carolina (12:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NCAA Men's Basketball: Arkansas vs North Carolina starts Wed 2 Dec, 12:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NCAA Men's Basketball: Arkansas vs North Carolina starts at 12:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202003000 +0000" stop="20261202023000 +0000" channel="TSN035.ca">
+    <title lang="en">🔴 LIVE: NCAA Men's Basketball: Arkansas vs North Carolina</title>
+    <sub-title lang="en">NCAA</sub-title>
+    <desc lang="en">NCAA Men's Basketball: Arkansas vs North Carolina. Starts Wed 2 Dec, 12:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261201000000 +0000" stop="20261201020000 +0000" channel="TSN036.ca">
     <title lang="en">Next Game: NBA on TSN: New York Knicks @ Chicago Bulls (Wed 2 Dec, 1am)</title>
