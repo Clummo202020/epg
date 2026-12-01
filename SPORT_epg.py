@@ -9892,6 +9892,130 @@ def add_now_kickoff_lines(tv):
     return n
 
 
+# Cytavision Sport 1-8 / Premier League (1 Dec 2026, user): a live match said only "Coverage from: 8pm." It now says "Kick Off 8pm." (when the fixtures list knows
+# the kick-off) and, for a live Premier League match, a fuller description: "Premier League 2026-27, Matchweek 13: Coventry City v Ipswich Town, live from
+# Coventry Building Society Arena. Kick Off 8pm. Commentary in English." Round, full team names and stadium come from the football guide's live listing for
+# the same match (if it is not found, the Cyta names are used and the stadium and round are left out). Log: "Cytavision: N live description(s) ...".
+CYTA_DESC_CHANNELS = ("CY.Cytavision",)
+CYTA_COVERAGE_RE = re.compile(r"^Coverage from:?\s*\d{1,2}(?::\d{2})?\s*[ap]m\.?$", re.I)
+_PL_LIVE_INFO = None
+
+
+def load_pl_live_info():
+    """[(start UTC, home words, away words, home, away, stadium, round)] from the football guide's live Premier League listings (one per match)"""
+    global _PL_LIVE_INFO
+    if _PL_LIVE_INFO is not None:
+        return _PL_LIVE_INFO
+    _PL_LIVE_INFO = []
+    try:
+        if os.path.exists(FOOTBALL_GUIDE):
+            with open(FOOTBALL_GUIDE, encoding="utf-8") as f:
+                text = f.read()
+        else:
+            req = urllib.request.Request(FOOTBALL_GUIDE_URL, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                text = r.read().decode("utf-8", "replace")
+    except Exception as err:
+        print(f"  NOTE: football guide not available for Cytavision descriptions ({err})")
+        return _PL_LIVE_INFO
+    seen = set()
+    for m in re.finditer(r'<programme start="(\d{14}) ([+-]\d{4})"[^>]*>\s*<title[^>]*>\U0001F534 LIVE: ([^<]*)</title>'
+                         r'\s*<sub-title[^>]*>(Premier League[^<]*)</sub-title>\s*<desc[^>]*>([^<]*)', text):
+        sides = re.split(r"\s+(?:v|vs\.?)\s+", html.unescape(m.group(3)), maxsplit=1)
+        if len(sides) != 2 or m.group(3) in seen:
+            continue
+        seen.add(m.group(3))
+        start = datetime.strptime(m.group(1) + m.group(2), "%Y%m%d%H%M%S%z")
+        rnd = re.search(r"\((Matchweek \d+)\)", html.unescape(m.group(4)))
+        ven = re.match(r"LIVE from (.+?)\. Premier League", html.unescape(m.group(5)))
+        _PL_LIVE_INFO.append((start, _team_words(sides[0]), _team_words(sides[1]), sides[0].strip(), sides[1].strip(),
+                              ven.group(1).strip() if ven else "", rnd.group(1) if rnd else ""))
+    return _PL_LIVE_INFO
+
+
+_ENGLISH_CLUBS = None
+ENGLISH_COMP_RE = re.compile(r"(?i)premier league|fa cup|efl|league cup|carabao|championship\b.*\b(england|english)|^(?:sky bet )?(?:championship|league one|league two)\b")
+
+
+def english_clubs():
+    """{team keys} of the 92 league clubs, read from the football guide's channel names ("Arsenal Premier League", "Barnet League Two")"""
+    global _ENGLISH_CLUBS
+    if _ENGLISH_CLUBS is not None:
+        return _ENGLISH_CLUBS
+    _ENGLISH_CLUBS = set()
+    try:
+        if os.path.exists(FOOTBALL_GUIDE):
+            with open(FOOTBALL_GUIDE, encoding="utf-8") as f:
+                text = f.read()
+        else:
+            req = urllib.request.Request(FOOTBALL_GUIDE_URL, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                text = r.read().decode("utf-8", "replace")
+        for m in re.finditer(r'<display-name[^>]*>([^<]+?) (?:Premier League|Championship|League One|League Two)</display-name>', text):
+            k = _pl_team_key(html.unescape(m.group(1)))
+            if k:
+                _ENGLISH_CLUBS.add(k)
+    except Exception as err:
+        print(f"  NOTE: football guide not available for English clubs ({err})")
+    return _ENGLISH_CLUBS
+
+
+def _is_english_match(sub, a, b):
+    """an English competition, or at least one English league club (so Europe is covered too)"""
+    if ENGLISH_COMP_RE.search(sub or ""):
+        return True
+    same = lambda p_, q_: bool(p_) and bool(q_) and (p_ <= q_ or q_ <= p_)
+    clubs = english_clubs()
+    return any(same(_pl_team_key(t), c) for t in (a, b) for c in clubs)
+
+
+def _kick_text(dt):
+    uk = dt.astimezone(LONDON)
+    return f"{uk.hour % 12 or 12}{'' if uk.minute == 0 else ':%02d' % uk.minute}{'pm' if uk.hour >= 12 else 'am'}"
+
+
+def add_cyta_live_descriptions(tv):
+    """(live descriptions rewritten, of which Premier League with stadium / round)"""
+    n_all = n_pl = 0
+    for p in tv.findall("programme"):
+        ch = p.get("channel", "")
+        if not ch.startswith(CYTA_DESC_CHANNELS) or not any(c.text == "Live" for c in p.findall("category")):
+            continue
+        d = p.find("desc")
+        title = re.sub(r"^\U0001F534\s*LIVE:\s*", "", p.findtext("title") or "").strip()
+        if d is None or not d.text or not CYTA_COVERAGE_RE.match(d.text.strip()):
+            continue
+        try:
+            s = datetime.strptime(p.get("start"), "%Y%m%d%H%M%S %z")
+        except (TypeError, ValueError):
+            continue
+        pl_title = bool(re.match(r"Premier League:\s", title))
+        title = re.sub(r"^Premier League:\s*", "", title)                  # the Premier League channel writes "Premier League: A vs B"
+        sides = re.split(r"\s+(?:v|vs\.?)\s+", title, maxsplit=1)
+        sub = p.findtext("sub-title") or ""
+        is_pl = (sub.startswith("Premier League") or pl_title) and len(sides) == 2
+        cov = d.text.strip().replace("Coverage from:", "Coverage from")
+        if len(sides) != 2:                                  # not a match (racing, UFC ...): kept, only the Sports 3 note is added
+            continue                                         # not a match (racing, UFC ...): left as it was
+        ko = kickoff_of(title, s)
+        home, away, venue, lead = sides[0].strip(), sides[1].strip(), "", sub
+        if is_pl:
+            ka, kb = _team_words(sides[0]), _team_words(sides[1])
+            info = next((x for x in load_pl_live_info() if abs((x[0] - s).total_seconds()) <= 4 * 3600
+                         and ((ka & x[1] and kb & x[2]) or (ka & x[2] and kb & x[1]))), None)
+            if info:
+                home, away, venue = info[3], info[4], info[5]
+                lead = f"{sub if sub.startswith('Premier League') else 'Premier League'}{', ' + info[6] if info[6] else ''}"
+            n_pl += 1
+        txt = f"{lead}: {home} v {away}" if lead else f"{home} v {away}"
+        if venue:
+            txt += f", live from {venue}"
+        txt += f". Kick Off {_kick_text(ko)}." if ko else f". {cov}"
+        d.text = txt + (" Commentary in English." if ch == "CY.CytavisionSports3" and _is_english_match(sub, home, away) else "")
+        n_all += 1
+    return n_all, n_pl
+
+
 # "(Full match replay)" on Premier Sports (28 Nov 2026, user: "check Premier" found 94 repeats of matches already played with no label, Astro has it).
 # A non-live "Competition: A v B" listing of 80 minutes or more is a replay when the fixtures list has that match kicking off at least 90 minutes
 # before the listing starts (and no more than 14 days). Highlights, previews, magazine and studio shows, and anything marked live, are left alone.
@@ -10965,6 +11089,9 @@ def main():
         nm = add_next_match_blocks(tv)
         if nm:
             print(f"Next Match blocks: {sum(n for _, n in nm)} on {len(nm)} channel(s)")
+        ck, cp = add_cyta_live_descriptions(tv)
+        if ck or cp:
+            print(f"Cytavision: {ck} live description(s) rewritten ('Kick Off', competition, English commentary note on Sports 3), {cp} Premier League with stadium / round")
         nk = add_now_kickoff_lines(tv)
         if nk:
             print(f"Now Sports Premier League: {nk} live description(s) given the kick-off time instead of 'Coverage from'")
