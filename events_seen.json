@@ -8,7 +8,7 @@
   "seen": "2026-11-30T10:07:30+00:00"
  },
  "_timing": {
-  "updated": "2026-12-01T13:07:20Z",
+  "updated": "2026-12-01T13:37:24Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -19,12 +19,12 @@
     "max": -5
    },
    "CASOCCERPPV": {
-    "n": 31,
-    "missed": 38,
+    "n": 34,
+    "missed": 35,
     "applied": true,
-    "median": -352,
-    "min": -592,
-    "max": 98
+    "median": -344,
+    "min": -712,
+    "max": 128
    },
    "ESPNPPV": {
     "n": 4,
