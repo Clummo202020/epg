@@ -8,23 +8,23 @@
   "seen": "2026-11-30T10:07:30+00:00"
  },
  "_timing": {
-  "updated": "2026-12-01T04:37:20Z",
+  "updated": "2026-12-01T05:07:28Z",
   "groups": {
    "AppleMLS": {
-    "n": 8,
-    "missed": 20,
+    "n": 6,
+    "missed": 22,
     "applied": true,
     "median": -5,
-    "min": -5,
+    "min": -35,
     "max": -5
    },
    "CASOCCERPPV": {
-    "n": 10,
-    "missed": 59,
+    "n": 11,
+    "missed": 58,
     "applied": true,
-    "median": -17,
+    "median": -79,
     "min": -712,
-    "max": 338
+    "max": 368
    },
    "ESPNPPV": {
     "n": 6,
@@ -56,12 +56,12 @@
     "max": 0
    },
    "Paramount": {
-    "n": 38,
-    "missed": 56,
+    "n": 70,
+    "missed": 24,
     "applied": true,
     "median": 50,
     "min": 0,
-    "max": 50
+    "max": 185
    },
    "Peacock": {
     "n": 20,
