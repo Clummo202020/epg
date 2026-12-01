@@ -6210,6 +6210,33 @@ def nz_session(title, sub):
     return title, sub
 
 
+NZ_SVNS_TITLE = re.compile(r"(?i)^HSBC\s+(?:World\s+Rugby\s+)?(?:Sevens\s+Series|SVNS)\b")
+NZ_SVNS_SUB = re.compile(r"^(?:HSBC\s+)?SVNS\s*[:\-]?\s*(?P<city>.+?)\s+(?P<part>Day\s+\d+\b.*|(?:Event|Men['\u2019]s|Women['\u2019]s|Final|Highlights|Review).*)$", re.I)
+
+
+def nz_sevens(title, sub, about):
+    """Sky NZ (1 Dec 2026, user): title "HSBC World Rugby Sevens Series" + secondary "SVNS: Dubai Day 2" ->
+    "Rugby Sevens: HSBC SVNS Dubai - Day 2" (secondary "HSBC World Rugby Sevens Series"), with a fuller description."""
+    if not NZ_SVNS_TITLE.match(title or ""):
+        return title, sub, about
+    m = NZ_SVNS_SUB.match((sub or "").strip())
+    if not m:
+        return title, sub, about
+    city, part = m["city"].strip(), m["part"].strip()
+    venue = re.search(r"\bat\s+([A-Z][^.]*?)\.?\s*$", about or "")
+    where = f", from {venue.group(1).strip()}" if venue else ""
+    ev = f"HSBC SVNS {city}, part of the HSBC World Rugby Sevens Series"
+    if re.match(r"(?i)day\s+\d+", part):
+        text = f"Coverage of {part[:1].upper() + part[1:]} of the {ev}{where}. The world's top men's and women's sevens teams compete for series points."
+    elif re.search(r"(?i)highlights", part):
+        what = re.sub(r"(?i)\s*highlights.*$", "", part).strip().lower()
+        what = "" if what in ("", "event") else f" of the {what}"
+        text = f"Highlights{what} from the {ev}{where}."
+    else:
+        text = f"Coverage of the {ev}{where}."
+    return f"Rugby Sevens: HSBC SVNS {city} - {part}", "HSBC World Rugby Sevens Series", text
+
+
 def nz_teams_first(title, sub):
     """Sky NZ: title "Premier League" + secondary "Premier League: Spurs v Crystal Palace" ->
     title "Spurs v Crystal Palace", secondary "Premier League" (28 Oct 2026). Only for the
@@ -9520,6 +9547,7 @@ def build_xmltv(records, suffix, minutes):
                 sub = nz_sub(sub)                               # "PL:" -> "Premier League:"
                 title, sub = nz_teams_first(title, sub)         # teams in the title
                 title, sub = nz_session(title, sub)             # "X: D9 Aft" -> "Day 9, Afternoon"
+                title, sub, about = nz_sevens(title, sub, about)   # "HSBC World Rugby Sevens Series" + "SVNS: Dubai Day 2" (1 Dec 2026, user)
             sub = carabao_name(sub, title, ev["start"])          # "Carabao Cup 4th Round"
             about = carabao_name(about, title, ev["start"])
             about = fuller_about(title, about)                    # "M4." -> "Coverage of the FIP World Cup Qatar 2026."
@@ -9782,7 +9810,7 @@ def add_idle_gap_fillers(tv):
 # standard "no schedule" block that is followed by a live programme names it instead - "Crystal Palace vs Hull City (Sun 29 Nov, 1:55pm)" with the
 # description "Next Match: Crystal Palace vs Hull City, Premier League 2026/27 - MW12. Coverage from Sun 29 Nov, 1:55pm UK time." Astro's pop-up Premier
 # League channels get the same wording from astro_matchday(). Runs on the finished guide, after the idle-gap fillers. Log: "Next Match blocks: N on M channel(s)".
-NEXT_MATCH_CHANNELS = ("SG.HubPremier", "SG.HubSports", "HK.NowSportsPL", "HK.NowSports4K")   # Now Sports 4K 1-3 added 30 Nov 2026 (user)
+NEXT_MATCH_CHANNELS = ("SG.HubPremier", "SG.HubSports", "HK.NowSportsPL", "HK.NowSports4K", "UK.TNTSports5")   # Now Sports 4K 1-3 added 30 Nov 2026 (user)
 NEXT_MATCH_ROUND_RE = re.compile(r"^(.*?)\s*\((MW\d+|Round \d+|Match Week \d+)\)\s*[-\u2013]\s*(.+)$")
 
 
@@ -9849,6 +9877,8 @@ def add_next_match_blocks(tv):
             m4 = re.match(r"^(Premier League)\.\s+(.+)$", t4)
             match_txt, extra = (m4.group(2), m4.group(1)) if m4 else (t4, extra)
             label = "Next Match" if re.search(r"\sv(?:s\.?)?\s", match_txt) else "Next Live Event"
+        if cid == "UK.TNTSports5":                          # 1 Dec 2026 (user): the overflow channel names its next event, whatever the sport
+            label = "Next Event"
         ko = kickoff_of(match_txt, nxt[0])
         when_txt = kickoff_text(ko) if ko else kickoff_text(nxt[0])
         tail = f"{when_txt.replace(', ', ', Kick Off ', 1)}." if ko else f"Coverage from {when_txt}."          # no kick-off known: the coverage start
@@ -10016,11 +10046,66 @@ def add_cyta_live_descriptions(tv):
     return n_all, n_pl
 
 
+# Every channel (1 Dec 2026, user: Sky Sport 9 NZ's Brentford v Arsenal said "Coverage from: 8:05pm" when the kick-off is 8:15pm): a live match whose description
+# ends "Coverage from: 8:05pm." says "Kick Off 8:15pm." instead when the fixtures list knows the kick-off (within 5 minutes before to 45 minutes after the coverage
+# start). Anything without a known kick-off keeps its "Coverage from". Runs on the finished guide. Log: "Kick-off times given ...".
+ANY_COVERAGE_RE = re.compile(r"\s*Coverage from:?\s*\d{1,2}(?::\d{2})?\s*[ap]m\.?\s*$", re.I)
+
+
+def add_kickoff_lines_everywhere(tv):
+    """number of descriptions changed"""
+    n = 0
+    for p in tv.findall("programme"):
+        if not any(c.text == "Live" for c in p.findall("category")):
+            continue
+        d = p.find("desc")
+        if d is None or not d.text or not ANY_COVERAGE_RE.search(d.text):
+            continue
+        title = re.sub(r"^\U0001F534\s*LIVE:\s*|^LIVE:\s*", "", p.findtext("title") or "").strip()
+        title = re.sub(r"^[^:]{2,40}:\s+(?=.+\s(?:v|vs\.?)\s)", "", title)
+        if not re.search(r"\s(?:v|vs\.?)\s", title):
+            continue
+        try:
+            s = datetime.strptime(p.get("start"), "%Y%m%d%H%M%S %z")
+        except (TypeError, ValueError):
+            continue
+        ko = kickoff_of(title, s)
+        if not ko:
+            continue
+        d.text = ANY_COVERAGE_RE.sub("", d.text).rstrip()
+        d.text = (d.text + " " if d.text else "") + f"Kick Off {_kick_text(ko)}."
+        n += 1
+    return n
+
+
 # "(Full match replay)" on Premier Sports (28 Nov 2026, user: "check Premier" found 94 repeats of matches already played with no label, Astro has it).
 # A non-live "Competition: A v B" listing of 80 minutes or more is a replay when the fixtures list has that match kicking off at least 90 minutes
 # before the listing starts (and no more than 14 days). Highlights, previews, magazine and studio shows, and anything marked live, are left alone.
-REPLAY_LABEL_CHANNELS = ("UK.PremierSports", "IE.PremierSports")
-REPLAY_SKIP_RE = re.compile(r"(?i)replay|highlights|preview|review|magazine|show\b|pre-match|post-match|classic|greatest|on the fly")
+# Every channel (1 Dec 2026, user: "if you can be confident it is a replay then do it for all"). A listing is labelled "(Full match replay)" only when ALL of these hold:
+# it is not marked live, it is 80 minutes or more, its title is a match "A v B" (a competition before it - "Football:", "Premier League:", "Serie A E129 -" - or after it
+# - " - Premier League", "(MW13)" - is ignored), it is not a highlights / preview / review / magazine / classic / "VT" / "Next Match" listing, and the same match is known
+# to have been played at least 90 minutes before the listing starts (the fixtures list, or an earlier LIVE listing of it - on any channel - that had already finished).
+# A listing that directly continues the same match on its own channel is left alone (that is a live match split in two). Cricket is left alone (a Test day is not a match).
+REPLAY_SKIP_RE = re.compile(r"(?i)replay|highlights|\bHLs?\b|preview|review|magazine|show\b|pre-match|post-match|classic|greatest|on the fly|^\s*VT\b|next match|next live|"
+                            r"\((?:mon|tue|wed|thu|fri|sat|sun)\b|\bthe match\b|\bre-?air|\brepeat|\brerun|kick-?off\b|\blive\b|\bcricket\b")
+_REPLAY_TITLE_RE = re.compile(r"^(?P<a>.+?)\s+(?:v|vs\.?)\s+(?P<b>.+?)\s*$")
+
+
+def _replay_sides(title):
+    """(home, away) of a plain "A v B" listing title, or None"""
+    t = re.sub(r"^\U0001F534\s*LIVE:\s*", "", title or "").strip()
+    t = re.sub(r"\s*\([^()]*\)\s*$", "", t)                                   # "(MW13)", "(Football)"
+    t = re.sub(r"\s+\d{1,2}/\d{1,2}/\d{2,4}\s*$", "", t)                      # Cytavision's "30/11/26"
+    for _ in range(2):
+        m = re.match(r"^[^:]{2,60}:\s+(?=.+\s(?:v|vs\.?)\s)", t) or re.match(r"^[^:.]{2,60}\.\s+(?=.+\s(?:v|vs\.?)\s)", t)
+        m = m or re.match(r"^.{2,60}?\s+-\s+(?=.+\s(?:v|vs\.?)\s)", t)
+        if m:
+            t = t[m.end():]
+    t = re.sub(r"\s+-\s+[^-]{2,40}$", "", t) if re.search(r"\s(?:v|vs\.?)\s.+\s-\s", t) else t   # "Casa Pia AC vs SC Braga - Primeira Liga"
+    m = _REPLAY_TITLE_RE.match(t)
+    if not m or re.search(r"[:\d]{3}", m["a"] + m["b"]):
+        return None
+    return m["a"], m["b"]
 
 
 def add_replay_labels(tv):
@@ -10030,32 +10115,42 @@ def add_replay_labels(tv):
     except Exception:
         return 0
     rows = [r for r in rows if r[1] and r[2]]
-    if not rows:
-        return 0
     same = lambda p_, q_: bool(p_) and bool(q_) and (p_ <= q_ or q_ <= p_)
-    n = 0
-    for p in tv.findall("programme"):
-        if not p.get("channel", "").startswith(REPLAY_LABEL_CHANNELS) or any(c.text == "Live" for c in p.findall("category")):
-            continue
-        ti = p.find("title")
-        title = (ti.text or "") if ti is not None else ""
-        if REPLAY_SKIP_RE.search(title):
-            continue
-        m = re.match(r"^[^:]{3,60}:\s*(.+?)\s+(?:v|vs\.?)\s+(.+?)\s*$", title)
-        if not m:
-            continue
+    both = lambda ka, kb, xa, xb: (same(ka, xa) and same(kb, xb)) or (same(ka, xb) and same(kb, xa))
+    parse = lambda x: datetime.strptime(x, "%Y%m%d%H%M%S %z")
+    progs, lives, by_chan = [], [], {}
+    for q in tv.findall("programme"):
         try:
-            s = datetime.strptime(p.get("start"), "%Y%m%d%H%M%S %z")
-            e = datetime.strptime(p.get("stop"), "%Y%m%d%H%M%S %z")
+            s_, e_ = parse(q.get("start")), parse(q.get("stop"))
         except (TypeError, ValueError):
             continue
-        if e - s < timedelta(minutes=80):
+        is_live = any(c.text == "Live" for c in q.findall("category"))
+        sides = _replay_sides(q.findtext("title") or "")
+        keys = (_pl_team_key(sides[0]), _pl_team_key(sides[1])) if sides else None
+        rec = (q, s_, e_, is_live, keys)
+        progs.append(rec)
+        by_chan.setdefault(q.get("channel", ""), []).append(rec)
+        if is_live and keys and keys[0] and keys[1]:
+            lives.append((s_, e_, keys[0], keys[1]))
+    n = 0
+    for q, s_, e_, is_live, keys in progs:
+        if is_live or not keys or not keys[0] or not keys[1] or e_ - s_ < timedelta(minutes=80):
             continue
-        ka, kb = _pl_team_key(m.group(1)), _pl_team_key(m.group(2))
-        if any(s - timedelta(days=14) <= ko <= s - timedelta(minutes=90)
-               and ((same(ka, xa) and same(kb, xb)) or (same(ka, xb) and same(kb, xa))) for ko, xa, xb in rows):
-            ti.text = f"{title} (Full match replay)"
-            n += 1
+        ti = q.find("title")
+        title = (ti.text or "") if ti is not None else ""
+        d = q.findtext("desc") or ""
+        if REPLAY_SKIP_RE.search(title) or re.match(r"(?i)\s*(next (match|live)|live\b)", d):
+            continue
+        ka, kb = keys
+        played = any(s_ - timedelta(days=14) <= ko <= s_ - timedelta(minutes=90) and both(ka, kb, xa, xb) for ko, xa, xb in rows) or \
+            any(ls <= s_ - timedelta(minutes=90) and le <= s_ and s_ - timedelta(days=14) <= ls and both(ka, kb, xa, xb) for ls, le, xa, xb in lives)
+        if not played:
+            continue
+        if any(o is not q and abs((o_e - s_).total_seconds()) <= 300 and ok and both(ka, kb, ok[0], ok[1])
+               for o, o_s, o_e, o_l, ok in by_chan.get(q.get("channel", ""), [])):   # directly continues the same match: not a replay
+            continue
+        ti.text = f"{title} (Full match replay)"
+        n += 1
     return n
 
 
@@ -11085,13 +11180,16 @@ def main():
                 print(f"Idle-gap fillers: {sum(n for _, n in idle)} blocks on {len(idle)} channel(s)")
         nr = add_replay_labels(tv)
         if nr:
-            print(f"Full match replay labels (Premier Sports): {nr}")
+            print(f"Full match replay labels: {nr}")
         nm = add_next_match_blocks(tv)
         if nm:
             print(f"Next Match blocks: {sum(n for _, n in nm)} on {len(nm)} channel(s)")
         ck, cp = add_cyta_live_descriptions(tv)
         if ck or cp:
             print(f"Cytavision: {ck} live description(s) rewritten ('Kick Off', competition, English commentary note on Sports 3), {cp} Premier League with stadium / round")
+        ne = add_kickoff_lines_everywhere(tv)
+        if ne:
+            print(f"Kick-off times given instead of 'Coverage from' on live matches: {ne}")
         nk = add_now_kickoff_lines(tv)
         if nk:
             print(f"Now Sports Premier League: {nk} live description(s) given the kick-off time instead of 'Coverage from'")
