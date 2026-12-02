@@ -8834,6 +8834,8 @@ def rush_fixture_titles(records):
 # teams; for the rest ESPN's cricket list (cricket_matches) is asked which match has its Day N first ball within 3 h before / 1 h after the
 # programme - exactly one must, or nothing changes. Then: title "New Zealand v India", secondary title "2nd Test, Day 1", the red ball
 # for the live showing (repeats, "catch all action" and highlights never), and the pipeline adds "First ball: HH:MM." by itself.
+RUSH_LIMITED_RE = re.compile(r"(?i)^(\d+)(?:st|nd|rd|th)\s+(ODI|T20I?)\.?$")
+_ORD_SUFFIX = {"1": "st", "2": "nd", "3": "rd"}
 RUSH_TEST_RE = re.compile(r"(?i)(\d)(?:st|nd|rd|th)\s+test\b.*?\bday\s*(\d)")
 RUSH_REPEAT_RE = re.compile(r"(?i)repeat\s+cricket\s*-?\s*(?P<a>[A-Za-z][A-Za-z .']+?)\s+v\s+(?P<b>[A-Za-z][A-Za-z .']+?)\s+(?:20\d\d\s+)?"
                             r"(\d)(?:st|nd|rd|th)\s+test\b.*?\bday\s*(\d)")
@@ -8855,6 +8857,32 @@ def rush_cricket_titles(records):
                 ev["title"] = f"{rep['a'].strip()} v {rep['b'].strip()}"
                 ev["sub"] = f"{_ORD.get(n, n + 'th')} Test, Day {day}"
                 ev["desc"], ev["live"], ev["never_live"], ev["no_lead"] = f"Replay of Day {day}.", False, True, True
+                done += 1
+                continue
+            o_ = RUSH_LIMITED_RE.match(desc.strip())
+            if o_:                                       # 2 Dec 2026 (user): "One-Day International Cricket" + "1st ODI." - no teams in Rush's listing
+                kind = "ODI" if o_.group(2).upper() == "ODI" else "T20I"
+                what = "One-Day International" if kind == "ODI" else "Twenty20 International"
+                num = o_.group(1)
+                nth = f"{num}{'th' if num[-2:] in ('11', '12', '13') else _ORD_SUFFIX.get(num[-1:], 'th')} {kind}"
+                start = ev["start"]
+                found = set()                            # the same match live on another channel of this guide (ordinal + format, starting from 3h before the Rush block to its end)
+                for other in records:
+                    if other is rec:
+                        continue
+                    for e2 in other["events"]:
+                        t2 = re.sub(r"^\U0001F534\s*LIVE:\s*", "", e2.get("title") or "")
+                        m2 = re.search(r"(?i)\b(\d+)(?:st|nd|rd|th)\s+(ODI|T20I?|T20)\b[:.\s|]*(?P<a>[A-Z][A-Za-z .'-]+?)\s+v(?:s\.?)?\s+(?P<b>[A-Z][A-Za-z .'-]+?)\s*$", t2)
+                        if (m2 and e2.get("live") and m2.group(1) == num and m2.group(2).upper().startswith("ODI" if kind == "ODI" else "T20")
+                                and start - timedelta(hours=3) <= e2["start"] <= ev.get("stop", start + timedelta(hours=1))):
+                            found.add((m2["a"].strip(), m2["b"].strip()))
+                if len(found) == 1:
+                    a_, b_ = next(iter(found))
+                    ev["title"], ev["sub"], ev["no_lead"] = f"{a_} v {b_}", f"{nth}", True
+                    ev["desc"] = f"{what} cricket: {nth} between {a_} and {b_}."
+                else:
+                    ev["title"], ev["sub"], ev["no_lead"] = f"{what} Cricket", nth, True
+                    ev["desc"] = f"{what} cricket, {nth} of the series. Rush Sports' schedule does not name the teams."
                 done += 1
                 continue
             t = RUSH_TEST_RE.search(desc)
