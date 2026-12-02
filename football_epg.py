@@ -2409,8 +2409,14 @@ def build_xmltv(channels, filler):
 # (Prem, Champions League, Europa, Conference, Carabao, FA Cup), is copied under the same id + "4k" ("Arsenal.Prem.9rtt" -> "Arsenal.Prem.9rtt4k").
 # The copy has the same programmes; the 4K sentence ends each description, and the "| This match is available on ..." part (the other channels) is dropped, so a stream that really is 4K UHD is linked by typing
 # the id with "4k" on the end. Nothing else about the ids changes. The display name gets " 4K" so the copy can be told apart in any list.
-FOUR_K_SUFFIX = "4kuhd"   # 2 Dec 2026 (user): new id for the 4K copies ("Arsenal.Prem.9rtt" -> "Arsenal.Prem.9rtt4kuhd")
+FOUR_K_SUFFIX = ".4k"   # 2 Dec 2026 (user): the family token is dropped: "Arsenal.Prem.9rtt" -> "Arsenal.Prem.4k"
 FOUR_K_TEXT = "This stream is broadcast in 4K UHD with Dolby Digital 5.1 audio."
+
+
+def four_k_id(cid):
+    """'Arsenal.Prem.9rtt' -> 'Arsenal.Prem.4k' (the 4-character family token is replaced by 4k; a trailing RunN is kept)."""
+    m = re.fullmatch(r"(.+)\.[a-z0-9]{4}(Run\d+)?", cid)
+    return (m.group(1) + FOUR_K_SUFFIX + (m.group(2) or "")) if m else cid + FOUR_K_SUFFIX
 
 
 def add_4k_copies(tv):
@@ -2423,7 +2429,7 @@ def add_4k_copies(tv):
     last = max((i for i, el in enumerate(list(tv)) if el.tag == "channel"), default=-1)
     for k, c in enumerate(chans, 1):                              # new channels directly after the last channel (XMLTV: channels, then programmes)
         n = copy.deepcopy(c)
-        n.set("id", c.get("id") + FOUR_K_SUFFIX)
+        n.set("id", four_k_id(c.get("id")))
         dn = n.find("display-name")
         if dn is not None and dn.text:
             dn.text = f"{dn.text} 4K"
@@ -2431,7 +2437,7 @@ def add_4k_copies(tv):
     added = 0
     for p in [p for p in tv.findall("programme") if p.get("channel") in ids]:
         q = copy.deepcopy(p)
-        q.set("channel", p.get("channel") + FOUR_K_SUFFIX)
+        q.set("channel", four_k_id(p.get("channel")))
         d = q.find("desc")
         if d is None:
             d = ET.SubElement(q, "desc", {"lang": "en"})
