@@ -1,22 +1,18 @@
 {
- "CASOCCERPPV14.ca": {
-  "name": "Live | Adler Mannheim vs. HC Davos | all | 8K EXCLUSIVE | CA: SOCCER PPV 14",
-  "seen": "2026-12-01T20:37:29+00:00"
+ "CASOCCERPPV18.ca": {
+  "name": "Live | Azim vs. Valenzuela: Press Conference | all | 8K EXCLUSIVE | CA: SOCCER PPV 18",
+  "seen": "2026-12-02T18:37:34+00:00"
  },
- "CASOCCERPPV4.ca": {
-  "name": "Live | GSOC Open | all | 8K EXCLUSIVE | CA: SOCCER PPV 4",
-  "seen": "2026-12-01T20:37:29+00:00"
+ "CASOCCERPPV19.ca": {
+  "name": "Live | ICC Women's Champions Trophy - ICC Women's Champions Trophy - Schedule Launch Show | all | 8K EXCLUSIVE | CA: SOCCER PPV 19",
+  "seen": "2026-12-02T18:37:34+00:00"
  },
- "CASOCCERPPV5.ca": {
-  "name": "Live | Stuttgart vs. Dresden | all | 8K EXCLUSIVE | CA: SOCCER PPV 5",
-  "seen": "2026-12-01T20:37:29+00:00"
- },
- "CASOCCERPPV6.ca": {
-  "name": "Live | Holstein vs. Köln | all | 8K EXCLUSIVE | CA: SOCCER PPV 6",
-  "seen": "2026-12-01T20:37:29+00:00"
+ "CASOCCERPPV2.ca": {
+  "name": "Live | International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers | all | 8K EXCLUSIVE | CA: SOCCER PPV 2",
+  "seen": "2026-12-02T18:37:34+00:00"
  },
  "_timing": {
-  "updated": "2026-12-02T18:07:21Z",
+  "updated": "2026-12-02T18:37:21Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -27,17 +23,20 @@
     "max": -5
    },
    "CASOCCERPPV": {
-    "n": 5,
-    "missed": 9,
+    "n": 12,
+    "missed": 7,
     "applied": true,
-    "median": 50,
-    "min": 45,
-    "max": 180
+    "median": 45,
+    "min": 30,
+    "max": 55
    },
    "ESPNPPV": {
-    "n": 0,
-    "missed": 15,
-    "applied": false
+    "n": 7,
+    "missed": 24,
+    "applied": false,
+    "median": -10,
+    "min": -30,
+    "max": -5
    },
    "MLB": {
     "n": 0,
@@ -45,7 +44,7 @@
     "applied": false
    },
    "NBA": {
-    "n": 8,
+    "n": 11,
     "missed": 0,
     "applied": false,
     "median": 0,
@@ -60,28 +59,33 @@
     "min": 0,
     "max": 0
    },
+   "PPVEVENT": {
+    "n": 0,
+    "missed": 1,
+    "applied": false
+   },
    "Paramount": {
-    "n": 64,
-    "missed": 28,
+    "n": 62,
+    "missed": 26,
     "applied": true,
     "median": 50,
-    "min": 0,
+    "min": -30,
     "max": 185
    },
    "Peacock": {
-    "n": 19,
-    "missed": 35,
+    "n": 17,
+    "missed": 38,
     "applied": true,
     "median": -10,
     "min": -80,
     "max": 0
    },
    "SN": {
-    "n": 10,
-    "missed": 3,
+    "n": 5,
+    "missed": 0,
     "applied": true,
     "median": 0,
-    "min": -30,
+    "min": 0,
     "max": 0
    },
    "STAN": {
@@ -94,7 +98,7 @@
    },
    "TSN": {
     "n": 10,
-    "missed": 34,
+    "missed": 30,
     "applied": true,
     "median": -12,
     "min": -30,
@@ -107,7 +111,7 @@
    }
   },
   "check": {
-   "compared": 55,
+   "compared": 64,
    "differ": 0,
    "examples": []
   }
