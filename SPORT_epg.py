@@ -10104,6 +10104,9 @@ def add_kickoff_lines_everywhere(tv):
         if not ko:
             continue
         d.text = ANY_COVERAGE_RE.sub("", d.text).rstrip()
+        if re.search(r"(?i)kick[ -]?off:?\s*\d", d.text):         # the description already gives the kick-off (Rush: "... Kick-off: 6pm."): just drop the coverage sentence
+            n += 1
+            continue
         d.text = (d.text + " " if d.text else "") + f"Kick Off {_kick_text(ko)}."
         n += 1
     return n
