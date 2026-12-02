@@ -5037,10 +5037,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203140000 +0000" stop="20261203143000 +0000" channel="APPLETVF1PPV1.uk">
-    <title lang="en">Next up: LIVE – F1 Weekend Warm-Up (Thu 3 Dec, 2:30pm)</title>
+    <title lang="en">Next up: LIVE – F1 Weekend Warm-Up (2:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. F1 Weekend Warm-Up starts Thu 3 Dec, 2:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. F1 Weekend Warm-Up starts at 2:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="APPLETVF1PPV1.uk">
+    <title lang="en">🔴 LIVE: F1 Weekend Warm-Up</title>
+    <sub-title lang="en">F1</sub-title>
+    <desc lang="en">F1 Weekend Warm-Up. Starts Thu 3 Dec, 2:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="APPLETVF1PPV1.us">
     <title lang="en">Next Event: F1 Weekend Warm-Up (Thu 3 Dec, 2:30pm)</title>
@@ -5115,10 +5122,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203140000 +0000" stop="20261203143000 +0000" channel="APPLETVF1PPV1.us">
-    <title lang="en">Next up: LIVE – F1 Weekend Warm-Up (Thu 3 Dec, 2:30pm)</title>
+    <title lang="en">Next up: LIVE – F1 Weekend Warm-Up (2:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. F1 Weekend Warm-Up starts Thu 3 Dec, 2:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. F1 Weekend Warm-Up starts at 2:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="APPLETVF1PPV1.us">
+    <title lang="en">🔴 LIVE: F1 Weekend Warm-Up</title>
+    <sub-title lang="en">F1</sub-title>
+    <desc lang="en">F1 Weekend Warm-Up. Starts Thu 3 Dec, 2:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="APPLETVF1PPV2.uk">
     <title lang="en">Next Event: Abu Dhabi: Race (Sun 6 Dec, 11:50am)</title>
@@ -5320,6 +5334,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203121000 +0000" stop="20261203141000 +0000" channel="AppleMLS001.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203141000 +0000" stop="20261203161000 +0000" channel="AppleMLS001.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5547,6 +5566,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="AppleMLS004.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="AppleMLS005.us">
     <title lang="en">Next Match: St. Louis City SC vs LAFC (Spanish) (Thu 3 Dec, 1:30am)</title>
     <sub-title lang="en">MLS</sub-title>
@@ -5618,6 +5642,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203123000 +0000" stop="20261203143000 +0000" channel="AppleMLS005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="AppleMLS005.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5857,6 +5886,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203122500 +0000" stop="20261203142500 +0000" channel="AppleMLS008.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203142500 +0000" stop="20261203162500 +0000" channel="AppleMLS008.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13317,6 +13351,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203142000 +0000" stop="20261203162000 +0000" channel="MPeacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="MPeacock011.us">
     <title lang="en">Next Match: Chelsea vs Crystal Palace (Wed 2 Dec, 7:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -13385,6 +13424,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203123000 +0000" stop="20261203143000 +0000" channel="MPeacock011.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="MPeacock011.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13461,6 +13505,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="MPeacock012.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="MPeacock013.us">
     <title lang="en">Next Match: Man City vs Leeds United (Wed 2 Dec, 7:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -13529,6 +13578,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203123000 +0000" stop="20261203143000 +0000" channel="MPeacock013.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="MPeacock013.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -19462,6 +19516,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="MSTAN03.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="MSTAN04.au">
     <title lang="en">Next Match: Liverpool vs Sunderland (Wed 2 Dec, 7:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -19530,6 +19589,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203123000 +0000" stop="20261203143000 +0000" channel="MSTAN04.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="MSTAN04.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -19606,6 +19670,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="MSTAN06.au">
     <title lang="en">Next Match: Chelsea vs Crystal Palace (Wed 2 Dec, 7:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -19678,6 +19747,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="MSTAN06.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="MSTAN07.au">
     <title lang="en">Next Match: Hull City vs Nottingham Forest (Wed 2 Dec, 7:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -19746,6 +19820,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203123000 +0000" stop="20261203143000 +0000" channel="MSTAN07.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="MSTAN07.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -35162,6 +35241,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203142000 +0000" stop="20261203162000 +0000" channel="Peacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="Peacock011.us">
     <title lang="en">Next Match: Chelsea vs Crystal Palace (Wed 2 Dec, 7:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -35230,6 +35314,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203123000 +0000" stop="20261203143000 +0000" channel="Peacock011.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="Peacock011.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -35306,6 +35395,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="Peacock012.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="Peacock013.us">
     <title lang="en">Next Match: Man City vs Leeds United (Wed 2 Dec, 7:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -35374,6 +35468,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203123000 +0000" stop="20261203143000 +0000" channel="Peacock013.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203143000 +0000" stop="20261203163000 +0000" channel="Peacock013.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
