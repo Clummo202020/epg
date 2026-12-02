@@ -8788,6 +8788,37 @@ def rush_fixture_titles(records):
                     ev["live"], ev["never_live"] = False, True
                     rep_n += 1
                 continue
+            if league_game and not fm and not u:                   # 1 Dec 2026 (user): "LIVE: Coppa Italia Soccer" + "Round of 16." - no stadium, so the match is found by competition and time
+                comp_words = [w for w in re.split(r"[^a-z]+", _plain(re.sub(r"(?i)\s+(soccer|football)$", "", title_clean))) if len(w) >= 3]
+                rm_ = re.search(r"(?i)\b(round of \d+|round \d+|quarter-?finals?|semi-?finals?|final|week \d+|matchday \d+|play-?offs?)\b", desc)
+                rnd = _plain(rm_.group(1)).replace("-", "") if rm_ else ""
+                rnd = "" if rnd == "final" else rnd                      # "final" also appears in "semi-final": leave it out of the test
+                start = ev["start"]
+                pool = [f for f in fixtures if comp_words and all(w in _plain(f[1]) for w in comp_words) and (not rnd or len(rnd) < 4 or rnd in _plain(f[1]))
+                        and start - timedelta(hours=72) <= f[0] <= start + timedelta(minutes=30)]
+                live_hit = [f for f in pool if start - timedelta(minutes=25) <= f[0] <= start + timedelta(minutes=30)]
+                hit = live_hit if live_hit else ([f for f in pool if f[0] < start - timedelta(minutes=30)] if not ev.get("live") else [])
+                if len(hit) > 1 or (hit and not live_hit and len(pool) > 1):    # tie-break (2 Dec 2026, user): a team named in the listing's own text
+                    txt = " " + " ".join(re.split(r"[^a-z]+", _plain(f"{title_clean} {desc}"))) + " "
+                    named = [f for f in hit if any(f" {w} " in txt for t in (f[2], f[3]) for w in _team_words(CODE_NAME_TIDY.get(t, t)) if len(w) >= 4)]
+                    if len(named) == 1:
+                        hit, pool = named, named
+                if len(hit) == 1 and (live_hit or len(pool) == 1):          # exactly one candidate, or nothing changes
+                    ko, comp_full, a, b = hit[0]
+                    a, b = CODE_NAME_TIDY.get(a, a), CODE_NAME_TIDY.get(b, b)
+                    short, _, detail = comp_full.partition(" - ")
+                    short = re.sub(r"^.*\(([^)]+)\)\s*$", r"\1", short.strip())      # "Italian Cup (Coppa Italia)" -> "Coppa Italia"
+                    uk = ko.astimezone(LONDON)
+                    ev["title"], ev["sub"], ev["no_lead"] = f"{a} vs {b}", short, True
+                    ev["desc"] = " ".join((f"{short}{', ' + detail.strip() if detail.strip() else ''}.",
+                                           f"Kick-off: {uk:%H:%M}." if live_hit else f"Match played {uk:%a} {uk.day} {uk:%b}, {uk:%H:%M} UK time."))
+                    if live_hit:
+                        ev["live"] = True
+                        live_n += 1
+                    else:
+                        ev["live"], ev["never_live"] = False, True
+                        rep_n += 1
+                    continue
             m = RUSH_HOST_RE.match(re.sub(r"\s+", " ", desc))
             if m and RUSH_TEAM_SPORT_RE.search(title_clean):
                 ev["title"] = f"{m['a'].strip()} vs {m['b'].strip()}"
