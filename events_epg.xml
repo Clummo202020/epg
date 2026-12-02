@@ -1837,7 +1837,7 @@
     <display-name lang="en">US (Paramount 001) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount002.us">
-    <display-name lang="en">Concacaf W Championship: Canada vs Mexico @ Dec 1 4:30 PM :Paramount+ 02</display-name>
+    <display-name lang="en">US (Paramount 002) | Como vs. Cremonese (2026-12-02 15:50:00)</display-name>
     <display-name lang="en">US (Paramount 002) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount003.us">
@@ -3373,7 +3373,7 @@
     <display-name lang="en">US (Paramount 001)</display-name>
   </channel>
   <channel id="Paramount002.us">
-    <display-name lang="en">Concacaf W Championship: Canada vs Mexico @ Dec 1 4:30 PM :Paramount+ 02</display-name>
+    <display-name lang="en">US (Paramount 002) | Como vs. Cremonese (2026-12-02 15:50:00)</display-name>
     <display-name lang="en">US (Paramount 002)</display-name>
   </channel>
   <channel id="Paramount003.us">
@@ -5584,6 +5584,13 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261203033000 +0000" stop="20261203043000 +0000" channel="AppleMLS004.us">
+    <title lang="en">🔴 LIVE: St. Louis City SC vs LAFC</title>
+    <sub-title lang="en">MLS</sub-title>
+    <desc lang="en">St. Louis City SC vs LAFC. MLS. Starts Thu 3 Dec, 1:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="AppleMLS005.us">
     <title lang="en">Next Match: St. Louis City SC vs LAFC (Spanish) (Thu 3 Dec, 1:30am)</title>
     <sub-title lang="en">MLS</sub-title>
@@ -5657,6 +5664,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203013000 +0000" stop="20261203033000 +0000" channel="AppleMLS005.us">
+    <title lang="en">🔴 LIVE: St. Louis City SC vs LAFC (Spanish)</title>
+    <sub-title lang="en">MLS</sub-title>
+    <desc lang="en">St. Louis City SC vs LAFC (Spanish). MLS. Starts Thu 3 Dec, 1:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203033000 +0000" stop="20261203043000 +0000" channel="AppleMLS005.us">
     <title lang="en">🔴 LIVE: St. Louis City SC vs LAFC (Spanish)</title>
     <sub-title lang="en">MLS</sub-title>
     <desc lang="en">St. Louis City SC vs LAFC (Spanish). MLS. Starts Thu 3 Dec, 1:30am UK time.</desc>
@@ -5983,76 +5997,85 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261201223000 +0000" stop="20261202003000 +0000" channel="MParamount002.us">
-    <title lang="en">🔴 LIVE: Canada vs Mexico</title>
-    <sub-title lang="en">Concacaf W Championship</sub-title>
-    <desc lang="en">Canada vs Mexico. Concacaf W Championship. Starts Tue 1 Dec, 10:30pm UK time.</desc>
+  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="MParamount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="MParamount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="MParamount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="MParamount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="MParamount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="MParamount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="MParamount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="MParamount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="MParamount002.us">
+    <title lang="en">Next up: LIVE – Como vs Cremonese (8pm)</title>
+    <sub-title lang="en">Next up: LIVE</sub-title>
+    <desc lang="en">Next up: LIVE. Como vs Cremonese starts at 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="MParamount002.us">
+    <title lang="en">🔴 LIVE: Como vs Cremonese</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261202003000 +0000" stop="20261202013000 +0000" channel="MParamount002.us">
-    <title lang="en">🔴 LIVE: Canada vs Mexico</title>
-    <sub-title lang="en">Concacaf W Championship</sub-title>
-    <desc lang="en">Canada vs Mexico. Concacaf W Championship. Starts Tue 1 Dec, 10:30pm UK time.</desc>
+  <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="MParamount002.us">
+    <title lang="en">🔴 LIVE: Como vs Cremonese</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261202013000 +0000" stop="20261202033000 +0000" channel="MParamount002.us">
+  <programme start="20261202230000 +0000" stop="20261203010000 +0000" channel="MParamount002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202033000 +0000" stop="20261202053000 +0000" channel="MParamount002.us">
+  <programme start="20261203010000 +0000" stop="20261203030000 +0000" channel="MParamount002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202053000 +0000" stop="20261202073000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202093000 +0000" stop="20261202113000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202113000 +0000" stop="20261202133000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202153000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202173000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202173000 +0000" stop="20261202193000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202193000 +0000" stop="20261202213000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202213000 +0000" stop="20261202233000 +0000" channel="MParamount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202233000 +0000" stop="20261203013000 +0000" channel="MParamount002.us">
+  <programme start="20261203030000 +0000" stop="20261203050000 +0000" channel="MParamount002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14315,6 +14338,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MPeacock014.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="MPeacock015.us">
     <title lang="en">Next Match: Aston Villa vs Everton (Wed 2 Dec, 8:15pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -14395,6 +14423,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203011500 +0000" stop="20261203031500 +0000" channel="MPeacock015.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MPeacock015.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14483,6 +14516,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MPeacock016.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="MPeacock017.us">
     <title lang="en">Next Match: Newcastle vs Man United (Wed 2 Dec, 8:15pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -14567,6 +14605,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MPeacock017.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="MPeacock018.us">
     <title lang="en">Next Match: Performance View: Newcastle vs Man United (Wed 2 Dec, 8:15pm)</title>
     <desc lang="en">Performance View: Newcastle vs Man United. Starts Wed 2 Dec, 8:15pm UK time.</desc>
@@ -14636,6 +14679,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203011500 +0000" stop="20261203031500 +0000" channel="MPeacock018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MPeacock018.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -20603,6 +20651,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MSTAN08.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="MSTAN09.au">
     <title lang="en">Next Match: Brentford vs Arsenal (Wed 2 Dec, 8:15pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -20687,6 +20740,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MSTAN09.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="MSTAN10.au">
     <title lang="en">Next Match: Aston Villa vs Everton (Wed 2 Dec, 8:15pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -20767,6 +20825,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203011500 +0000" stop="20261203031500 +0000" channel="MSTAN10.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MSTAN10.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -20929,6 +20992,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203011500 +0000" stop="20261203031500 +0000" channel="MSTAN11.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="MSTAN11.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -29167,76 +29235,85 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261201223000 +0000" stop="20261202003000 +0000" channel="Paramount002.us">
-    <title lang="en">🔴 LIVE: Canada vs Mexico</title>
-    <sub-title lang="en">Concacaf W Championship</sub-title>
-    <desc lang="en">Canada vs Mexico. Concacaf W Championship. Starts Tue 1 Dec, 10:30pm UK time.</desc>
+  <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="Paramount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202060000 +0000" channel="Paramount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202080000 +0000" channel="Paramount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202100000 +0000" channel="Paramount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202100000 +0000" stop="20261202120000 +0000" channel="Paramount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202140000 +0000" channel="Paramount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202160000 +0000" channel="Paramount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202180000 +0000" channel="Paramount002.us">
+    <title lang="en">Next Match: Como vs Cremonese (Wed 2 Dec, 8pm)</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202200000 +0000" channel="Paramount002.us">
+    <title lang="en">Next up: LIVE – Como vs Cremonese (8pm)</title>
+    <sub-title lang="en">Next up: LIVE</sub-title>
+    <desc lang="en">Next up: LIVE. Como vs Cremonese starts at 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202220000 +0000" channel="Paramount002.us">
+    <title lang="en">🔴 LIVE: Como vs Cremonese</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261202003000 +0000" stop="20261202013000 +0000" channel="Paramount002.us">
-    <title lang="en">🔴 LIVE: Canada vs Mexico</title>
-    <sub-title lang="en">Concacaf W Championship</sub-title>
-    <desc lang="en">Canada vs Mexico. Concacaf W Championship. Starts Tue 1 Dec, 10:30pm UK time.</desc>
+  <programme start="20261202220000 +0000" stop="20261202230000 +0000" channel="Paramount002.us">
+    <title lang="en">🔴 LIVE: Como vs Cremonese</title>
+    <sub-title lang="en">Coppa Italia</sub-title>
+    <desc lang="en">Como vs Cremonese. Coppa Italia. Starts Wed 2 Dec, 8pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
-  <programme start="20261202013000 +0000" stop="20261202033000 +0000" channel="Paramount002.us">
+  <programme start="20261202230000 +0000" stop="20261203010000 +0000" channel="Paramount002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202033000 +0000" stop="20261202053000 +0000" channel="Paramount002.us">
+  <programme start="20261203010000 +0000" stop="20261203030000 +0000" channel="Paramount002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261202053000 +0000" stop="20261202073000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202073000 +0000" stop="20261202093000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202093000 +0000" stop="20261202113000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202113000 +0000" stop="20261202133000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202133000 +0000" stop="20261202153000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202153000 +0000" stop="20261202173000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202173000 +0000" stop="20261202193000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202193000 +0000" stop="20261202213000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202213000 +0000" stop="20261202233000 +0000" channel="Paramount002.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261202233000 +0000" stop="20261203013000 +0000" channel="Paramount002.us">
+  <programme start="20261203030000 +0000" stop="20261203050000 +0000" channel="Paramount002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -37499,6 +37576,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="Peacock014.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="Peacock015.us">
     <title lang="en">Next Match: Aston Villa vs Everton (Wed 2 Dec, 8:15pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -37579,6 +37661,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203011500 +0000" stop="20261203031500 +0000" channel="Peacock015.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="Peacock015.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -37667,6 +37754,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="Peacock016.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="Peacock017.us">
     <title lang="en">Next Match: Newcastle vs Man United (Wed 2 Dec, 8:15pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -37751,6 +37843,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="Peacock017.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="Peacock018.us">
     <title lang="en">Next Match: Performance View: Newcastle vs Man United (Wed 2 Dec, 8:15pm)</title>
     <desc lang="en">Performance View: Newcastle vs Man United. Starts Wed 2 Dec, 8:15pm UK time.</desc>
@@ -37820,6 +37917,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261203011500 +0000" stop="20261203031500 +0000" channel="Peacock018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="Peacock018.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -44467,6 +44569,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203033000 +0000" stop="20261203053000 +0000" channel="SN025.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202000000 +0000" stop="20261202020000 +0000" channel="TSN005.ca">
     <title lang="en">🔴 LIVE: NCAA Men's Basketball: Florida State vs Tennessee</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -44986,6 +45093,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261203033000 +0000" stop="20261203053000 +0000" channel="TSN011.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="TSN012.ca">
     <title lang="en">Next Match: LaLiga: Real Sociedad vs Real Madrid (Wed 2 Dec, 6pm)</title>
     <sub-title lang="en">Spanish La Liga (Primera)</sub-title>
@@ -45238,6 +45350,11 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="TSN014.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="TSN015.ca">
     <title lang="en">Next Match: NCAA Women's Basketball: LSU vs North Carolina (Thu 3 Dec, 12:15am)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -45323,6 +45440,11 @@
     <desc lang="en">NCAA Women's Basketball: LSU vs North Carolina. Starts Thu 3 Dec, 12:15am UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
+  </programme>
+  <programme start="20261203031500 +0000" stop="20261203051500 +0000" channel="TSN015.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
   </programme>
   <programme start="20261202020000 +0000" stop="20261202040000 +0000" channel="TSN016.ca">
     <title lang="en">Next Game: NBA on TSN: Los Angeles Lakers @ New Orleans Pelicans Pelicans (Thu 3 Dec, 1am)</title>
