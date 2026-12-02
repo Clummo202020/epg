@@ -12,7 +12,7 @@
   "seen": "2026-12-02T18:37:34+00:00"
  },
  "_timing": {
-  "updated": "2026-12-02T20:37:19Z",
+  "updated": "2026-12-02T21:07:19Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -23,8 +23,8 @@
     "max": -5
    },
    "CASOCCERPPV": {
-    "n": 10,
-    "missed": 9,
+    "n": 8,
+    "missed": 11,
     "applied": true,
     "median": 45,
     "min": 30,
@@ -111,7 +111,7 @@
    }
   },
   "check": {
-   "compared": 62,
+   "compared": 61,
    "differ": 0,
    "examples": []
   }
