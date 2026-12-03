@@ -5038,6 +5038,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261204093000 +0000" stop="20261204113000 +0000" channel="APPLETVF1PPV1.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="APPLETVF1PPV1.us">
     <title lang="en">Next Event: F1 Weekend Warm-Up (Thu 3 Dec, 2:30pm)</title>
     <sub-title lang="en">F1</sub-title>
@@ -5112,6 +5117,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204073000 +0000" stop="20261204093000 +0000" channel="APPLETVF1PPV1.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204093000 +0000" stop="20261204113000 +0000" channel="APPLETVF1PPV1.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -19002,10 +19012,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204093000 +0000" channel="MSTAN12.au">
-    <title lang="en">Next up: LIVE – FC Tokyo vs Kawasaki Frontale (Fri 4 Dec, 9:30am)</title>
+    <title lang="en">Next up: LIVE – FC Tokyo vs Kawasaki Frontale (9:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. FC Tokyo vs Kawasaki Frontale starts Fri 4 Dec, 9:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. FC Tokyo vs Kawasaki Frontale starts at 9:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204093000 +0000" stop="20261204113000 +0000" channel="MSTAN12.au">
+    <title lang="en">🔴 LIVE: FC Tokyo vs Kawasaki Frontale</title>
+    <sub-title lang="en">Japanese J1 League</sub-title>
+    <desc lang="en">FC Tokyo vs Kawasaki Frontale. Japanese J1 League. J.League 2026. Starts Fri 4 Dec, 9:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="MSTAN13.au">
     <title lang="en">Next Match: Wimborne Town vs Bradford City (Fri 4 Dec, 7:30pm)</title>
@@ -40163,6 +40180,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261204093000 +0000" stop="20261204113000 +0000" channel="SN020.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="SN021.ca">
     <title lang="en">Next Event: The FAN Hockey Show: Dec. 3 (Thu 3 Dec, 5pm)</title>
     <desc lang="en">The FAN Hockey Show: Dec. 3. Starts Thu 3 Dec, 5pm UK time.</desc>
@@ -40378,6 +40400,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204073000 +0000" stop="20261204093000 +0000" channel="SN023.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204093000 +0000" stop="20261204113000 +0000" channel="SN023.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -41084,10 +41111,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204092000 +0000" channel="TSN016.ca">
-    <title lang="en">Next up: LIVE – Formula 1 Driver Tracker - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
+    <title lang="en">Next up: LIVE – Formula 1 Driver Tracker - Abu Dhabi Grand Prix Practice #1 (9:20am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Formula 1 Driver Tracker - Abu Dhabi Grand Prix Practice #1 starts Fri 4 Dec, 9:20am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Formula 1 Driver Tracker - Abu Dhabi Grand Prix Practice #1 starts at 9:20am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204092000 +0000" stop="20261204112000 +0000" channel="TSN016.ca">
+    <title lang="en">🔴 LIVE: Formula 1 Driver Tracker - Abu Dhabi Grand Prix Practice #1</title>
+    <sub-title lang="en">Formula 1</sub-title>
+    <desc lang="en">Formula 1 Driver Tracker - Abu Dhabi Grand Prix Practice #1. Starts Fri 4 Dec, 9:20am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="TSN017.ca">
     <title lang="en">Next Event: Formula 1 Pit Lane - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
@@ -41162,10 +41196,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204092000 +0000" channel="TSN017.ca">
-    <title lang="en">Next up: LIVE – Formula 1 Pit Lane - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
+    <title lang="en">Next up: LIVE – Formula 1 Pit Lane - Abu Dhabi Grand Prix Practice #1 (9:20am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Formula 1 Pit Lane - Abu Dhabi Grand Prix Practice #1 starts Fri 4 Dec, 9:20am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Formula 1 Pit Lane - Abu Dhabi Grand Prix Practice #1 starts at 9:20am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204092000 +0000" stop="20261204112000 +0000" channel="TSN017.ca">
+    <title lang="en">🔴 LIVE: Formula 1 Pit Lane - Abu Dhabi Grand Prix Practice #1</title>
+    <sub-title lang="en">Formula 1</sub-title>
+    <desc lang="en">Formula 1 Pit Lane - Abu Dhabi Grand Prix Practice #1. Starts Fri 4 Dec, 9:20am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="TSN018.ca">
     <title lang="en">Next Event: Formula 1 On-Board Camera: Max Verstappen - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
@@ -41240,10 +41281,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204092000 +0000" channel="TSN018.ca">
-    <title lang="en">Next up: LIVE – Formula 1 On-Board Camera: Max Verstappen - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
+    <title lang="en">Next up: LIVE – Formula 1 On-Board Camera: Max Verstappen - Abu Dhabi Grand Prix Practice #1 (9:20am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Formula 1 On-Board Camera: Max Verstappen - Abu Dhabi Grand Prix Practice #1 starts Fri 4 Dec, 9:20am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Formula 1 On-Board Camera: Max Verstappen - Abu Dhabi Grand Prix Practice #1 starts at 9:20am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204092000 +0000" stop="20261204112000 +0000" channel="TSN018.ca">
+    <title lang="en">🔴 LIVE: Formula 1 On-Board Camera: Max Verstappen - Abu Dhabi Grand Prix Practice #1</title>
+    <sub-title lang="en">Formula 1</sub-title>
+    <desc lang="en">Formula 1 On-Board Camera: Max Verstappen - Abu Dhabi Grand Prix Practice #1. Starts Fri 4 Dec, 9:20am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="TSN019.ca">
     <title lang="en">Next Event: Formula 1 Mixed On-Board Camera - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
@@ -41318,10 +41366,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204092000 +0000" channel="TSN019.ca">
-    <title lang="en">Next up: LIVE – Formula 1 Mixed On-Board Camera - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
+    <title lang="en">Next up: LIVE – Formula 1 Mixed On-Board Camera - Abu Dhabi Grand Prix Practice #1 (9:20am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Formula 1 Mixed On-Board Camera - Abu Dhabi Grand Prix Practice #1 starts Fri 4 Dec, 9:20am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Formula 1 Mixed On-Board Camera - Abu Dhabi Grand Prix Practice #1 starts at 9:20am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204092000 +0000" stop="20261204112000 +0000" channel="TSN019.ca">
+    <title lang="en">🔴 LIVE: Formula 1 Mixed On-Board Camera - Abu Dhabi Grand Prix Practice #1</title>
+    <sub-title lang="en">Formula 1</sub-title>
+    <desc lang="en">Formula 1 Mixed On-Board Camera - Abu Dhabi Grand Prix Practice #1. Starts Fri 4 Dec, 9:20am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="TSN020.ca">
     <title lang="en">Next Event: Formula 1 Timing Channel - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
@@ -41396,10 +41451,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204092000 +0000" channel="TSN020.ca">
-    <title lang="en">Next up: LIVE – Formula 1 Timing Channel - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
+    <title lang="en">Next up: LIVE – Formula 1 Timing Channel - Abu Dhabi Grand Prix Practice #1 (9:20am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Formula 1 Timing Channel - Abu Dhabi Grand Prix Practice #1 starts Fri 4 Dec, 9:20am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Formula 1 Timing Channel - Abu Dhabi Grand Prix Practice #1 starts at 9:20am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204092000 +0000" stop="20261204112000 +0000" channel="TSN020.ca">
+    <title lang="en">🔴 LIVE: Formula 1 Timing Channel - Abu Dhabi Grand Prix Practice #1</title>
+    <sub-title lang="en">Formula 1</sub-title>
+    <desc lang="en">Formula 1 Timing Channel - Abu Dhabi Grand Prix Practice #1. Starts Fri 4 Dec, 9:20am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="TSN021.ca">
     <title lang="en">Next Event: Formula 1 On-Board Camera: Lance Stroll - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
@@ -41474,10 +41536,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204092000 +0000" channel="TSN021.ca">
-    <title lang="en">Next up: LIVE – Formula 1 On-Board Camera: Lance Stroll - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
+    <title lang="en">Next up: LIVE – Formula 1 On-Board Camera: Lance Stroll - Abu Dhabi Grand Prix Practice #1 (9:20am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Formula 1 On-Board Camera: Lance Stroll - Abu Dhabi Grand Prix Practice #1 starts Fri 4 Dec, 9:20am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Formula 1 On-Board Camera: Lance Stroll - Abu Dhabi Grand Prix Practice #1 starts at 9:20am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204092000 +0000" stop="20261204112000 +0000" channel="TSN021.ca">
+    <title lang="en">🔴 LIVE: Formula 1 On-Board Camera: Lance Stroll - Abu Dhabi Grand Prix Practice #1</title>
+    <sub-title lang="en">Formula 1</sub-title>
+    <desc lang="en">Formula 1 On-Board Camera: Lance Stroll - Abu Dhabi Grand Prix Practice #1. Starts Fri 4 Dec, 9:20am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="TSN022.ca">
     <title lang="en">Next Event: Formula 1 On-Board Camera: Kimi Antonelli - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
@@ -41552,10 +41621,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261204080000 +0000" stop="20261204092000 +0000" channel="TSN022.ca">
-    <title lang="en">Next up: LIVE – Formula 1 On-Board Camera: Kimi Antonelli - Abu Dhabi Grand Prix Practice #1 (Fri 4 Dec, 9:20am)</title>
+    <title lang="en">Next up: LIVE – Formula 1 On-Board Camera: Kimi Antonelli - Abu Dhabi Grand Prix Practice #1 (9:20am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Formula 1 On-Board Camera: Kimi Antonelli - Abu Dhabi Grand Prix Practice #1 starts Fri 4 Dec, 9:20am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Formula 1 On-Board Camera: Kimi Antonelli - Abu Dhabi Grand Prix Practice #1 starts at 9:20am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261204092000 +0000" stop="20261204112000 +0000" channel="TSN022.ca">
+    <title lang="en">🔴 LIVE: Formula 1 On-Board Camera: Kimi Antonelli - Abu Dhabi Grand Prix Practice #1</title>
+    <sub-title lang="en">Formula 1</sub-title>
+    <desc lang="en">Formula 1 On-Board Camera: Kimi Antonelli - Abu Dhabi Grand Prix Practice #1. Starts Fri 4 Dec, 9:20am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261203080000 +0000" stop="20261203100000 +0000" channel="TSN023.ca">
     <title lang="en">Next Event: Formula 2 Qualifying: Yas Island (Fri 4 Dec, 10:55am)</title>
