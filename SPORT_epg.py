@@ -7738,7 +7738,7 @@ def tnt5_named_also(start, title, sub, desc):
             parts = re.split(r"\s+vs?\.?\s+", text)
             if len(parts) == 2 and all(2 < len(x.strip()) <= 40 for x in parts):
                 a, b = (x.strip() for x in parts)
-                also = tnt5_also({"a": a, "b": b, "ko": start})
+                also = tnt5_also({"a": a, "b": b, "ko": start, "uefa": bool(_UEFA_CLUB_RE.search(f"{title} {sub} {desc}"))})
                 if also:
                     return f"{desc} | This match is available on {also}." if desc else f"This match is available on {also}."
                 return desc
@@ -7760,7 +7760,7 @@ def tnt5_channel_event(lead, start, stop, title, sub, desc):
     new_desc = best["desc"] or best["sub"] or desc
     t = re.match(r"^(.+?) v (.+)$", new_sub)
     if t and not team_sport_of(f"{lead}{name}", new_sub, TNT5_CID, new_desc):        # two sides in the sub-title (football): the other channels with the same game
-        also = tnt5_also({"a": t.group(1).strip(), "b": t.group(2).strip(), "ko": best["start"]})
+        also = tnt5_also({"a": t.group(1).strip(), "b": t.group(2).strip(), "ko": best["start"], "uefa": bool(_UEFA_CLUB_RE.search(f"{name} {new_sub} {new_desc}"))})
         if also:
             new_desc = f"{new_desc} | This match is available on {also}."
     return f"{lead}{name}", new_sub, new_desc
@@ -7784,7 +7784,7 @@ def tnt5_event(cid, start, stop, title, sub, desc):
     bc = best["bc"].astimezone(LONDON)
     cov = f"{bc.hour % 12 or 12}{'' if bc.minute == 0 else f':{bc.minute:02d}'}{'am' if bc.hour < 12 else 'pm'}"
     text = f"{best['comp']}: {best['a']} v {best['b']}. Coverage from: {cov}."
-    also = tnt5_also(best)
+    also = tnt5_also(dict(best, uefa=bool(_UEFA_CLUB_RE.search(str(best.get("comp") or "")))))
     if also:
         text += f" | This match is available on {also}."          # the channels come LAST after a "|", as on the football channels
     return f"{lead}Football. {best['a']} v {best['b']}", best["comp"], text
@@ -7813,6 +7813,9 @@ def _tnt5_aliases(name):
     return sorted(out)
 
 
+_UEFA_CLUB_RE = re.compile(r"(?i)\b(?:champions|europa|conference) league\b|\buefa\b")
+
+
 def tnt5_also(m):
     try:
         import watch_channels as wc
@@ -7831,7 +7834,7 @@ def tnt5_also(m):
         both = lambda txt: (lambda t: any(x in t for x in ha) and any(x in t for x in aa))(_tnt5_norm(txt))
         ko, fams = m["ko"], {}
         for cid, name, family in wc.CHANNELS:
-            if cid == TNT5_CID:
+            if cid == TNT5_CID or (cid == "UK.TNTSportsUltimate" and m.get("uefa")):          # 3 Dec 2026 (user): UEFA matches are not shown on TNT Sports Ultimate
                 continue
             for s, e, text in _TNT5_ALSO["listings"].get(cid, []):
                 if s <= ko + timedelta(minutes=20) and e >= ko + timedelta(minutes=30) and both(text):
