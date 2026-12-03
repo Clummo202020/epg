@@ -8968,10 +8968,12 @@ def rush_cricket_titles(records):
                 nth = f"{num}{'th' if num[-2:] in ('11', '12', '13') else _ORD_SUFFIX.get(num[-1:], 'th')} {kind}"
                 start = ev["start"]
                 stop_ = ev.get("stop", start + timedelta(hours=1))
-                bbc = bbc_limited_overs(kind, start, stop_, num)        # 3 Dec 2026: BBC Sport's fixtures first
+                bbc = bbc_limited_overs(kind, start, stop_ - timedelta(minutes=30), num)        # 3 Dec 2026: BBC Sport's fixtures first (a block that ends before the match starts is not it)
                 if bbc is not None and len(bbc) == 1:
                     b_ = bbc[0]
                     ev["title"], ev["sub"], ev["no_lead"] = f"{b_['home']} v {b_['away']}", f"{nth}", True
+                    if b_["start"] - timedelta(minutes=30) <= start <= b_["start"] + timedelta(hours=9):
+                        ev["live"] = True                 # the block starts as the match starts or while it is on
                     ev["desc"] = f"{what} cricket: {nth} between {b_['home']} and {b_['away']}" + (f", at {b_['ground']}." if b_["ground"] else ".")
                     done += 1
                     continue
@@ -9073,8 +9075,11 @@ def bbc_cricket_titles(records):
                 continue
             c = cands[0]
             old = (ev.get("desc") or "").strip()
-            line = f"{c['label']}: {c['home']} v {c['away']}" + (f", at {c['ground']}." if c["ground"] else ".")
+            tail = c["label"].split(" - ", 1)[1] if " - " in c["label"] else c["label"]        # "2nd ODI"
+            line = f"{tail}: {c['home']} v {c['away']}" + (f", at {c['ground']}." if c["ground"] else ".")
             ev["title"], ev["sub"], ev["no_lead"] = f"{c['home']} v {c['away']}", c["comp"], True
+            if not NOT_LIVE_WORDS.search(f"{title} {old}"):
+                ev["live"] = True                         # a listing that starts with the match is the live coverage (otherwise "(Full match replay)" could be put on it)
             ev["desc"] = f"{line} {old}".strip()
             done += 1
             chans.add(rec.get("id"))
