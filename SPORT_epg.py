@@ -5995,6 +5995,107 @@ def cricket_start(title, start):
     return ""
 
 
+# BBC Sport cricket fixtures (3 Dec 2026, user: "make the BBC first for checking fixtures for all channels if the main guide listings are
+# ambiguous"; it lists everything incl. women's, youth and domestic). The BBC scores-fixtures page carries each day's matches in the page itself
+# (window.__INITIAL_DATA__, a JSON string; key "sport-data-scores-fixtures?..." -> eventGroups -> secondaryGroups -> events with startDateTime in
+# UTC, participants.homeTeam / awayTeam names, tournamentName, tournamentDescriptionLabel "... - 1st ODI", status PreEvent / MidEvent ...).
+# One page per day: /sport/cricket/scores-fixtures (today) and /sport/cricket/scores-fixtures/YYYY-MM-DD. The sandbox cannot reach the BBC, so
+# this only runs on the runner; if no day can be read everything keeps working exactly as before (log line says so).
+BBC_CRICKET_URL = "https://www.bbc.co.uk/sport/cricket/scores-fixtures"
+BBC_CRICKET_DAYS = 9
+BBC_CRICKET_BACK = 5                              # a Test is listed only on its first day: look back so day 2-5 can be matched
+BBC_CRICKET_HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+                       "Accept": "text/html,application/xhtml+xml", "Accept-Language": "en-GB,en;q=0.9"}
+_BBC_FORMATS = (("ODI", re.compile(r"(?i)one[- ]day international|\bODI\b")),
+                ("T20I", re.compile(r"(?i)twenty20 international|\bT20I\b")),
+                ("Test", re.compile(r"\bTest\b")))
+
+
+def parse_bbc_cricket(page):
+    """Matches from one BBC cricket day page: [{id, start (UTC), home, away, comp, label, status, ground, kind, ordinal}]."""
+    m = re.search(r'window\.__INITIAL_DATA__\s*=\s*("(?:[^"\\]|\\.)*")', page or "")
+    if not m:
+        return []
+    try:
+        data = json.loads(json.loads(m.group(1)))["data"]
+    except (ValueError, KeyError, TypeError):
+        return []
+    found = []
+
+    def walk(x):
+        if isinstance(x, dict):
+            if "participants" in x and "startDateTime" in x:
+                found.append(x)
+            else:
+                for v in x.values():
+                    walk(v)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v)
+    for key, val in data.items():
+        if key.startswith("sport-data-scores-fixtures"):
+            walk(val)
+    out = []
+    for e in found:
+        when = _parse_iso(e.get("startDateTime"))
+        parts = e.get("participants") or {}
+        home = ((parts.get("homeTeam") or {}).get("name") or "").strip()
+        away = ((parts.get("awayTeam") or {}).get("name") or "").strip()
+        if not (when and home and away):
+            continue
+        comp = (e.get("tournamentName") or e.get("eventGroupingLabel") or "").strip()
+        label = (e.get("tournamentDescriptionLabel") or comp).strip()
+        text = f"{comp} {label}"
+        kind = next((k for k, rx in _BBC_FORMATS if rx.search(text)), "")
+        o = re.search(r"(?i)\b(\d+)(?:st|nd|rd|th)\s+(?:ODI|T20I|Test)\b", label)
+        out.append({"id": e.get("id") or f"{home}-{away}-{when:%Y%m%d%H%M}", "start": when, "home": home, "away": away, "comp": comp,
+                    "label": label, "status": e.get("status") or "", "ground": (e.get("groundName") or "").strip(),
+                    "kind": kind, "ordinal": o.group(1) if o else ""})
+    return out
+
+
+def bbc_cricket_matches():
+    """All BBC cricket matches for today and the next days (cached); None when no day could be read."""
+    if "bbc_cricket" in _START_CACHE:
+        return _START_CACHE["bbc_cricket"]
+    today = datetime.now(LONDON).date()
+    seen, days_ok = {}, 0
+    for i in range(-BBC_CRICKET_BACK, BBC_CRICKET_DAYS):
+        day = today + timedelta(days=i)
+        url = BBC_CRICKET_URL if i == 0 else f"{BBC_CRICKET_URL}/{day:%Y-%m-%d}"
+        page = fetch(url, headers=BBC_CRICKET_HEADERS, retries=2, quiet=True, label=f"BBC cricket {day:%d %b}")
+        if not page:
+            continue
+        got = parse_bbc_cricket(page)
+        if got or "__INITIAL_DATA__" in page:
+            days_ok += 1
+        for m_ in got:
+            seen.setdefault(m_["id"], m_)
+        time.sleep(0.4)
+    if not days_ok:
+        print("  NOTE: BBC cricket fixtures not available this run - ESPN and the guide's own listings used")
+        _START_CACHE["bbc_cricket"] = None
+        return None
+    out = sorted(seen.values(), key=lambda m_: m_["start"])
+    print(f"  Cricket (BBC): {len(out)} matches, {days_ok} of {BBC_CRICKET_BACK + BBC_CRICKET_DAYS} day(s) read")
+    _START_CACHE["bbc_cricket"] = out
+    return out
+
+
+def bbc_limited_overs(kind, early, late, num=None, lead=10):
+    """BBC ODI / T20I matches starting from `lead` hours before `early` to `late`. None = BBC not read this run; [] = none.
+    With several candidates and an ordinal the ones carrying that ordinal win when exactly one does."""
+    allm = bbc_cricket_matches()
+    if allm is None:
+        return None
+    cands = [m_ for m_ in allm if m_["kind"] == kind and early - timedelta(hours=lead) <= m_["start"] <= late]
+    if len(cands) > 1 and num:
+        same = [m_ for m_ in cands if m_["ordinal"] == str(num)]
+        if len(same) == 1:
+            return same
+    return cands
+
+
 JOLPICA_SEASON = "https://api.jolpi.ca/ergast/f1/{year}.json"      # Ergast's successor: fixed timetable, always up
 JOLPICA_KEYS = [("FirstPractice", "Practice 1"), ("SecondPractice", "Practice 2"), ("ThirdPractice", "Practice 3"),
                 ("SprintQualifying", "Sprint Qualifying"), ("SprintShootout", "Sprint Qualifying"), ("Sprint", "Sprint"),
@@ -8866,6 +8967,21 @@ def rush_cricket_titles(records):
                 num = o_.group(1)
                 nth = f"{num}{'th' if num[-2:] in ('11', '12', '13') else _ORD_SUFFIX.get(num[-1:], 'th')} {kind}"
                 start = ev["start"]
+                stop_ = ev.get("stop", start + timedelta(hours=1))
+                bbc = bbc_limited_overs(kind, start, stop_, num)        # 3 Dec 2026: BBC Sport's fixtures first
+                if bbc is not None and len(bbc) == 1:
+                    b_ = bbc[0]
+                    ev["title"], ev["sub"], ev["no_lead"] = f"{b_['home']} v {b_['away']}", f"{nth}", True
+                    ev["desc"] = f"{what} cricket: {nth} between {b_['home']} and {b_['away']}" + (f", at {b_['ground']}." if b_["ground"] else ".")
+                    done += 1
+                    continue
+                if bbc is not None and not bbc:           # BBC lists no match of this kind in that window: a replay, not a live match
+                    ev["title"], ev["sub"], ev["no_lead"] = f"{what} Cricket", nth, True
+                    ev["live"], ev["never_live"] = False, True
+                    ev["desc"] = (f"{what} cricket, shown as {nth} on Rush Sports. No live match of this kind is scheduled at this time, "
+                                  f"so this is a replay. Rush Sports' schedule does not name the teams.")
+                    done += 1
+                    continue
                 found = set()                            # the same match live on another channel of this guide (ordinal + format, starting from 3h before the Rush block to its end)
                 for other in records:
                     if other is rec:
@@ -8890,8 +9006,27 @@ def rush_cricket_titles(records):
                 continue
             n, day = t.group(1), int(t.group(2))
             replay = bool(re.search(r"(?i)catch\s*all|highlights|repeat|replay", desc))
-            matches, full = cricket_matches(), _START_CACHE.get("cricket_full") or []
             start = ev["start"]
+            bbc_all = bbc_cricket_matches()              # 3 Dec 2026: BBC Sport first (it lists a Test only on its first day: day N = that start + N-1 days)
+            if bbc_all is not None:
+                tests = [m_ for m_ in bbc_all if m_["kind"] == "Test"]
+                near = [m_ for m_ in tests if start - timedelta(hours=26) <= m_["start"] + timedelta(days=day - 1) <= start + timedelta(hours=1)]
+                live_b = [m_ for m_ in near if start - timedelta(hours=3) <= m_["start"] + timedelta(days=day - 1) <= start + timedelta(hours=1)]
+                near = live_b or near
+                if len(near) > 1:
+                    near = [m_ for m_ in near if m_["ordinal"] == n] or near
+                if len(near) == 1:
+                    b_ = near[0]
+                    ev["title"], ev["sub"], ev["no_lead"] = f"{b_['home']} v {b_['away']}", f"{_ORD.get(n, n + 'th')} Test, Day {day}", True
+                    if live_b and not replay:
+                        ev["live"] = True
+                        ev["desc"] = f"Live Test cricket, {ev['sub']}."
+                    else:
+                        ev["live"], ev["never_live"] = False, True
+                        ev["desc"] = f"Replay of Day {day}."
+                    done += 1
+                    continue
+            matches, full = cricket_matches(), _START_CACHE.get("cricket_full") or []
             hit = [i for i, (when, names, label) in enumerate(matches)
                    if i < len(full) and full[i] and start - timedelta(hours=26) <= when + timedelta(days=day - 1) <= start + timedelta(hours=1)]
             live_hit = [i for i in hit if start - timedelta(hours=3) <= matches[i][0] + timedelta(days=day - 1) <= start + timedelta(hours=1)]
@@ -8908,6 +9043,43 @@ def rush_cricket_titles(records):
             done += 1
     if done:
         print(f"  Rush Sports: {done} Test cricket programmes titled")
+
+
+# BBC-first naming of team-less limited-overs listings on EVERY other channel (3 Dec 2026, user): a listing titled just "One-Day International
+# Cricket" / "ODI" / "T20I" (no "A v B") that runs 90+ minutes is named from BBC Sport's fixtures when exactly one ODI / T20I of that format
+# starts within 60 min before to 45 min after the listing's start. Live flags and everything else are left as the channel has them; no
+# match found, BBC not read, or two candidates = unchanged.
+BBC_GENERIC_LO_RE = re.compile(r"(?i)^(?:cricket[.:]\s*)?(one[- ]day international|odi|twenty20 international|t20i)(?:\s+(?:cricket|match|live))?\.?$")
+
+
+def bbc_cricket_titles(records):
+    done, chans = 0, set()
+    for rec in records:
+        if str(rec.get("id", "")).startswith("CARIB.RushSports"):
+            continue
+        for ev in rec["events"]:
+            title = re.sub(r"^\U0001F534\s*(?:LIVE:)?\s*", "", ev.get("title") or "").strip()
+            m = BBC_GENERIC_LO_RE.match(title)
+            if not m or " v " in title:
+                continue
+            stop = ev.get("stop")
+            if not stop or (stop - ev["start"]).total_seconds() < 90 * 60:
+                continue
+            kind = "ODI" if re.match(r"(?i)one|odi", m.group(1)) else "T20I"
+            n_ = re.search(r"(?i)\b(\d+)(?:st|nd|rd|th)\s+(?:ODI|T20I)\b", f"{ev.get('sub') or ''} {ev.get('desc') or ''}")
+            num = n_.group(1) if n_ else None
+            cands = [c for c in (bbc_limited_overs(kind, ev["start"], ev["start"] + timedelta(minutes=45), num, lead=1) or [])]
+            if len(cands) != 1:
+                continue
+            c = cands[0]
+            old = (ev.get("desc") or "").strip()
+            line = f"{c['label']}: {c['home']} v {c['away']}" + (f", at {c['ground']}." if c["ground"] else ".")
+            ev["title"], ev["sub"], ev["no_lead"] = f"{c['home']} v {c['away']}", c["comp"], True
+            ev["desc"] = f"{line} {old}".strip()
+            done += 1
+            chans.add(rec.get("id"))
+    if done:
+        print(f"  BBC cricket: {done} team-less limited-overs listing(s) named on {len(chans)} channel(s)")
 
 
 # STARZPLAY Sports 1-3 football (26 Nov 2026, user): epgshare's Starzplay listing stops after the day it is made: from the next day
@@ -11197,6 +11369,7 @@ def main():
     hr_titles(records)                              # Croatian upper-case titles (26 Nov 2026)
     starz_football(records)                         # STARZPLAY Sports 1/2 football from FotMob (26 Nov 2026)
     rush_cricket_titles(records)                    # Rush Sports Test cricket (26 Nov 2026)
+    bbc_cricket_titles(records)                     # team-less ODI / T20I listings on any channel, named from BBC Sport (3 Dec 2026)
     rush_fixture_titles(records)                    # Rush Sports UEFA matches: teams, red ball, description (26 Nov 2026)
     astro_day_titles(records)                       # Astro MY Hari Pertama / FFWS titles -> English day titles (27 Nov 2026)
     bein_fixture_titles(records)                    # beIN Malaysia "A vs B - MD5" -> live / competition / description (26 Nov 2026)
