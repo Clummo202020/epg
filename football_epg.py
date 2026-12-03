@@ -1608,7 +1608,7 @@ def plplus_channel(matches):
 # Coupang Play (20 Nov 2026, user): South Korean streaming service showing Premier League matches (LiveOnSat lists
 # "Coupang Play OTT" on every Premier League fixture). ONE guide channel, built like Premier League+: a block at every
 # Premier League kick-off listing that slot's matches; no 3pm blackout (not a UK service). New id CoupangPlay.m3zt (token like the other .x8vn / .4mwd ids).
-COUPANG_CHANNEL = True
+COUPANG_CHANNEL = False   # 3 Dec 2026 (user): Coupang Play removed from the playlists - channel dropped from the guide (set True to bring it back)
 COUPANG_LIST_MATCHES = True    # 23 Nov 2026 (user: "Make the Coupang change"): Premier League matches listed like Setanta, with a closing sentence saying each match is on its own Coupang Event stream, AND the Coupang info text kept in every block. (22 Nov: was False - listing a match alone was confusing next to Coupang Event 1 showing a Bundesliga match)
 COUPANG_ID = "CoupangPlay.q6vd"      # 20 Nov 2026 (user): wording changed after the first id had loaded -> new random token (was CoupangPlay.m3zt)
 COUPANG_NAME = "Coupang Play streams"
