@@ -1314,7 +1314,7 @@ def add_prime(matches, wtm_html=None, los_data=None):
     return added
 
 
-UEFA_AD_HOC_NOTE = "Also check the UEFA Competitions section for ad-hoc streams."
+UEFA_AD_HOC_NOTE = "Also check the UEFA Competitions channels below for ad-hoc streams."      # 3 Dec 2026 (user): was "... section for ..."
 UEFA_AD_HOC_COMPS = ["UEFA Champions League", "UEFA Europa League", "UEFA Conference League"]        # 23 Nov 2026 (user): Champions, Europa and Conference League matches
 
 
