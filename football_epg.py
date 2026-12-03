@@ -1111,12 +1111,17 @@ def _split_names(text):
     return [x.strip() for x in re.split(r",\s*|\s+and\s+", text) if x.strip()]
 
 
+UEFA_NOT_ON = {"UK.TNTSportsUltimate"}      # 3 Dec 2026 (user): never listed as an alternative channel for UEFA club-competition matches
+
+
 def platforms_for(m, listings):
     """{family: [channel names]} of the watch_channels.CHANNELS that have match m on air at kick-off + 20 to 30 minutes in our guides."""
     ko = m["start"]
     h, a = (short_name(t.get("displayName")) for t in m["teams"])
     out = {}
     for cid, name, family in _WC.CHANNELS:
+        if cid in UEFA_NOT_ON and m.get("comp") in UEFA_AD_HOC_COMPS:
+            continue                                   # 3 Dec 2026 (user): UEFA matches are not shown on TNT Sports Ultimate
         for s, e, text in listings.get(cid, []):
             if not (s <= ko + timedelta(minutes=20) and e >= ko + timedelta(minutes=30)):
                 continue
