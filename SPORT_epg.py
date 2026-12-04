@@ -10656,6 +10656,43 @@ def event_match(key, text):
     return name in other[1][0] or other[1][0] in name or name in _ev_norm(text)
 
 
+# EVENT EXPLAINERS (4 Dec 2026, user: beIN Sports 2 English "CUPRA FIP Finals - Spain 2026 - M1": "no description to what this is?"). A listing whose own
+# description is empty, only "Coverage from: ...", or just repeats its secondary title, gets a one-line explanation when its title matches a pattern in
+# EVENT_BLURBS (facts only, kept short). "Coverage from: ..." stays after it. Add a line per event as they come up. Never fails the run.
+EVENT_BLURBS = (
+    (r"(?i)\bCUPRA FIP Finals\b", "Padel: the CUPRA FIP Finals, the finals of the International Padel Federation (FIP) tour, played in Tarragona, Spain."),
+)
+
+
+def add_event_blurbs(tv):
+    try:
+        n = 0
+        rx = [(re.compile(a), b) for a, b in EVENT_BLURBS]
+        for p in tv.iter("programme"):
+            title = p.findtext("title") or ""
+            blurb = next((b for r, b in rx if r.search(title)), None)
+            if not blurb:
+                continue
+            sub = " ".join((p.findtext("sub-title") or "").split()).strip(' ."')
+            d = p.find("desc")
+            text = " ".join(((d.text if d is not None else "") or "").split())
+            cov = re.search(r"Coverage from:?[^.]*\.?", text)
+            rest = re.sub(r"Coverage from:?[^.]*\.?", "", text).strip(' ."')
+            if rest and rest.rstrip(".") != sub.rstrip("."):
+                continue                                  # it has a real description of its own
+            if d is None:
+                d = ET.Element("desc", {"lang": "en"})
+                kids = list(p)
+                p.insert(1 + sum(1 for c in kids if c.tag in ("title", "sub-title")), d)
+            d.text = f"{blurb} {cov.group(0).strip()}" if cov else blurb
+            n += 1
+        print(f"Event explanations added to {n} listing(s) with no description of their own")
+        return n
+    except Exception as e:
+        print(f"  WARNING: event explanations failed ({e})")
+        return 0
+
+
 # REPLAY NOTE FOR REPEATS OF A LIVE EVENT (4 Dec 2026, user: "if any later broadcast has the exact same description then add the fact that it's a replay to the
 # description - this rule can be applied across the epg"). A listing is given "This is a replay." at the end of its description when ALL of these hold: its
 # description is 40+ characters; an EARLIER listing on any channel (started more than an hour before) has the same title (without "LIVE:" / replay labels) and the
@@ -11503,6 +11540,7 @@ def main():
         nk = add_now_kickoff_lines(tv)
         if nk:
             print(f"Now Sports Premier League: {nk} live description(s) given the kick-off time instead of 'Coverage from'")
+    add_event_blurbs(tv)
     if not suffix:
         add_alternatives(tv)
     add_replay_notes(tv)
