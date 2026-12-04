@@ -10656,11 +10656,189 @@ def event_match(key, text):
     return name in other[1][0] or other[1][0] in name or name in _ev_norm(text)
 
 
+# SHOUTING TITLES (4 Dec 2026, user: "Are all the titles upper case?" - "yes" to tidying them). A title (or secondary title) written in capitals by the broadcaster is
+# re-cased to normal capitals in the finished guide: "LALIGA HYPERMOTION" -> "LaLiga Hypermotion", "MATCH HIGHLIGHTS 26/27" -> "Match Highlights 26/27". Words of
+# three letters or fewer stay as written (NRL, WTT, MMA, UK, EA ...) and so do the acronyms in KEEP_CAPS / CAPS_ACRONYMS; "the / of / and ..." go lower case inside the
+# title. Only mostly-capital Latin-script titles of at least 5 letters are touched; anything with other scripts is left alone. Never fails the run.
+CAPS_ACRONYMS = {"FIBA", "FIVB", "FINA", "IIHF", "FIFA", "UEFA", "CONMEBOL", "CONCACAF", "AFCON", "CAF", "WRC", "WEC", "IMSA", "NASCAR", "NTT", "MotoGP", "MOTOGP", "SBK",
+                 "WSBK", "DTM", "BTCC", "IRL", "AFL", "NRL", "ITTF", "BWF", "ISU", "FEI", "FIS", "UCI", "FIM", "FIA", "IBF", "WBA", "WBC", "WBO", "BKFC", "KSW", "HSBC", "SVNS", "LFCTV", "MUTV",
+                 "NCAA", "CFL", "XFL", "USFL", "SPFL", "SPL", "EFL", "WSL", "EPL", "ACC", "SEC", "WNBA", "NBL", "ABA", "BBL", "KBL", "CBA", "NPB", "KBO", "ASOBAL",
+                 "ATP", "WTA", "ITF", "PDC", "BDO", "WDF", "LIV", "PGA", "LPGA", "DP", "HBL", "LNB", "ACB", "LEB", "ULEB", "EHF", "IHF", "CEV", "FIH", "ICC", "BCCI", "IPL",
+                 "WBBL", "SA20", "ILT20", "CPL", "PSL", "BPL", "LPL", "MLC", "SMAT", "WTT", "GP2", "F2", "F3", "TCR", "GT3", "GT4", "LMP2", "MMA", "UFC", "PFL", "ESPN", "DAZN"}
+COMMON_SHORT = {"NEW", "ABU", "SEA", "BAY", "BIG", "ONE", "TWO", "TOP", "MEN", "OLD", "DAY", "WAR", "ALL", "OUR", "END", "OFF", "OUT", "CUP", "UP", "WAY", "FOR", "NOT", "ANY", "WIN", "RED", "SKY", "RUN", "HOT", "FAN", "KID", "SUN", "SAN"}   # real words, re-cased unless the title is a team-code fixture ("NEW v SUN MW14")
+_CODE_TITLE_RE = re.compile(r"\b(?:MW|MD)\s?\d+\b")
+_SPECIAL_WORDS = {"LALIGA": "LaLiga", "MOTOGP": "MotoGP", "EA": "EA"}
+_LATIN_ONLY = re.compile(r"^[\u0000-\u024F\u2018-\u2019\u2013\u2014\U0001F534\u00A0]*$")
+
+
+def recase_shouting(text):
+    t = text or ""
+    lead = re.match(r"^\s*(?:\U0001F534\s*)?(?:LIVE:\s*)?", t).group(0)
+    body = t[len(lead):]
+    letters = [c for c in body if c.isalpha()]
+    if len(letters) < 5 or not _LATIN_ONLY.match(body) or sum(c.isupper() for c in letters) < 0.8 * len(letters):
+        return t
+    if re.match(r"(?i)\s*bein\b", body) or re.search(r"[A-Za-z]\.[A-Za-z]", body) or not re.search(r"[AEIOUYaeiouy]", body):
+        return t                                          # beIN's own spelling; abbreviations like "MAN.CITY"; vowel-less names (LFCTV)
+    codes = bool(_CODE_TITLE_RE.search(body) or re.search(r"\b[A-Z]{2,3} [Vv]s? [A-Z]{2,3}\b", body))      # team codes: "NEW v MAN"
+
+    def repl(m):
+        w = m.group(0)
+        if not w.isupper():
+            return w
+        if w in _SPECIAL_WORDS:
+            return _SPECIAL_WORDS[w]
+        if (len(w) <= 3 and w.lower() not in SMALL_WORDS and (codes or w not in COMMON_SHORT)) or w in KEEP_CAPS or w in CAPS_ACRONYMS:
+            return w
+        before = body[m.start() - 1] if m.start() > 0 else ""
+        after = body[m.end()] if m.end() < len(body) else ""
+        if before.isdigit() or after.isdigit() or not re.search(r"[AEIOUY]", w):
+            return w
+        low = w.lower()
+        if low in SMALL_WORDS and m.start() > 0 and body[:m.start()].rstrip()[-1:] not in "-:|/(\"'.!?\u2013\u2014":
+            return low
+        return low.capitalize()
+    return lead + CAPS_WORD.sub(repl, body)
+
+
+def recase_shouting_titles(tv):
+    try:
+        n = 0
+        for p in tv.iter("programme"):
+            for tag in ("title", "sub-title"):
+                e = p.find(tag)
+                if e is not None and e.text:
+                    new = recase_shouting(e.text)
+                    if new != e.text:
+                        e.text = new
+                        n += 1
+        print(f"Capital-letter titles / secondary titles re-cased: {n}")
+        return n
+    except Exception as ex:
+        print(f"  WARNING: re-casing capital titles failed ({ex})")
+        return 0
+
+
 # EVENT EXPLAINERS (4 Dec 2026, user: beIN Sports 2 English "CUPRA FIP Finals - Spain 2026 - M1": "no description to what this is?"). A listing whose own
 # description is empty, only "Coverage from: ...", or just repeats its secondary title, gets a one-line explanation when its title matches a pattern in
 # EVENT_BLURBS (facts only, kept short). "Coverage from: ..." stays after it. Add a line per event as they come up. Never fails the run.
 EVENT_BLURBS = (
     (r"(?i)\bCUPRA FIP Finals\b", "Padel: the CUPRA FIP Finals, the finals of the International Padel Federation (FIP) tour, played in Tarragona, Spain."),
+    (r"(?i)\bmarathon\b", lambda t: marathon_blurb(t)),
+    (r"(?i)\bSkiing World Cup\b|\bAlpine Ski(?:ing)?(?:: | )World Cup|\bCross[- ]Country Ski(?:ing)?(?:: | )World Cup|\bNordic Combined World Cup", "Skiing: the FIS World Cup, the sport's top international circuit."),
+    (r"(?i)\bSki Jumping World Cup\b", "Ski jumping: the FIS World Cup, the sport's top international circuit."),
+    (r"(?i)\bBiathlon World Cup\b", "Biathlon: the IBU World Cup, the sport's top international circuit."),
+    (r"(?i)^(?:Ice Hockey\. )?NHL$", "NHL: the top professional ice hockey league in North America."),
+    (r"(?i)^Cricket\. Test Classic$", "Test cricket: a classic Test match from the archives."),
+    (r"(?i)^UEFA Nations League$", "UEFA Nations League: a national-team football competition for European sides."),
+    (r"(?i)^AFC Champions League Two$", "AFC Champions League Two: Asia's second-level club football competition."),
+    (r"(?i)^Tennis: WTA 1000\b", "Tennis: WTA 1000, the highest level of WTA Tour tournaments outside the Grand Slams and the WTA Finals."),
+    (r"(?i)^Golf\. PGA Tour$|^Golf: PGA Tour$", "Golf: the PGA Tour, the leading men's professional golf tour in the United States."),
+    (r"(?i)^Golf\. DP World Tour$", "Golf: the DP World Tour, the main men's professional golf tour in Europe."),
+    (r"(?i)^World Swimming Championships in 25 m pool", "Swimming: the World Aquatics Swimming Championships (25 m), the short-course world championships."),
+    (r"(?i)^Cricket\. Women's Big Bash League$", "Cricket: the Women's Big Bash League (WBBL), Australia's top women's Twenty20 competition."),
+    (r"(?i)^MotoGP$", "MotoGP: the premier class of the motorcycle road racing world championship."),
+    (r"(?i)^Formula 1(?: World Championship)?$", "Formula 1: the Formula 1 World Championship, the top level of single-seater motor racing."),
+    (r"(?i)^World Series of Darts$", "Darts: the PDC World Series of Darts, a series of international tournaments."),
+    (r"(?i)^SailGP$", "SailGP: an international sailing league raced in high-speed foiling catamarans."),
+    (r"(?i)^IMSA WeatherTech SportsCar Championship$", "Sports car racing: the IMSA WeatherTech SportsCar Championship, North America's top sports car series."),
+    (r"(?i)^WRC 2026$", "Rallying: the 2026 FIA World Rally Championship (WRC)."),
+    (r"(?i)^ERC 2026$", "Rallying: the 2026 FIA European Rally Championship (ERC)."),
+    (r"(?i)Red Bull MotoGP Rookies Cup", "Motorcycle racing: the Red Bull MotoGP Rookies Cup, a talent-development series for young riders."),
+    (r"(?i)ATP Challenger", "Tennis: the ATP Challenger Tour, the second-level men's professional tour below the ATP Tour."),
+    (r"(?i)^MMA\. UFC$", "MMA: the UFC (Ultimate Fighting Championship), the leading mixed martial arts promotion."),
+    (r"(?i)^MMA\. Format ONE Championship$|^ONE Championship$", "MMA: ONE Championship, an Asian mixed martial arts promotion."),
+    (r"(?i)^Snooker: International Championship$|^International Championship de snooker$", "Snooker: the International Championship, a ranking tournament played in China."),
+    (r"(?i)^VT - .+ vs .+$", "Brazilian football: a recorded (VT) match."),
+    (r"(?i)^(?:F League|Liga F)$", "Football: the F League (Liga F), the top flight of women's football in Spain."),                                          # from the user, 4 Dec 2026
+    (r"(?i)^Spanish Primera Division Soccer$", "Spanish Primera Division (LaLiga): the top tier of Spanish football."),                                           # rows 1-16 of the 4 Dec list, from the user
+    (r"(?i)^Sports news: the main edition$", "The main edition of the sports news: the latest sports news roundup."),
+    (r"(?i)^The sports news: the evening edition$", "The evening edition of the sports news."),
+    (r"(?i)^UEFA Youth League$", "UEFA Youth League: Europe's under-19 club football competition."),
+    (r"(?i)^League U$", "Basketball: League U, Spain's under-22 basketball league."),
+    (r"(?i)^Pro Futsal League Indonesia$", "Futsal: the Pro Futsal League, Indonesia's professional futsal league."),
+    (r"(?i)^Snooker: British Championship$", "Snooker: the UK Championship (also called the British Championship), one of the sport's three Triple Crown events."),
+    (r"(?i)^Northern Combination: World Cup$", "Nordic combined: the FIS World Cup, combining ski jumping and cross-country skiing."),
+    (r"(?i)\bBWF World Tour Finals\b", "Badminton: the BWF World Tour Finals, the season-ending tournament of the BWF World Tour, contested by the year's top-ranked players and pairs in each discipline."),
+    (r"(?i)\bISU Grand Prix Final\b", "Figure skating: the ISU Grand Prix Final, the season-ending event of the ISU Grand Prix series."),
+    (r"(?i)Grand Slam.*Tokyo|Tokyo.*Grand Slam", "Judo: the Tokyo Grand Slam, a top-level event on the International Judo Federation (IJF) World Judo Tour."),
+    (r"(?i)\bDavis Cup\b", "Tennis: the Davis Cup, the men's international team tennis competition."),
+    (r"(?i)^Sportscenter Americano$", "SportsCenter: ESPN's flagship sports news show, broadcast in original English from ESPN's studios in Bristol, Connecticut, or Los Angeles (including editions like SportsCenter with Scott Van Pelt). It covers major North American sports, primarily the NBA, NFL, MLB, NHL and NCAA, rather than Brazilian football."),   # from the user, 4 Dec 2026
+    (r"(?i)\bSVNS\b", "Rugby sevens: the HSBC SVNS (HSBC World Rugby Sevens Series), the sport's top international sevens circuit."),
+    # Well-known competitions (4 Dec 2026, user: "F1 World Championship - Abu Dhabi GP ... you haven't already changed descriptions for things like this!?"). Plain facts only.
+    (r"(?i)^(?:F1 World Championship|Formula 1)\b.*Abu Dhabi|Abu Dhabi.*\b(?:F1|Formula 1)\b", "Formula 1: the Abu Dhabi Grand Prix at the Yas Marina Circuit, the final round of the 2026 Formula 1 World Championship."),
+    (r"(?i)^(?:F1|Formula 1)\b[^|]*\b(?:Grand Prix|GP|Practice|Qualifying|Sprint|Race)\b", "Formula 1: a session of a Grand Prix weekend in the Formula 1 World Championship, the top level of single-seater motor racing."),
+    (r"(?i)\b(?:FIA )?(?:Formula 2|F2)\b", "Formula 2: the FIA Formula 2 Championship, the final step on the single-seater ladder before Formula 1."),
+    (r"(?i)^(?:English )?Premier League$", "Premier League: the top tier of English football."),
+    (r"(?i)^(?:Italian )?Serie A(?: Soccer)?$", "Serie A: the top tier of Italian football."),
+    (r"(?i)^LaLiga(?: EA Sports)?$", "LaLiga EA Sports: the top tier of Spanish football."),
+    (r"(?i)^Bundesliga$", "Bundesliga: the top tier of German football."),
+    (r"(?i)^Ligue 1(?: 2026/27)?$", "Ligue 1: the top tier of French football."),
+    (r"(?i)^Eredivisie(?: Soccer)?$", "Eredivisie: the top tier of Dutch football."),
+    (r"(?i)^Dutch Eerste Divisie(?: Soccer)?$", "Eerste Divisie: the second tier of Dutch football."),
+    (r"(?i)^KNVB Cup$", "The KNVB Cup: the Dutch national football cup."),
+    (r"(?i)^Jupiler Pro League$", "Jupiler Pro League: the top tier of Belgian football."),
+    (r"(?i)^Croky Cup$", "The Croky Cup: the Belgian national football cup."),
+    (r"(?i)^(?:Football: )?PKO BP Ekstraklasa$", "PKO BP Ekstraklasa: the top tier of Polish football."),
+    (r"(?i)^Saudi League$", "Saudi Pro League: the top tier of Saudi Arabian football."),
+    (r"(?i)^First Federation$", "Primera Federacion: the third tier of Spanish football."),
+    (r"(?i)^(?:Football: )?UEFA Champions League$|^Champions League$", "UEFA Champions League: Europe's top club football competition."),
+    (r"(?i)^(?:Football: )?UEFA Europa League$", "UEFA Europa League: Europe's second-level club football competition."),
+    (r"(?i)^(?:Football: )?UEFA Conference League$", "UEFA Conference League: Europe's third-level club football competition."),
+    (r"(?i)^(?:Basketball\. )?NBA$", "NBA: the top professional basketball league in North America."),
+    (r"(?i)^American Football\. NFL$", "NFL: the top professional American football league."),
+    (r"(?i)^Rugby League\. NRL$", "NRL: the top professional rugby league competition in Australia and New Zealand."),
+    (r"(?i)^Euroleague basketball$", "EuroLeague: Europe's top club basketball competition."),
+    (r"(?i)^Endesa League$", "Liga Endesa (ACB): the top tier of Spanish men's basketball."),
+    (r"(?i)^Test Cricket$", "Test cricket: the longest form of the game, played over up to five days."),
+    (r"(?i)^Ski Jumping: World Cup", "Ski jumping: the FIS World Cup, the sport's top international circuit."),
+    (r"(?i)^Biathlon: World Cup", "Biathlon: the IBU World Cup, the sport's top international circuit."),
+    (r"(?i)^(?:Alpine Skiing|Cross[- ]country skiing): World Cup", "Skiing: the FIS World Cup, the sport's top international circuit."),
+    (r"(?i)Next Gen(?:eration)? ATP Finals", "Tennis: the Next Gen ATP Finals, the season-ending tournament for the best young men's players on the ATP Tour."),
+    (r"(?i)\bUK (?:Snooker )?Championship\b", "Snooker: the UK Championship, one of the sport's three Triple Crown events."),
+    (r"(?i)Snooker.*Shoot[- ]?Out|Shoot[- ]?Out.*Snooker", "Snooker: the Shoot Out, a fast-format event with short, shot-clock-timed frames."),
+    (r"(?i)Premier Padel Finals", "Padel: the Premier Padel Finals, the season-ending event of the Premier Padel tour, played in Barcelona."),
+    (r"(?i)EHF European Women'?s Handball Championship", "Handball: the EHF European Women's Championship, the continental championship for national teams."),
+    (r"(?i)\bLALIGA HYPERMOTION\b", "Football: LaLiga Hypermotion, the second tier of men's professional football in Spain (the Segunda Division)."),             # from the user, 4 Dec 2026
+    (r"(?i)\bLF Endesa\b", "Basketball: LF Endesa, the highest level of women's basketball in Spain."),                                             # from the user, 4 Dec 2026
+    (r"(?i)\bFive in the air\b", "Five in the air is a daily Sport 5 show: sports news and breaking stories covering Israeli football (Ligat Ha'Al) and basketball, the EuroLeague and the major international leagues, with panel debates and interviews with analysts, journalists, coaches, players and club executives on the current controversies and matchups. It usually airs live on weekday afternoons, around 13:00 to 15:00 Israeli time, on Sport 5 and 5 Radio."),   # text from the user, 4 Dec 2026
+)
+# 4 Dec 2026 (user: "several references to Marathon - this is an Athletics event"): a road-running marathon / half marathon. Kayak, ultra, trail and desert
+# marathons, the multi-marathon series and highlights shows are left alone.
+_MARATHON_NOT_RE = re.compile(r"(?i)kayak|ultra|trail|sables|sahara|marathons|verdeliss|highlights|\bh/l\b|replay|recap|\bman\b|coming up")
+
+
+def marathon_blurb(title):
+    t = re.sub(r"^\s*(?:\U0001F534\s*)?LIVE:\s*", "", title or "").strip()
+    if _MARATHON_NOT_RE.search(t):
+        return None
+    t = re.sub(r"^(?:athletics|run)\s*[:.\-]*\s*", "", t, flags=re.I).strip()
+    kind = "half-marathon" if re.search(r"(?i)half marathon", t) else "marathon"
+    if re.fullmatch(r"(?:the\s+)?[A-Z0-9][\w'.]*(?:\s+[A-Za-z0-9][\w'.]*){0,5}\s+(?:Half\s+)?Marathon", t):
+        return f"Athletics: the {re.sub(r'^(?i:the)\\s+', '', t)} road race."
+    return f"Athletics: a {kind} road race."
+
+
+_BLURB_NOT_MATCH_RE = re.compile(r"(?i)\b(?:official tests?|pre-season tests?|testing|summar(?:y|ies)|resumen(?:es)?|previa|post|pre-?match|post-?match|highlights?|replays?|recap|magazine|preview|review|reaction|press conference|zone|extra|studio)\b")
+
+
+# Highlights / summary shows of a known competition: described as such (the general skip of highlights shows does not apply to these).
+HIGHLIGHT_BLURBS = (
+    (r"(?i)Eredivisie Highlights$", "Highlights from the Eredivisie, the top tier of Dutch football."),
+    (r"(?i)KNVB Beker Highlights$", "Highlights from the KNVB Cup, the Dutch national football cup."),
+    (r"(?i)LALIGA HyperMotion Summaries", "Match summaries from LaLiga Hypermotion, the second tier of men's professional football in Spain."),
+    (r"(?i)LALIGA EA Sports Summaries|Summaries DAZN LaLiga EA Sports", "Match summaries from LaLiga EA Sports, the top tier of Spanish football."),
+    (r"(?i)^LaLiga Highlights$", "Highlights from LaLiga EA Sports, the top tier of Spanish football."),
+    (r"(?i)^Copa del Rey summary", "Summary of the Copa del Rey, the Spanish national football cup."),
+    (r"(?i)^UEFA Champions League Highlights$|^Champions League: Rezumate|^Liga Prvaka: Sa", "Highlights and summaries from the UEFA Champions League, Europe's top club football competition."),
+)
+# Competition named only in the secondary title (e.g. a fixture "A vs B" with "Football - ITALIAN CUP").
+SUB_BLURBS = (
+    (r"(?i)\bUK Championship\b", "Snooker: the UK Championship, one of the sport's three Triple Crown events."),
+    (r"(?i)ITALIAN CUP", "Coppa Italia: the Italian national football cup."),
+    (r"(?i)ITALIAN LEAGUE", "Serie A: the top tier of Italian football."),
+    (r"(?i)FRENCH LEAGUE", "Ligue 1: the top tier of French football."),
+    (r"(?i)SPANISH LEAGUE", "LaLiga: the top tier of Spanish football."),
 )
 
 
@@ -10668,9 +10846,20 @@ def add_event_blurbs(tv):
     try:
         n = 0
         rx = [(re.compile(a), b) for a, b in EVENT_BLURBS]
+        hl = [(re.compile(a), b) for a, b in HIGHLIGHT_BLURBS]
+        sb = [(re.compile(a), b) for a, b in SUB_BLURBS]
         for p in tv.iter("programme"):
-            title = p.findtext("title") or ""
-            blurb = next((b for r, b in rx if r.search(title)), None)
+            title = re.sub(r"^\s*(?:\U0001F534\s*)?LIVE:\s*", "", p.findtext("title") or "").strip()      # the patterns start at the real title
+            blurb = next((b for r, b in hl if r.search(title)), None)
+            if not blurb:
+                blurb = next((b for r, b in rx if r.search(title)), None)
+                if blurb and _BLURB_NOT_MATCH_RE.search(title):
+                    continue                              # a summary / highlights / replay / magazine show about the event is not the event itself
+                if not blurb and not _BLURB_NOT_MATCH_RE.search(title):
+                    subt = p.findtext("sub-title") or ""
+                    blurb = next((b for r, b in sb if r.search(subt)), None)
+            if callable(blurb):
+                blurb = blurb(title)
             if not blurb:
                 continue
             sub = " ".join((p.findtext("sub-title") or "").split()).strip(' ."')
@@ -10678,6 +10867,8 @@ def add_event_blurbs(tv):
             text = " ".join(((d.text if d is not None else "") or "").split())
             cov = re.search(r"Coverage from:?[^.]*\.?", text)
             rest = re.sub(r"Coverage from:?[^.]*\.?", "", text).strip(' ."')
+            if rest.upper().rstrip(".") == "LIVE":
+                rest = ""                                 # a bare "LIVE." is no description
             if rest and rest.rstrip(".") != sub.rstrip("."):
                 continue                                  # it has a real description of its own
             if d is None:
@@ -10690,6 +10881,98 @@ def add_event_blurbs(tv):
         return n
     except Exception as e:
         print(f"  WARNING: event explanations failed ({e})")
+        return 0
+
+
+# GUESSED DESCRIPTIONS (4 Dec 2026, user: "a lot of these are really bloody obvious - the wording in the 3 columns makes it simple enough to make a reasonable guess").
+# A listing that STILL has no description of its own after the explainers gets one built only from what the listing says: its title, secondary title, the sport
+# (from SPORT_RULES / football words), the kind of programme (news / studio / magazine / highlights / review / show ...) and the channel it is on - nothing invented.
+# Channel filler ("No programmes", promos, channel names, breaks) is left alone. Never fails the run.
+_GUESS_FILL_RE = re.compile(r"(?i)^(no programmes|no description|channel break|after hours|unknown show|stay tuned|\.\.programmes|geen uitzending|no issue|no emission|program(?:me)? (?:break|pause)|tv sales|teleshopping|winning tickets|info$|promo|the tv program|with premiere|enjoy dazn|beIN SPORTS|it.s happening|close|off air|closedown|sign.?off|test card|this is |upcoming on|coming up|no broadcast|no event|fanzone|broadcast break|night (?:broadcasting|programs)|end of programs|wordt aangekondigd|no information)|\bpromo\b|\bprogramm?es?\b$|\bprograms$|\boverview$")
+_GUESS_KINDS = (
+    (r"(?i)\bnews(?:room)?\b|\bjt\b|\bjournal\b|telejornal|\bnewscast\b", "news programme"),
+    (r"(?i)\bstudio\b|pre-?match|post-?match|\bpreview\b|\banalysis\b|\bdebate\b|\btalk\b|\bpanel\b|press stand", "studio and discussion programme"),
+    (r"(?i)\bmagazine\b|\bmagazin\b", "magazine programme"),
+    (r"(?i)\bhighlights?\b|\bsummar(?:y|ies)\b|\brezumate\b|\bsa[zž]etak\b|\brecap\b", "highlights programme"),
+    (r"(?i)\breview\b|\bwrap\b|\bround-?up\b", "review programme"),
+    (r"(?i)\bdocumentary\b|\bdoc\b|\bfilm\b|\bstories\b|\bstory\b|\bportrait\b", "feature or documentary"),
+    (r"(?i)\bshow\b|\bspecial\b|\bmorning\b|\bevening\b|\bthe big live\b|\bpodcast\b|\binterview\b|\bspotlight\b", "show"),
+)
+_GUESS_COUNTRY = {"ES": "Spain", "BR": "Brazil", "IL": "Israel", "FR": "France", "RO": "Romania", "NL": "the Netherlands", "BE": "Belgium", "GR": "Greece", "HK": "Hong Kong",
+                  "ID": "Indonesia", "DE": "Germany", "IT": "Italy", "PT": "Portugal", "PL": "Poland", "CZ": "Czechia", "SK": "Slovakia", "HR": "Croatia", "RS": "Serbia",
+                  "SI": "Slovenia", "BG": "Bulgaria", "TR": "Turkey", "AU": "Australia", "NZ": "New Zealand", "IN": "India", "UK": "the UK", "IE": "Ireland", "CH": "Switzerland",
+                  "SE": "Sweden", "NO": "Norway", "DK": "Denmark", "FI": "Finland", "BA": "Bosnia", "AL": "Albania", "MY": "Malaysia", "SG": "Singapore", "AE": "the UAE"}
+
+
+def guess_sport(text):
+    for n, rx in SPORT_SAID.items():                     # the sport named in the wording ("Basketball. NBA Mini")
+        if rx.search(text):
+            return n
+    for n, rx in (("Cricket", r"\bcricket\b|\bT20\b|\bODI\b|\bIPL\b|\bBig Bash\b|\bBBL\b"), ("Rugby", r"\brugby\b"), ("Golf", r"\bgolf\b|\bPGA\b"),
+                  ("Tennis", r"\btennis\b|\bATP\b|\bWTA\b"), ("Motor racing", r"\bformula\b|\bmotogp\b|\brally\b|\bnascar\b|\bindycar\b")):
+        if re.search(rx, text, re.I):
+            return n
+    for n, rx in SPORT_RULES:
+        if rx.search(text):
+            return n
+    if re.search(r"(?i)\b(football|soccer|calcio|futbol|fútbol|champions league|europa league|premier league|laliga|serie a|bundesliga|ligue 1|copa|matchday|uefa)\b", text):
+        return "Football"
+    return None
+
+
+def add_guess_descriptions(tv):
+    try:
+        names = {c.get("id"): (c.findtext("display-name") or "").strip() for c in tv.iter("channel")}
+        kinds = [(re.compile(a), b) for a, b in _GUESS_KINDS]
+        n = 0
+        for p in tv.iter("programme"):
+            title = re.sub(r"^\s*(?:\U0001F534\s*)?LIVE[:,]?\s*", "", p.findtext("title") or "").strip()
+            sub = " ".join((p.findtext("sub-title") or "").split()).strip(' ."')
+            d = p.find("desc")
+            text = " ".join(((d.text if d is not None else "") or "").split())
+            cov = re.search(r"Coverage from:?[^.]*\.?", text)
+            rest = re.sub(r"Coverage from:?[^.]*\.?", "", text).strip(' ."')
+            if rest.upper().rstrip(".") == "LIVE":
+                rest = ""
+            if rest and rest.rstrip(".") != sub.rstrip(".") and rest.rstrip(".") != title.rstrip("."):
+                continue                                           # it has a real description
+            if len(title) < 4 or _GUESS_FILL_RE.search(title):
+                continue
+            cid = p.get("channel") or ""
+            if cid in GENERAL_CHANNELS and not any((c.text or "") == "Live" for c in p.findall("category")):
+                continue                                           # 4 Dec 2026 (user): every channel is sport except the UK Freeview ones - their ordinary programmes are not described as sport
+            chan = names.get(cid, "")
+            if not chan or re.sub(r"\W", "", chan.lower()) == re.sub(r"\W", "", title.lower()) or re.sub(r"\W", "", title.lower()) in re.sub(r"\W", "", chan.lower()):
+                continue                                           # the title is only the channel's own name
+            sport = guess_sport(f"{title} {sub}")
+            kind = next((b for r, b in kinds if r.search(title)), None)
+            if not sport and not kind:
+                d_ = p.find("desc")
+                line = "Sports programme."                          # 4 Dec 2026 (user: "I'd rather have a real generic description than nothing but a blank")
+                if d_ is None:
+                    d_ = ET.Element("desc", {"lang": "en"})
+                    p.insert(1 + sum(1 for c in list(p) if c.tag in ("title", "sub-title")), d_)
+                d_.text = f"{line} {cov.group(0).strip()}" if cov else line
+                n += 1
+                continue
+            who = sport or "Sports"
+            if kind:
+                line = f"{who} {kind}."
+            elif re.search(r"(?i)\breplay\b", title):
+                line = f"{who} match replay."
+            elif re.search(r"\s(?:v|vs\.?|-|\u2013)\s", title) or re.search(r"\s(?:v|vs\.?|-|\u2013)\s", sub):
+                line = f"{who} match."
+            else:
+                line = f"{who} coverage."
+            if d is None:
+                d = ET.Element("desc", {"lang": "en"})
+                p.insert(1 + sum(1 for c in list(p) if c.tag in ("title", "sub-title")), d)
+            d.text = f"{line} {cov.group(0).strip()}" if cov else line
+            n += 1
+        print(f"Descriptions built from the listing's own wording: {n}")
+        return n
+    except Exception as e:
+        print(f"  WARNING: guessed descriptions failed ({e})")
         return 0
 
 
@@ -11540,7 +11823,9 @@ def main():
         nk = add_now_kickoff_lines(tv)
         if nk:
             print(f"Now Sports Premier League: {nk} live description(s) given the kick-off time instead of 'Coverage from'")
+    recase_shouting_titles(tv)
     add_event_blurbs(tv)
+    add_guess_descriptions(tv)
     if not suffix:
         add_alternatives(tv)
     add_replay_notes(tv)
