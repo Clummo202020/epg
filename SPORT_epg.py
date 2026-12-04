@@ -4028,6 +4028,7 @@ SKY_CHANNELS = {   # our ID -> (name, [Sky service ids, best first], 4K?); epgsh
     # 14 Nov 2026 (user: all Sky Cinema channels in the General guide). Same ids, so nothing changes in PlaylistLabs.
 }
 SKY_CINEMA = "UK.SkyCinema"      # films: never tagged live (titles like "Live Free or Die Hard" / "Live and Let Die" must stay as they are)
+SKY_FIGHT_NIGHT = re.compile(r"^\s*Fight Night\b", re.I)      # 4 Dec 2026 (user): Sky Sports boxing / MMA "Fight Night: ..." events are live
 SKY_LIVE = re.compile(r"^\s*live\b|\(\s*live\s*\)|\blive\s*$", re.I)
 # Sky Sports UHD 1 / UHD 2 (added 28 Oct 2026): part-time 4K channels showing selected live events
 # (e.g. "Live SPFL: Hearts v Rangers"), "This is Ultra HD" / "UHD Downtime" in between. Sky service
@@ -4067,7 +4068,11 @@ def fetch_sky(days, debug=False):
                 if not title or stop <= first or start >= end:
                     continue
                 film = sid in cinema                                  # Sky Cinema: titles and flags left alone
+                fn_rule = False
                 live = bool(SKY_LIVE.search(title)) and not film
+                if (not live and not film and SKY_FIGHT_NIGHT.search(title)
+                        and not NOT_LIVE_WORDS.search(f"{title} {ev.get('sy') or ''}")):
+                    live = fn_rule = True                       # 4 Dec 2026 (user): Sky's "Fight Night: Zuffa Boxing" is a live event although the title has no "Live"
                 if live:   # "Live PL: Nott'm Forest v Arsenal" -> "PL: Nott'm Forest v Arsenal"
                     title = re.sub(r"^\s*live\b\s*[:\-]?\s*|\s*\(\s*live\s*\)|\s*[-:]?\s*\blive\s*$", "",
                                    title, flags=re.I).strip() or title
@@ -4086,6 +4091,8 @@ def fetch_sky(days, debug=False):
                     "live": live, "desc": short_desc(rest) if rest not in (title, sub) else ""}
                 if film:
                     per_sid[sid][start]["never_live"] = True
+                if fn_rule:
+                    per_sid[sid][start]["fn_rule"] = True
 
     dates = sorted({(datetime.combine(d, datetime.min.time(), LONDON).astimezone(timezone.utc) + timedelta(hours=h))
                     .strftime("%Y%m%d") for d in days for h in (0, 23)})
@@ -4094,6 +4101,21 @@ def fetch_sky(days, debug=False):
             take(get_json_url(SKY_HAWK.format(date=ymd, sids=",".join(hd[i:i + 20])), SKY_HEADERS))
         for sid in uhd:                                 # 4K channels: Sky's other address
             take(get_json_url(SKY_ATLANTIS.format(date=ymd, sid=sid), SKY_UHD_HEADERS, quiet=True))
+    first_seen = {}                                     # 4 Dec 2026 (user): a "Fight Night" with exactly the same description on a LATER broadcast is a rerun
+    for evs_ in per_sid.values():
+        for e_ in evs_.values():
+            if e_.get("fn_rule"):
+                k_ = (e_["title"], e_.get("desc") or "")
+                if k_ not in first_seen or e_["start"] < first_seen[k_]:
+                    first_seen[k_] = e_["start"]
+    reruns = 0
+    for evs_ in per_sid.values():
+        for e_ in evs_.values():
+            if e_.get("fn_rule") and e_["start"] > first_seen[(e_["title"], e_.get("desc") or "")] + timedelta(hours=1):
+                e_["live"] = False                      # (the same broadcast on Main Event / 4K / Sky Sports+ starts together, so it stays live)
+                reruns += 1
+    if reruns:
+        print(f"  Sky: {reruns} repeat 'Fight Night' listing(s) with an identical description not marked live")
     out = {}
     chosen = {}
     for uk, ie in SKY_SPLIT.items():                    # Premier Sports: Irish feed = the one with Premier League
@@ -10634,6 +10656,51 @@ def event_match(key, text):
     return name in other[1][0] or other[1][0] in name or name in _ev_norm(text)
 
 
+# REPLAY NOTE FOR REPEATS OF A LIVE EVENT (4 Dec 2026, user: "if any later broadcast has the exact same description then add the fact that it's a replay to the
+# description - this rule can be applied across the epg"). A listing is given "This is a replay." at the end of its description when ALL of these hold: its
+# description is 40+ characters; an EARLIER listing on any channel (started more than an hour before) has the same title (without "LIVE:" / replay labels) and the
+# exact same description AND was marked Live; this listing is not itself marked Live; and neither says replay / repeat / highlights / preview / news / show etc.
+# Requiring the earlier broadcast to be a Live one and the title to match keeps channel filler ("No programmes are listed ..."), channel blurbs, daily shows and
+# generic league text (the same words on different matches) out: on the 3 Dec guide a looser rule would have touched about 12,000 listings. Never fails the run.
+REPLAY_NOTE = "This is a replay."
+_RR_SKIP = re.compile(r"(?i)\b(replay|replays|replayed|repeat|repeats|highlights?|rewind|classic|recap|review|preview|magazine|show|news|round-?up|best of)\b|^(No |Next Match|Upcoming)|broadcast break")
+_RR_LIVE_LABEL = re.compile(r"^\s*(?:\U0001F534\s*)?LIVE:\s*", re.I)
+
+
+def add_replay_notes(tv):
+    try:
+        rows = []
+        for p in tv.iter("programme"):
+            d = p.find("desc")
+            text = " ".join(((d.text if d is not None else "") or "").split())
+            if len(text) < 40:
+                continue
+            try:
+                start = datetime.strptime(p.get("start"), "%Y%m%d%H%M%S %z")
+            except (TypeError, ValueError):
+                continue
+            title = _RR_LIVE_LABEL.sub("", p.findtext("title") or "").strip()
+            live = any((c.text or "") == "Live" for c in p.findall("category"))
+            rows.append((start, title, text, live, d, p.findtext("title") or ""))
+        rows.sort(key=lambda r: r[0])
+        first_live, n = {}, 0
+        for start, title, text, live, d, raw in rows:
+            key = (title, text)
+            if live:
+                first_live.setdefault(key, start)
+                continue
+            f = first_live.get(key)
+            if f is None or start <= f + timedelta(hours=1) or _RR_SKIP.search(f"{raw} {text[:200]}") or REPLAY_NOTE in text:
+                continue
+            d.text = f"{(d.text or '').rstrip()} {REPLAY_NOTE}"
+            n += 1
+        print(f"Replay note ('{REPLAY_NOTE}') added to {n} repeat(s) of a live event with an identical description")
+        return n
+    except Exception as e:
+        print(f"  WARNING: replay notes failed ({e})")
+        return 0
+
+
 def add_alternatives(tv):
     try:
         import watch_channels as wc
@@ -11438,6 +11505,7 @@ def main():
             print(f"Now Sports Premier League: {nk} live description(s) given the kick-off time instead of 'Coverage from'")
     if not suffix:
         add_alternatives(tv)
+    add_replay_notes(tv)
     out_path = unique_path(args.out) if args.unique else args.out
     write_xml(tv, out_path)
     if run_no is not None:
