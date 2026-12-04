@@ -2415,7 +2415,7 @@ def build_xmltv(channels, filler):
 # The copy has the same programmes; the 4K sentence ends each description, and the "| This match is available on ..." part (the other channels) is dropped, so a stream that really is 4K UHD is linked by typing
 # the id with "4k" on the end. Nothing else about the ids changes. The display name gets " 4K" so the copy can be told apart in any list.
 FOUR_K_SUFFIX = ".4k"   # 2 Dec 2026 (user): the family token is dropped: "Arsenal.Prem.9rtt" -> "Arsenal.Prem.4k"
-FOUR_K_TEXT = "This stream is broadcast in 4K UHD with Dolby Digital 5.1 audio."
+FOUR_K_TEXT = "This stream is broadcast in 4K UHD."      # 4 Dec 2026 (user): "with Dolby Digital 5.1 audio" dropped
 
 
 def four_k_id(cid):
