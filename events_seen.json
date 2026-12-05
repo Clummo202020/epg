@@ -12,7 +12,7 @@
   "seen": "2026-12-02T18:37:34+00:00"
  },
  "_timing": {
-  "updated": "2026-12-05T19:07:27Z",
+  "updated": "2026-12-05T19:37:16Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -83,8 +83,8 @@
     "max": 0
    },
    "STAN": {
-    "n": 32,
-    "missed": 42,
+    "n": 30,
+    "missed": 44,
     "applied": true,
     "median": -10,
     "min": -105,
@@ -106,25 +106,13 @@
   },
   "check": {
    "compared": 73,
-   "differ": 3,
+   "differ": 1,
    "examples": [
-    {
-     "match": "Man United v. Coventry City",
-     "ours": "2026-12-05T16:35Z",
-     "liveonsat": "2026-12-05T15:00Z",
-     "source": "Premier League"
-    },
     {
      "match": "Celje vs. Olympiacos",
      "ours": "2026-12-10T17:45Z",
      "liveonsat": "2026-12-10T20:00Z",
      "source": "UEFA Europa League"
-    },
-    {
-     "match": "Manchester United v Coventry City Premier League Matchweek 14 2026/2027",
-     "ours": "2026-12-05T16:35Z",
-     "liveonsat": "2026-12-05T15:00Z",
-     "source": "Premier League"
     }
    ]
   }
