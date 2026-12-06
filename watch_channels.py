@@ -178,10 +178,36 @@ def _one_broadcaster(names):
     return ", ".join(names[:-1]) + " & " + names[-1]
 
 
+_BEIN_REGION = re.compile(r"^beIN Sports (Singapore|Hong Kong|Malaysia|Indonesia) (\d{1,2})$")
+
+
+def merge_bein_regions(names):
+    """6 Dec 2026 (user): the same beIN Sports number in several regions is one name - 'beIN Sports Singapore 1', 'beIN Sports Hong Kong 1',
+    'beIN Sports Malaysia 1', 'beIN Sports Indonesia 1' -> 'beIN Sports 1 Singapore, Hong Kong, Malaysia & Indonesia'. A region alone for its number is written the same way: 'beIN Sports 1 Indonesia'."""
+    by_num = {}
+    for n in names:
+        m = _BEIN_REGION.match(n)
+        if m:
+            by_num.setdefault(m[2], []).append(m[1])
+    out, done = [], set()
+    for n in names:
+        m = _BEIN_REGION.match(n)
+        if not m:
+            out.append(n)
+        elif len(by_num[m[2]]) < 2:
+            out.append(f"beIN Sports {m[2]} {m[1]}")
+        elif m[2] not in done:
+            done.add(m[2])
+            r = by_num[m[2]]
+            out.append(f"beIN Sports {m[2]} " + (", ".join(r[:-1]) + " & " + r[-1]))
+    return out
+
+
 def join_names(names):
     """The sentence's channel list (17 Nov 2026, user): several channels of the SAME broadcaster are joined with '&', different broadcasters
     are separated with 'and' (commas, one 'and' before the last; semicolons when a broadcaster's own group has commas) - 'Sky Sports Main Event, Main Event 4K & Premier League and Hub Premier 1 & 2'. A broadcaster's group sits where its
     first channel was."""
+    names = merge_bein_regions(names)
     groups, order = {}, []
     for n in names:
         k = broadcaster(n)
