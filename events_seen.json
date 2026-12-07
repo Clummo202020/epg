@@ -12,7 +12,7 @@
   "seen": "2026-12-02T18:37:34+00:00"
  },
  "_timing": {
-  "updated": "2026-12-07T04:37:24Z",
+  "updated": "2026-12-07T05:07:19Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -20,12 +20,9 @@
     "applied": true
    },
    "CASOCCERPPV": {
-    "n": 1,
-    "missed": 18,
-    "applied": true,
-    "median": 50,
-    "min": 50,
-    "max": 50
+    "n": 0,
+    "missed": 19,
+    "applied": true
    },
    "ESPNPPV": {
     "n": 0,
@@ -38,12 +35,9 @@
     "applied": false
    },
    "NBA": {
-    "n": 11,
-    "missed": 0,
-    "applied": false,
-    "median": 0,
-    "min": 0,
-    "max": 0
+    "n": 0,
+    "missed": 11,
+    "applied": false
    },
    "NFL": {
     "n": 14,
@@ -59,8 +53,8 @@
     "applied": false
    },
    "Paramount": {
-    "n": 148,
-    "missed": 30,
+    "n": 147,
+    "missed": 31,
     "applied": true,
     "median": 50,
     "min": -30,
@@ -75,16 +69,13 @@
     "max": 0
    },
    "SN": {
-    "n": 5,
-    "missed": 0,
-    "applied": true,
-    "median": 0,
-    "min": 0,
-    "max": 0
+    "n": 0,
+    "missed": 5,
+    "applied": true
    },
    "STAN": {
-    "n": 29,
-    "missed": 44,
+    "n": 28,
+    "missed": 45,
     "applied": true,
     "median": -10,
     "min": -60,
@@ -105,7 +96,7 @@
    }
   },
   "check": {
-   "compared": 72,
+   "compared": 62,
    "differ": 1,
    "examples": [
     {
