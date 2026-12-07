@@ -720,6 +720,25 @@ def _norm(name):
                   .encode("ascii", "ignore").decode().lower()).strip()
 
 
+def _loosely_same(name, key, *fx):
+    """True when `name` (a side of a stream name) could be one of the fixture's two teams, allowing short / abbreviated names: the same first
+    word, one name starting with the other, or a similar spelling. fx = both fixture keys and names."""
+    keys = [k for k in fx if isinstance(k, str)]
+    n = _norm(name)
+    for k in keys:
+        kn = _norm(k)
+        if not kn or not n:
+            continue
+        if key and (key == kn or key == _team_key(k)):
+            return True
+        a, b = n.split()[0], kn.split()[0]
+        if len(a) >= 3 and len(b) >= 3 and (a.startswith(b) or b.startswith(a)):
+            return True                       # "Man Utd" / "Manchester United", "Univ. Craiova" / "Universitatea Craiova"
+        if len(n) >= 4 and len(kn) >= 4 and (n.startswith(kn[:5]) or kn.startswith(n[:5]) or SequenceMatcher(None, n, kn).ratio() >= 0.6):
+            return True
+    return False
+
+
 def fixture_date(title, h, mi, now, label=""):
     """Kick-off (UK) of the fixture named in `title` at h:mi, from the football guide.
     Returns a datetime, False if the guide is loaded but has no such fixture (match over),
@@ -749,7 +768,12 @@ def fixture_date(title, h, mi, now, label=""):
         if h_ok and a_ok:
             both.append(ko)
         elif (h_ok or a_ok) and (ko.hour, ko.minute) == (h, mi):
-            one.append(ko)            # one team matches and the kick-off time agrees
+            # one team matches and the kick-off time agrees - but only when the OTHER side is at least loosely the same club (spelling /
+            # short names). 7 Dec 2026: the stale name "UEFA | 10 - Ferencvaros vs Celje 20:00" took the date of Lech Poznan v Ferencvaros
+            # (same club, same 20:00) and showed a match that does not exist; with no real fixture it is now treated as over.
+            other_name, other_key = (sides[1], ak) if h_ok else (sides[0], hk)
+            if _loosely_same(other_name, other_key, fh, fa, fhn, fan):
+                one.append(ko)
     hits = both or one
     if not hits:
         return False
