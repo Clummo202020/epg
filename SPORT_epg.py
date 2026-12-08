@@ -9993,7 +9993,7 @@ PART_TIME_CHANNELS = (
                       "SG.HubSports3", "SG.HubSports4", "SG.HubSports5", "SG.HubSports6", "SG.HubSports7", "SG.HubSports8",
                       # Croatia (26 Nov 2026, user): MAXtv's "Program announcement" blocks on Sport Klub 7-12 and Arena Sport 5, 6, 9, 10
                       *(f"HR.SportKlub{n}" for n in range(7, 13)), "HR.ArenaSport5", "HR.ArenaSport6", "HR.ArenaSport9", "HR.ArenaSport10")
-PART_TIME_FILLER_RE = re.compile(r"(?i)^\s*(end of transmission|stay tuned for the next broadcast|no information(?: available)?"
+PART_TIME_FILLER_RE = re.compile(r"(?i)^\s*(end of transmission|stay tuned for the next broadcast|no info(?:rmation)?(?: available)?(?: yet)?"       # 8 Dec 2026 (user): StarHub's "No info available yet" on Hub Sports 8
                                  r"|program(?:me)? announcement|soon near you again)\W*$")      # "Soon Near You Again" = Cytavision's off-air card (27 Nov 2026)
 
 
