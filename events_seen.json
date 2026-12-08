@@ -12,7 +12,7 @@
   "seen": "2026-12-02T18:37:34+00:00"
  },
  "_timing": {
-  "updated": "2026-12-08T04:37:18Z",
+  "updated": "2026-12-08T05:07:26Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -40,8 +40,8 @@
     "applied": false
    },
    "NFL": {
-    "n": 14,
-    "missed": 0,
+    "n": 13,
+    "missed": 1,
     "applied": false,
     "median": 0,
     "min": 0,
@@ -53,10 +53,10 @@
     "applied": false
    },
    "Paramount": {
-    "n": 147,
-    "missed": 31,
+    "n": 164,
+    "missed": 14,
     "applied": true,
-    "median": 50,
+    "median": 30,
     "min": -30,
     "max": 185
    },
@@ -96,7 +96,7 @@
    }
   },
   "check": {
-   "compared": 69,
+   "compared": 68,
    "differ": 1,
    "examples": [
     {
