@@ -1421,7 +1421,8 @@ SKYPLUS_NAME = "Sky Sports+ streams"
 SKYPLUS_COMPS = ["Championship", "League One", "League Two", "Carabao Cup"]
 SKYPLUS_EFL = ["Championship", "League One", "League Two", "Carabao Cup"]
 STREAMS_SHORT = {"UEFA Nations League": "Nations League",    # shorter names in titles/descriptions
-                 "UEFA Champions League": "Champions League"}
+                 "UEFA Champions League": "Champions League", "UEFA Europa League": "Europa League",
+                 "UEFA Conference League": "Conference League"}   # Europa / Conference added 8 Dec 2026 (Setanta blocks)
 # Nations League (30 Oct 2026): the streams show the bigger matches, so only League A ties (both teams below,
 # the 2026-27 League A) are listed - minus the home nations (England/Wales on ITV/BBC, not Sky). Update the
 # list for each new Nations League season (League A changes with promotion/relegation).
@@ -1550,19 +1551,43 @@ def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_la
 SETANTA_CHANNEL = True
 SETANTA_ID = "SetantaSportsPPV.t6n2"      # 21 Nov 2026 (user): new id so PlaylistLabs loads fresh blocks (was SetantaSportsPPV.live, 9 Nov; SetantaSports.live before)
 SETANTA_NAME = "Setanta Sports streams"
-SETANTA_COMPS = ["Premier League"]       # 21 Nov 2026 (user): Champions League dropped - rights differ by country and the provider's country is unknown
-SETANTA_IDLE = ("Setanta Sports event streams carry Premier League football, plus Bundesliga, Bundesliga 2, "
+SETANTA_COMPS = ["Premier League", "UEFA Champions League", "UEFA Europa League", "UEFA Conference League"]   # 21 Nov 2026 (user): Champions League dropped (rights differ by country); 8 Dec 2026 (user): UEFA matches are back, but ONLY those with an English club or between two big clubs (see setanta_uefa_ok); the block before each kick-off names the next matches, so a UEFA night is announced after the last Premier League match and the Premier League after the last UEFA match
+# UEFA matches shown on the Setanta channel (8 Dec 2026, user: "only list those involving English teams and any matchup between other big teams").
+# English = a club from the English leagues (CLUB_LEAGUE) or one of the 20 Premier League clubs by name; big = both sides in SETANTA_BIG_CLUBS (ESPN names, accents and case ignored). The list is a judgement call - add / remove clubs here.
+SETANTA_ENGLISH = {"Arsenal", "Aston Villa", "Bournemouth", "Brentford", "Brighton & Hove Albion", "Chelsea", "Coventry City", "Crystal Palace",
+                   "Everton", "Fulham", "Hull City", "Ipswich Town", "Leeds United", "Liverpool", "Manchester City", "Manchester United",
+                   "Newcastle United", "Nottingham Forest", "Sunderland", "Tottenham Hotspur"}
+SETANTA_BIG_CLUBS = {"Real Madrid", "Barcelona", "Atletico Madrid", "Bayern Munich", "Borussia Dortmund", "Bayer Leverkusen",
+                     "Paris Saint-Germain", "Marseille", "Lyon", "AS Monaco", "Internazionale", "AC Milan", "Juventus", "Napoli", "AS Roma",
+                     "Celtic"}   # 8 Dec 2026 (user): Galatasaray, Fenerbahce, Besiktas, Club Brugge, Olympiacos, Shakhtar, Red Star, Leipzig, Benfica, Porto, Sporting, Ajax, PSV, Feyenoord and Atalanta are NOT big clubs for this list
+
+
+def _setanta_key(name):
+    return re.sub(r"[^a-z0-9& ]+", "", unicodedata.normalize("NFKD", (name or "")).encode("ascii", "ignore").decode().lower()).strip()
+
+
+def setanta_uefa_ok(m):
+    """a UEFA match for the Setanta channel: an English club in it, or two big clubs"""
+    teams = m.get("teams") or []
+    english = {_setanta_key(n) for n in SETANTA_ENGLISH}
+    big = {_setanta_key(n) for n in SETANTA_BIG_CLUBS}
+    names = [_setanta_key(t.get("displayName")) for t in teams]
+    is_eng = [(n in english) or (CLUB_LEAGUE.get(str(t.get("id", ""))) in ENGLISH_LEAGUES) for n, t in zip(names, teams)]
+    return any(is_eng) or (len(names) == 2 and all(n in big for n in names))
+SETANTA_IDLE = ("Setanta Sports event streams carry Premier League and UEFA Champions League football, plus Bundesliga, Bundesliga 2, "
                 "La Liga, Serie A, Ligue 1, EFL Cup, NBA, EuroLeague Basketball, NHL, Formula 1, Formula E, NASCAR, UFC, PFL, "
-                "Bellator MMA and tennis. Each event is on its own stream - scroll the Setanta channels to find it.")   # 21 Nov 2026 (user): a mention only - scheduled blocks are Premier League only
+                "Bellator MMA and tennis. Each event is on its own stream - scroll the Setanta channels to find it. Most streams offer stadium sound only with no commentary.")   # 21 Nov 2026 (user): a mention only - scheduled blocks are Premier League only
 # Closing sentence of every Setanta match description (Premier League and European matchdays alike):
 # "Tue 03 Nov, 20:00 KO's on the Setanta Sports streams - Champions League: A v B, C v D. Each match is on its own stream - ..."
-SETANTA_TAIL = ("This match is on its own stream - scroll the Setanta Event channels to find it.",
-                "Each match is on its own stream - scroll the Setanta Event channels to find it.")
+SETANTA_SOUND = "Most streams offer stadium sound only with no commentary."      # 8 Dec 2026 (user): added to every Setanta description (matches and the general text)
+SETANTA_TAIL = ("This match is on its own stream - scroll the Setanta Event channels to find it. " + SETANTA_SOUND,
+                "Each match is on its own stream - scroll the Setanta Event channels to find it. " + SETANTA_SOUND)
 
 
 def setanta_channel(matches):
     """(id, name, None, shows) for the Setanta Sports streams, or None when no matches."""
-    kept = [m for m in matches if m["comp"] in SETANTA_COMPS and not m.get("tbc")]
+    kept = [m for m in matches if m["comp"] in SETANTA_COMPS and not m.get("tbc")
+            and (m["comp"] not in UEFA_COMPETITIONS or setanta_uefa_ok(m))]
     return streams_channel(kept, SETANTA_ID, SETANTA_NAME, "Setanta", "the Setanta Sports streams",
                            SETANTA_COMPS, SETANTA_IDLE, ko_words=("KO", "KO's"), tail=SETANTA_TAIL)
 
