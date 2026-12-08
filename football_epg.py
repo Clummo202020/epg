@@ -1551,7 +1551,7 @@ def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_la
 # that slot's matches. Setanta is not a UK service, so there is no 3pm blackout and nothing is left out. Add more
 # competitions from COMPETITIONS to SETANTA_COMPS if wanted (e.g. "UEFA Europa League", "La Liga").
 SETANTA_CHANNEL = True
-SETANTA_ID = "SetantaSportsPPV.t6n2"      # 21 Nov 2026 (user): new id so PlaylistLabs loads fresh blocks (was SetantaSportsPPV.live, 9 Nov; SetantaSports.live before)
+SETANTA_ID = "SetantaSportsPPV.w9pc"      # 8 Dec 2026 (user): new id so PlaylistLabs loads the new blocks (was SetantaSportsPPV.t6n2, 21 Nov; SetantaSportsPPV.live, 9 Nov; SetantaSports.live before)
 SETANTA_NAME = "Setanta Sports streams"
 SETANTA_COMPS = ["Premier League", "UEFA Champions League", "UEFA Europa League", "UEFA Conference League"]   # 21 Nov 2026 (user): Champions League dropped (rights differ by country); 8 Dec 2026 (user): UEFA matches are back, but ONLY those with an English club or between two big clubs (see setanta_uefa_ok); the block before each kick-off names the next matches, so a UEFA night is announced after the last Premier League match and the Premier League after the last UEFA match
 # UEFA matches shown on the Setanta channel (8 Dec 2026, user: "only list those involving English teams and any matchup between other big teams").
