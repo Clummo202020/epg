@@ -1485,7 +1485,7 @@ def skyplus_channel(matches):
                            SKYPLUS_COMPS, SKYPLUS_IDLE, efl_label=True)
 
 
-def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_label=False, ko_words=None, tail=None, comp_in_title=True):
+def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_label=False, ko_words=None, tail=None, comp_in_title=True, extra=None):
     """(id, name, None, shows) for a shared event-streams channel (Sky Sports+, Setanta), or None.
     One block per kick-off time; kick-offs that overlap share ONE block (so an earlier match doesn't vanish when
     a later one starts); the time before a block says what's coming up.
@@ -1516,6 +1516,8 @@ def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_la
         n = len(ms)
         ko_word = (ko_words[0] if n == 1 else ko_words[1]) if ko_words else f"kick-off{'s' if n != 1 else ''}"
         closing = (" " + (tail[0] if n == 1 else tail[1])) if tail else "\n\n" + idle
+        if extra and tail and {m["comp"] for m in ms} == extra[0]:
+            closing += " " + extra[1]                  # Setanta (8 Dec 2026, user): the stadium-sound line only on Champions League blocks
         if len(kos) == 1:
             desc = ((f"{ko:%a %d %b}, {ko:%H:%M} {ko_word} on {where} - " if comp_in_title else f"{ko:%a %d %b}, {ko:%H:%M} {ko_word}: ")      # Premier League+ (18 Nov, user): no "on the Premier League+ streams - Premier League"
                     + parts[0][1] + "." + closing)
@@ -1576,12 +1578,12 @@ def setanta_uefa_ok(m):
     return any(is_eng) or (len(names) == 2 and all(n in big for n in names))
 SETANTA_IDLE = ("Setanta Sports event streams carry Premier League and UEFA Champions League football, plus Bundesliga, Bundesliga 2, "
                 "La Liga, Serie A, Ligue 1, EFL Cup, NBA, EuroLeague Basketball, NHL, Formula 1, Formula E, NASCAR, UFC, PFL, "
-                "Bellator MMA and tennis. Each event is on its own stream - scroll the Setanta channels to find it. Most streams offer stadium sound only with no commentary.")   # 21 Nov 2026 (user): a mention only - scheduled blocks are Premier League only
+                "Bellator MMA and tennis. Each event is on its own stream - scroll the Setanta channels to find it.")   # 21 Nov 2026 (user): a mention only - scheduled blocks are Premier League only
 # Closing sentence of every Setanta match description (Premier League and European matchdays alike):
 # "Tue 03 Nov, 20:00 KO's on the Setanta Sports streams - Champions League: A v B, C v D. Each match is on its own stream - ..."
-SETANTA_SOUND = "Most streams offer stadium sound only with no commentary."      # 8 Dec 2026 (user): added to every Setanta description (matches and the general text)
-SETANTA_TAIL = ("This match is on its own stream - scroll the Setanta Event channels to find it. " + SETANTA_SOUND,
-                "Each match is on its own stream - scroll the Setanta Event channels to find it. " + SETANTA_SOUND)
+SETANTA_SOUND = "Most streams offer stadium sound only with no commentary."      # 8 Dec 2026 (user): Champions League blocks only
+SETANTA_TAIL = ("This match is on its own stream - scroll the Setanta Event channels to find it. ",
+                "Each match is on its own stream - scroll the Setanta Event channels to find it.")
 
 
 def setanta_channel(matches):
@@ -1589,7 +1591,8 @@ def setanta_channel(matches):
     kept = [m for m in matches if m["comp"] in SETANTA_COMPS and not m.get("tbc")
             and (m["comp"] not in UEFA_COMPETITIONS or setanta_uefa_ok(m))]
     return streams_channel(kept, SETANTA_ID, SETANTA_NAME, "Setanta", "the Setanta Sports streams",
-                           SETANTA_COMPS, SETANTA_IDLE, ko_words=("KO", "KO's"), tail=SETANTA_TAIL)
+                           SETANTA_COMPS, SETANTA_IDLE, ko_words=("KO", "KO's"), tail=SETANTA_TAIL,
+                           extra=({"UEFA Champions League"}, SETANTA_SOUND))
 
 
 # Premier League+ (31 Oct 2026): ONE guide channel for the "Premier League+ 1-10" streams (both playlists), built like
