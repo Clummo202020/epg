@@ -207,7 +207,8 @@ TEAM_SHORT_NAMES = [(r"(?i)^\s*spurs\s*$", "Tottenham Hotspur"), (r"(?i)^\s*wolv
                     (r"(?i)\bnott'?m\.?\s+forest\b", "Nottingham Forest"),
                     (r"(?i)^\s*forest\s*$", "Nottingham Forest"), (r"(?i)^\s*palace\s*$", "Crystal Palace"),
                     (r"(?i)\bsheff\.?\s+(utd|united|wed|wednesday)\b", r"Sheffield \1"),
-                    (r"(?i)\bqpr\b", "Queens Park Rangers"), (r"(?i)\bwest brom\b", "West Bromwich")]
+                    (r"(?i)\bqpr\b", "Queens Park Rangers"), (r"(?i)\bwest brom\b", "West Bromwich"),
+                    (r"(?i)^\s*p\.?s\.?g\.?\s*$", "Paris Saint-Germain"), (r"(?i)\bparis (st\.?|saint) germain\b", "Paris Saint-Germain")]
 # Names with these labels ("UEFA | 01 - ...") are only matched to fixtures in competitions whose
 # name starts with the same word, so a finished UEFA tie can't latch onto a later league match
 # of one of its teams (e.g. "Lillestrom vs Real Sociedad" -> Athletic Club v Real Sociedad).
@@ -330,6 +331,12 @@ VIAPLAY_AT = re.compile(
     r"(?P<h>\d{1,2})(?::(?P<m>\d{2}))?\s*(?P<ap>[ap])\.?m\.?\s*:\s*Viaplay\s*IS\s*(?P<num>\d+)\s*$", re.I)
 VIAPLAY_EMPTY = re.compile(r"^\s*:?\s*Viaplay\s*IS\s*(?P<num>\d+)\s*$", re.I)      # ":Viaplay IS  41" = nothing on the slot
 VIAPLAY_AT_TZ = "Atlantic/Reykjavik"
+
+
+def viaplay_display(title):
+    """Viaplay team names as the user wants them shown: United -> Utd, West Brom / West Bromwich (Albion) -> WBA."""
+    t = re.sub(r"\bUnited\b", "Utd", title, flags=re.I)
+    return re.sub(r"(?i)\bWest Brom(?:wich)?(?: Albion)?\b", "WBA", t)
 VIAPLAY_TOKEN = "k3tf"
 DISNEY_NCAA_TENNIS = re.compile(r"^(?P<court>[^-]{2,30}?)\s*-\s*(?P<rest>NCAA\b.+)$")
 NBA_ESPN = "basketball/nba"
@@ -739,6 +746,9 @@ def _loosely_same(name, key, *fx):
     return False
 
 
+_SAME_CLUB = {"wolves": "wolverhampton", "wolverhampton wanderers": "wolverhampton", "wolverhampton wndrs": "wolverhampton"}
+
+
 def fixture_date(title, h, mi, now, label=""):
     """Kick-off (UK) of the fixture named in `title` at h:mi, from the football guide.
     Returns a datetime, False if the guide is loaded but has no such fixture (match over),
@@ -754,6 +764,8 @@ def fixture_date(title, h, mi, now, label=""):
         """Same team, allowing for small spelling slips ("Araenal" = "Arsenal")."""
         if a_key and a_key == b_key:
             return True
+        if _SAME_CLUB.get(_norm(a_name), _norm(a_name)) == _SAME_CLUB.get(_norm(b_name), _norm(b_name)):
+            return True                   # "Wolves" = "Wolverhampton" (8 Dec 2026: QPR v Wolves was not found as "QPR vs Wolverhampton")
         return (SequenceMatcher(None, a_key, b_key).ratio() >= 0.8 or
                 SequenceMatcher(None, _norm(a_name), _norm(b_name)).ratio() >= 0.8)
 
@@ -927,6 +939,9 @@ def real_start(title, approx, quiet=False):
     return None
 
 
+GUIDE_NAMES = {}
+
+
 def _real_start_ours(title, sides, approx, quiet=False):
     """the football guide, ESPN football, then NFL / NBA / NHL / MLB (the part of real_start that needs no LiveOnSat)"""
     fx = load_fixtures() or []
@@ -934,15 +949,19 @@ def _real_start_ours(title, sides, approx, quiet=False):
     for fh, fa, fhn, fan, ko, comp in fx:
         def same(side, key, nm):
             k = _team_key(side)
+            if _SAME_CLUB.get(_norm(side), _norm(side)) == _SAME_CLUB.get(_norm(nm), _norm(nm)):
+                return True               # "Wolverhampton" = "Wolves"
             return bool(k) and (k == key or SequenceMatcher(None, k, key).ratio() >= 0.85 or
                                 SequenceMatcher(None, _norm(side), _norm(nm)).ratio() >= 0.8)
-        if ((same(sides[0], fh, fhn) and same(sides[1], fa, fan)) or
-                (same(sides[0], fa, fan) and same(sides[1], fh, fhn))):
+        straight = same(sides[0], fh, fhn) and same(sides[1], fa, fan)
+        if straight or (same(sides[0], fa, fan) and same(sides[1], fh, fhn)):
             k = ko.astimezone(timezone.utc)
             if abs(k - approx) <= timedelta(hours=REAL_START_HOURS) and \
                     (best is None or abs(k - approx) < abs(best[0] - approx)):
                 best = (k, comp)
+                best_names = (fhn, fan) if straight else (fan, fhn)
     if best:
+        GUIDE_NAMES[title] = best_names          # the football guide's spelling of the two sides, in the stream name's order
         return best[0], KICKOFF_EARLY_MINUTES, best[1]
     for sport, label in ESPN_FOOTBALL.items():      # other football competitions on ESPN
         games = load_espn_games(sport, label, quiet=True) or []
@@ -1533,6 +1552,11 @@ def _parse_name(name):
                       f"{ev['start']:%d %b %H:%M} UTC, {rs[2] or '?'} {rs[0]:%d %b %H:%M} UTC")
             ev["start"], ev["early"] = rs[0], PROVIDER_EARLY_MINUTES
             ev["comp"] = rs[2] or ev["comp"]
+        gn = GUIDE_NAMES.get(ev["title"])
+        if gn:                                       # a match found in the football guide: its club names ("Man United" -> "Manchester Utd")
+            strip = lambda x: re.sub(r"(?i)^(?:⏭\s*)?(?:next match|up next|next up|next)\s*:\s*", "", x).strip()   # the guide's "Up Next: A v B" blocks leave a prefix on the home name
+            ev["title"] = f"{strip(gn[0])} vs {strip(gn[1])}"
+        ev["title"] = viaplay_display(ev["title"])   # shown as "Man Utd", "WBA" (user, 8 Dec 2026); the lookup above used the stream's own spelling
         return ev
     ve = VIAPLAY_EMPTY.match(name)
     if ve:
