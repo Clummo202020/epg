@@ -1,32 +1,26 @@
 {
- "CASOCCERPPV18.ca": {
-  "name": "Live | Azim vs. Valenzuela: Press Conference | all | 8K EXCLUSIVE | CA: SOCCER PPV 18",
-  "seen": "2026-12-02T18:37:34+00:00"
- },
- "CASOCCERPPV19.ca": {
-  "name": "Live | ICC Women's Champions Trophy - ICC Women's Champions Trophy - Schedule Launch Show | all | 8K EXCLUSIVE | CA: SOCCER PPV 19",
-  "seen": "2026-12-02T18:37:34+00:00"
- },
- "CASOCCERPPV2.ca": {
-  "name": "Live | International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers | all | 8K EXCLUSIVE | CA: SOCCER PPV 2",
-  "seen": "2026-12-02T18:37:34+00:00"
- },
  "_timing": {
-  "updated": "2026-12-08T22:07:21Z",
+  "updated": "2026-12-08T22:37:20Z",
   "groups": {
    "AppleMLS": {
-    "n": 0,
-    "missed": 6,
-    "applied": true
+    "n": 4,
+    "missed": 2,
+    "applied": true,
+    "median": -20,
+    "min": -35,
+    "max": -5
    },
    "CASOCCERPPV": {
-    "n": 0,
-    "missed": 19,
-    "applied": true
+    "n": 7,
+    "missed": 3,
+    "applied": true,
+    "median": 47,
+    "min": 47,
+    "max": 47
    },
    "ESPNPPV": {
     "n": 0,
-    "missed": 31,
+    "missed": 4,
     "applied": false
    },
    "MLB": {
@@ -35,38 +29,44 @@
     "applied": false
    },
    "NBA": {
-    "n": 0,
-    "missed": 11,
-    "applied": false
+    "n": 4,
+    "missed": 0,
+    "applied": false,
+    "median": 0,
+    "min": 0,
+    "max": 0
    },
    "NFL": {
-    "n": 13,
-    "missed": 1,
+    "n": 1,
+    "missed": 0,
     "applied": false,
     "median": 0,
     "min": 0,
     "max": 0
    },
    "Paramount": {
-    "n": 165,
-    "missed": 17,
+    "n": 84,
+    "missed": 11,
     "applied": true,
     "median": 30,
     "min": -30,
     "max": 185
    },
    "Peacock": {
-    "n": 18,
-    "missed": 112,
+    "n": 8,
+    "missed": 67,
     "applied": true,
     "median": -10,
     "min": -80,
     "max": 0
    },
    "SN": {
-    "n": 0,
-    "missed": 5,
-    "applied": true
+    "n": 10,
+    "missed": 2,
+    "applied": true,
+    "median": 0,
+    "min": 0,
+    "max": 0
    },
    "STAN": {
     "n": 51,
@@ -77,13 +77,16 @@
     "max": -5
    },
    "TSN": {
-    "n": 0,
-    "missed": 40,
-    "applied": true
+    "n": 9,
+    "missed": 32,
+    "applied": true,
+    "median": -12,
+    "min": -72,
+    "max": -12
    },
    "UEFA": {
     "n": 3,
-    "missed": 36,
+    "missed": 35,
     "applied": false,
     "median": 0,
     "min": 0,
@@ -91,7 +94,7 @@
    }
   },
   "check": {
-   "compared": 90,
+   "compared": 92,
    "differ": 1,
    "examples": [
     {
