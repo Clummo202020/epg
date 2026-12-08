@@ -12,7 +12,7 @@
   "seen": "2026-12-02T18:37:34+00:00"
  },
  "_timing": {
-  "updated": "2026-12-08T20:37:22Z",
+  "updated": "2026-12-08T21:07:18Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -88,18 +88,10 @@
     "median": 0,
     "min": 0,
     "max": 0
-   },
-   "ViaplayIS": {
-    "n": 14,
-    "missed": 0,
-    "applied": true,
-    "median": -10,
-    "min": -425,
-    "max": -10
    }
   },
   "check": {
-   "compared": 102,
+   "compared": 90,
    "differ": 1,
    "examples": [
     {
