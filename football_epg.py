@@ -1638,6 +1638,24 @@ def plplus_channel(matches):
                            PLPLUS_COMPS, PLPLUS_IDLE, comp_in_title=False)
 
 
+# MonoMax Premier League (8 Dec 2026, user): Thai streaming service, category "MonoMax Premier League", rows "Monomax 1-5 Premier League". ONE guide channel
+# for all five rows, built like Premier League+ (a block at every Premier League kick-off listing that slot's matches; no 3pm blackout, not a UK service).
+# Which match is on which stream is not known, so there is no TV guide per stream. New id family token g4xr (checked against all our guides).
+MONOMAX_CHANNEL = True
+MONOMAX_ID = "MonoMaxPremierLeague.g4xr"
+MONOMAX_NAME = "MonoMax Premier League streams"
+MONOMAX_COMPS = ["Premier League"]
+MONOMAX_IDLE = ("MonoMax Premier League broadcasts Premier League matches. This is a streaming service so there is no TV Guide. "
+                "Scroll the MonoMax Premier League channels to find the game you want.")
+
+
+def monomax_channel(matches):
+    """(id, name, None, shows) for the MonoMax Premier League streams, or None when no matches."""
+    kept = [m for m in matches if m["comp"] in MONOMAX_COMPS and not m.get("tbc")]
+    return streams_channel(kept, MONOMAX_ID, MONOMAX_NAME, "MonoMax Premier League", "the MonoMax Premier League streams",
+                           MONOMAX_COMPS, MONOMAX_IDLE, comp_in_title=False)
+
+
 # Coupang Play (20 Nov 2026, user): South Korean streaming service showing Premier League matches (LiveOnSat lists
 # "Coupang Play OTT" on every Premier League fixture). ONE guide channel, built like Premier League+: a block at every
 # Premier League kick-off listing that slot's matches; no 3pm blackout (not a UK service). New id CoupangPlay.m3zt (token like the other .x8vn / .4mwd ids).
@@ -2242,6 +2260,13 @@ def build_channels(matches, english, suffix, english_only):
         else:                                          # no matches in range: plain blocks, same id
             channels.append(dummy_channel(f"{PLPLUS_ID}{suffix}", PLPLUS_NAME,
                                           "Live at event time only.", PLPLUS_IDLE))
+    if MONOMAX_CHANNEL:
+        mm = monomax_channel(matches)
+        if mm:
+            channels.append((f"{mm[0]}{suffix}",) + mm[1:])
+        else:                                          # no matches in range: plain blocks, same id
+            channels.append(dummy_channel(f"{MONOMAX_ID}{suffix}", MONOMAX_NAME,
+                                          "Live at event time only.", MONOMAX_IDLE))
     if COUPANG_CHANNEL:
         cp = coupang_channel(matches) if COUPANG_LIST_MATCHES else None
         if cp:
