@@ -6128,10 +6128,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209180000 +0000" stop="20261209193000 +0000" channel="MParamount015.us">
-    <title lang="en">Next up: LIVE – The Golazo Show (Wed 9 Dec, 7:30pm)</title>
+    <title lang="en">Next up: LIVE – The Golazo Show (7:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. The Golazo Show starts Wed 9 Dec, 7:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. The Golazo Show starts at 7:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261209193000 +0000" stop="20261209213000 +0000" channel="MParamount015.us">
+    <title lang="en">🔴 LIVE: The Golazo Show</title>
+    <desc lang="en">The Golazo Show. Starts Wed 9 Dec, 7:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="MParamount016.us">
     <title lang="en">Next Match: PSV vs Atlético Madrid (Wed 9 Dec, 8pm)</title>
@@ -28124,10 +28130,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209180000 +0000" stop="20261209193000 +0000" channel="Paramount037.us">
-    <title lang="en">Next up: LIVE – The Golazo Show (Wed 9 Dec, 7:30pm)</title>
+    <title lang="en">Next up: LIVE – The Golazo Show (7:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. The Golazo Show starts Wed 9 Dec, 7:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. The Golazo Show starts at 7:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261209193000 +0000" stop="20261209213000 +0000" channel="Paramount037.us">
+    <title lang="en">🔴 LIVE: The Golazo Show</title>
+    <desc lang="en">The Golazo Show. Starts Wed 9 Dec, 7:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261208180000 +0000" stop="20261208200000 +0000" channel="Paramount038.us">
     <title lang="en">Next Match: Kairat Almaty vs Craiova (Thu 10 Dec, 3:30pm)</title>
@@ -36223,6 +36235,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209173000 +0000" stop="20261209193000 +0000" channel="TSN095.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261209193000 +0000" stop="20261209213000 +0000" channel="TSN095.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
