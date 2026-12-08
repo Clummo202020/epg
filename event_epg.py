@@ -324,13 +324,13 @@ def foxone_title(title):
     return f"{sport}. {m['match'].strip()}", f"{lg}, {m['conf'].strip()}"
 # Viaplay Iceland (24 Nov 2026, user; Main IPTV only for now, a test like Fox One): "Feyenoord vs Porto @ Nov 24 2:55 PM :Viaplay IS 01", 12-hour clock.
 # Time zone = Iceland = UTC all year (equals UK in winter): the Championship games of Tue 24 Nov (kick-off 7:45pm UK) were named 7:35 PM, i.e. the stream
-# opens ~10 min early. Ids ViaplayIS01.s7bq ... ViaplayIS50.s7bq (number = the one at the end of the stream name).
+# opens ~10 min early. Ids ViaplayIS01.k3tf ... ViaplayIS50.k3tf (token s7bq until 8 Dec 2026, when the user re-added the category and wanted new ids) (number = the one at the end of the stream name).
 VIAPLAY_AT = re.compile(
     r"^\s*(?P<title>.+?)\s*@\s*(?P<mon>[A-Za-z]{3})[a-z]*\.?\s+(?P<day>\d{1,2})(?:st|nd|rd|th)?,?\s+"
     r"(?P<h>\d{1,2})(?::(?P<m>\d{2}))?\s*(?P<ap>[ap])\.?m\.?\s*:\s*Viaplay\s*IS\s*(?P<num>\d+)\s*$", re.I)
 VIAPLAY_EMPTY = re.compile(r"^\s*:?\s*Viaplay\s*IS\s*(?P<num>\d+)\s*$", re.I)      # ":Viaplay IS  41" = nothing on the slot
 VIAPLAY_AT_TZ = "Atlantic/Reykjavik"
-VIAPLAY_TOKEN = "s7bq"
+VIAPLAY_TOKEN = "k3tf"
 DISNEY_NCAA_TENNIS = re.compile(r"^(?P<court>[^-]{2,30}?)\s*-\s*(?P<rest>NCAA\b.+)$")
 NBA_ESPN = "basketball/nba"
 NBA_EVENT_HOURS = 3
