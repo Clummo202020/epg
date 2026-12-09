@@ -6013,6 +6013,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261210003000 +0000" stop="20261210023000 +0000" channel="CASOCCERPPV8.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261208220000 +0000" stop="20261209000000 +0000" channel="ESPNPPV11.us">
     <title lang="en">🔴 LIVE: Tue, 12/8 - ESPN FC</title>
     <desc lang="en">Tue, 12/8 - ESPN FC. Starts Tue 8 Dec, 10pm UK time.</desc>
@@ -6981,6 +6986,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261209223000 +0000" stop="20261210003000 +0000" channel="MParamount015.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261210003000 +0000" stop="20261210023000 +0000" channel="MParamount015.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -28207,6 +28217,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261210003000 +0000" stop="20261210023000 +0000" channel="Paramount015.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261209000000 +0000" stop="20261209020000 +0000" channel="Paramount016.us">
     <title lang="en">Next Match: PSV vs Atlético Madrid (Wed 9 Dec, 8pm)</title>
     <sub-title lang="en">UEFA Champions League</sub-title>
@@ -42745,6 +42760,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261210003000 +0000" stop="20261210023000 +0000" channel="TSN003.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261209000000 +0000" stop="20261209003000 +0000" channel="TSN005.ca">
     <title lang="en">Next up: LIVE – 2026 Global Lacrosse Games: Men's Day #1 - Australia vs Haudenosaunee (12:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -42812,6 +42832,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261209223000 +0000" stop="20261210003000 +0000" channel="TSN005.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261210003000 +0000" stop="20261210023000 +0000" channel="TSN005.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -43037,6 +43062,12 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261210003000 +0000" stop="20261210023000 +0000" channel="TSN008.ca">
+    <title lang="en">🔴 LIVE: 2026 Global Lacrosse Games: Women's Day #1 - Canada vs Haudenosaunee</title>
+    <desc lang="en">2026 Global Lacrosse Games: Women's Day #1 - Canada vs Haudenosaunee. Starts Wed 9 Dec, 10:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
   <programme start="20261209000000 +0000" stop="20261209020000 +0000" channel="TSN009.ca">
     <title lang="en">Next Match: NCAA Women's Hockey: Penn State vs Princeton (Wed 9 Dec, 11pm)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -43256,10 +43287,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261210000000 +0000" stop="20261210003000 +0000" channel="TSN011.ca">
-    <title lang="en">Next up: LIVE – 2026 Global Lacrosse Games: Women's Day #1 - USA vs Australia (Thu 10 Dec, 12:30am)</title>
+    <title lang="en">Next up: LIVE – 2026 Global Lacrosse Games: Women's Day #1 - USA vs Australia (12:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. 2026 Global Lacrosse Games: Women's Day #1 - USA vs Australia starts Thu 10 Dec, 12:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. 2026 Global Lacrosse Games: Women's Day #1 - USA vs Australia starts at 12:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261210003000 +0000" stop="20261210023000 +0000" channel="TSN011.ca">
+    <title lang="en">🔴 LIVE: 2026 Global Lacrosse Games: Women's Day #1 - USA vs Australia</title>
+    <desc lang="en">2026 Global Lacrosse Games: Women's Day #1 - USA vs Australia. Starts Thu 10 Dec, 12:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261209000000 +0000" stop="20261209020000 +0000" channel="TSN012.ca">
     <title lang="en">Next Match: 2026 Global Lacrosse Games: Men's Day #2 - Canada vs Australia (Thu 10 Dec, 10:30pm)</title>
