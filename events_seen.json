@@ -1,6 +1,10 @@
 {
+ "CASOCCERPPV2.ca": {
+  "name": "Live | India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women | all | 8K EXCLUSIVE | CA: SOCCER PPV 2",
+  "seen": "2026-12-09T14:37:38+00:00"
+ },
  "_timing": {
-  "updated": "2026-12-09T14:07:19Z",
+  "updated": "2026-12-09T14:37:21Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -11,14 +15,20 @@
     "max": -5
    },
    "CASOCCERPPV": {
-    "n": 0,
-    "missed": 10,
-    "applied": true
+    "n": 10,
+    "missed": 5,
+    "applied": true,
+    "median": 47,
+    "min": -12,
+    "max": 47
    },
    "ESPNPPV": {
-    "n": 0,
-    "missed": 4,
-    "applied": false
+    "n": 4,
+    "missed": 14,
+    "applied": false,
+    "median": -10,
+    "min": -10,
+    "max": -10
    },
    "MLB": {
     "n": 0,
@@ -26,15 +36,7 @@
     "applied": false
    },
    "NBA": {
-    "n": 4,
-    "missed": 0,
-    "applied": false,
-    "median": 0,
-    "min": 0,
-    "max": 0
-   },
-   "NFL": {
-    "n": 1,
+    "n": 2,
     "missed": 0,
     "applied": false,
     "median": 0,
@@ -42,24 +44,24 @@
     "max": 0
    },
    "Paramount": {
-    "n": 158,
-    "missed": 36,
+    "n": 79,
+    "missed": 25,
     "applied": true,
     "median": 31,
     "min": -30,
     "max": 185
    },
    "Peacock": {
-    "n": 14,
-    "missed": 72,
+    "n": 8,
+    "missed": 67,
     "applied": true,
     "median": -10,
     "min": -80,
     "max": 0
    },
    "SN": {
-    "n": 10,
-    "missed": 2,
+    "n": 8,
+    "missed": 3,
     "applied": true,
     "median": 0,
     "min": 0,
@@ -75,7 +77,7 @@
    },
    "TSN": {
     "n": 9,
-    "missed": 32,
+    "missed": 34,
     "applied": true,
     "median": -12,
     "min": -72,
@@ -83,12 +85,12 @@
    },
    "UEFA": {
     "n": 0,
-    "missed": 43,
+    "missed": 35,
     "applied": false
    }
   },
   "check": {
-   "compared": 82,
+   "compared": 84,
    "differ": 1,
    "examples": [
     {
