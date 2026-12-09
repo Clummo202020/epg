@@ -1,6 +1,6 @@
 {
  "_timing": {
-  "updated": "2026-12-09T13:37:19Z",
+  "updated": "2026-12-09T14:07:19Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -42,16 +42,16 @@
     "max": 0
    },
    "Paramount": {
-    "n": 79,
-    "missed": 16,
+    "n": 158,
+    "missed": 36,
     "applied": true,
     "median": 31,
     "min": -30,
     "max": 185
    },
    "Peacock": {
-    "n": 8,
-    "missed": 67,
+    "n": 14,
+    "missed": 72,
     "applied": true,
     "median": -10,
     "min": -80,
@@ -66,8 +66,8 @@
     "max": 0
    },
    "STAN": {
-    "n": 42,
-    "missed": 37,
+    "n": 51,
+    "missed": 29,
     "applied": true,
     "median": -5,
     "min": -130,
@@ -83,12 +83,12 @@
    },
    "UEFA": {
     "n": 0,
-    "missed": 38,
+    "missed": 43,
     "applied": false
    }
   },
   "check": {
-   "compared": 75,
+   "compared": 82,
    "differ": 1,
    "examples": [
     {
