@@ -227,6 +227,9 @@ def join_names(names):
 
 SKY_NZ_8 = "Sky Sport 8 NZ"
 NZ_CHANNEL_RE = re.compile(r"^Sky Sport (?:\d+|Select) NZ$")
+HUB_PL_1 = "Hub Premier 1"
+HUB_PL_RE = re.compile(r"^Hub Premier \d+$")
+GOAL_RUSH_CHANNEL_NAMES = (SKY_NZ_8, HUB_PL_1)      # the channels that carry the Goal Rush main game
 
 
 def order_names(by_family):
@@ -254,6 +257,9 @@ def order_names(by_family):
     # Sky Sport 8 NZ is not named.
     if SKY_NZ_8 in res and any(NZ_CHANNEL_RE.match(n) for n in res if n != SKY_NZ_8):
         res = [n for n in res if n != SKY_NZ_8]
+    # 10 Dec 2026 (user): the same for Hub Premier 1 (the other Goal Rush channel): not named when another Hub Premier channel has the match.
+    if HUB_PL_1 in res and any(HUB_PL_RE.match(n) for n in res if n != HUB_PL_1):
+        res = [n for n in res if n != HUB_PL_1]
     return res
 
 

@@ -1207,6 +1207,7 @@ def add_platform_summary(matches, listings=None, slots=None):
             for n in names:
                 if n not in fams.setdefault(fam, []):
                     fams[fam].append(n)
+        on_goal_rush_ch = any(n in _WC.GOAL_RUSH_CHANNEL_NAMES for ns in fams.values() for n in ns)      # BEFORE order_names drops Hub Premier 1 / Sky Sport 8 NZ
         names = _WC.order_names(fams)
         services = event_services_for_match(m, slots) if (slots and len(names) <= 1) else []
         if any(n in ("USA Network", "NBC") for n in names):           # Peacock then only carries the Spanish-language duplicate (user)
@@ -1219,8 +1220,8 @@ def add_platform_summary(matches, listings=None, slots=None):
             parts.append(PLATFORM_NOTE.format(chs=_WC.join_names(names)))
         if services:
             parts.append(("It is on {chs} too." if names else "This match is available on {chs}.").format(chs=_WC.join_names(services)))
-        if (_WC.SKY_NZ_8 in names and m.get("comp") == GOAL_RUSH_COMP and pl_slot.get(m["start"], 0) >= GOAL_RUSH_MIN):
-            parts.append(GOAL_RUSH_MAIN_NOTE)                              # 10 Dec 2026 (user): Sky Sport 8 NZ shows the Goal Rush main game
+        if (on_goal_rush_ch and m.get("comp") == GOAL_RUSH_COMP and pl_slot.get(m["start"], 0) >= GOAL_RUSH_MIN):
+            parts.append(GOAL_RUSH_MAIN_NOTE)                              # 10 Dec 2026 (user): Sky Sport 8 NZ and Hub Premier 1 show the Goal Rush main game
         desc = _ALSO_LIVE_RE.sub("", m["desc"]).rstrip()
         m["desc"] = f"{desc} | {' '.join(parts)}" if desc else " ".join(parts)          # the match is already in the title: the stadium and kick-off come FIRST, the channels LAST after a "|" (18 Nov, user)
         changed += 1
