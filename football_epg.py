@@ -1104,6 +1104,7 @@ except Exception as _e:                                   # never a failed run b
     _WC = None
     print(f"  NOTE: watch_channels.py not available ({_e}) - no 'available on' lines")
 PLATFORM_NOTE = "This match is available on {chs}."
+GOAL_RUSH_MAIN_NOTE = "It is also the main game on Goal Rush."      # added when Sky Sport 8 NZ is named on a Goal Rush slot match
 _ALSO_LIVE_RE = re.compile(r"\s*This match is also live on ([^.]+?)\.")
 
 
@@ -1187,6 +1188,10 @@ def add_platform_summary(matches, listings=None, slots=None):
         print(f"  Events guide not read ({e}) - no event-stream services named")
         slots = []
     changed = on_guide = on_events = 0
+    pl_slot = {}                                                         # Premier League kick-offs per time (Goal Rush slots have GOAL_RUSH_MIN or more)
+    for m in matches:
+        if m.get("comp") == GOAL_RUSH_COMP and not m.get("tbc"):
+            pl_slot[m["start"]] = pl_slot.get(m["start"], 0) + 1
     for m in matches:
         if m.get("tbc") or len(m.get("teams") or []) != 2:
             continue
@@ -1214,6 +1219,8 @@ def add_platform_summary(matches, listings=None, slots=None):
             parts.append(PLATFORM_NOTE.format(chs=_WC.join_names(names)))
         if services:
             parts.append(("It is on {chs} too." if names else "This match is available on {chs}.").format(chs=_WC.join_names(services)))
+        if (_WC.SKY_NZ_8 in names and m.get("comp") == GOAL_RUSH_COMP and pl_slot.get(m["start"], 0) >= GOAL_RUSH_MIN):
+            parts.append(GOAL_RUSH_MAIN_NOTE)                              # 10 Dec 2026 (user): Sky Sport 8 NZ shows the Goal Rush main game
         desc = _ALSO_LIVE_RE.sub("", m["desc"]).rstrip()
         m["desc"] = f"{desc} | {' '.join(parts)}" if desc else " ".join(parts)          # the match is already in the title: the stadium and kick-off come FIRST, the channels LAST after a "|" (18 Nov, user)
         changed += 1

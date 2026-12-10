@@ -225,6 +225,10 @@ def join_names(names):
     return ", ".join(parts[:-1]) + " and " + parts[-1]
 
 
+SKY_NZ_8 = "Sky Sport 8 NZ"
+NZ_CHANNEL_RE = re.compile(r"^Sky Sport (?:\d+|Select) NZ$")
+
+
 def order_names(by_family):
     """{family: [names]} -> one list in FAMILIES order (families not in FAMILIES go last)."""
     keys = [f for f in FAMILIES if f in by_family] + [f for f in by_family if f not in FAMILIES]
@@ -246,6 +250,10 @@ def order_names(by_family):
         n2 = base(n) if base(n) in both else n
         if n2 not in res:
             res.append(n2)
+    # 10 Dec 2026 (user): Sky Sport 8 NZ is the Premier League / Goal Rush channel; when the guide has ANOTHER Sky NZ channel for the match,
+    # Sky Sport 8 NZ is not named.
+    if SKY_NZ_8 in res and any(NZ_CHANNEL_RE.match(n) for n in res if n != SKY_NZ_8):
+        res = [n for n in res if n != SKY_NZ_8]
     return res
 
 
