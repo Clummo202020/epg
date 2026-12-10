@@ -40103,6 +40103,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261211013000 +0000" stop="20261211033000 +0000" channel="SN009.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261210000000 +0000" stop="20261210020000 +0000" channel="SN010.ca">
     <title lang="en">Next Game: NHL. Seattle Kraken @ San Jose Sharks (Thu 10 Dec, 3am)</title>
     <desc lang="en">NHL. Seattle Kraken @ San Jose Sharks. Starts Thu 10 Dec, 3am UK time.</desc>
@@ -41902,10 +41907,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261211000000 +0000" stop="20261211013000 +0000" channel="TSN012.ca">
-    <title lang="en">Next up: LIVE – NCAA Women's Soccer - SF#2: Duke vs Wake Forest (Fri 11 Dec, 1:30am)</title>
+    <title lang="en">Next up: LIVE – NCAA Women's Soccer - SF#2: Duke vs Wake Forest (1:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NCAA Women's Soccer - SF#2: Duke vs Wake Forest starts Fri 11 Dec, 1:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NCAA Women's Soccer - SF#2: Duke vs Wake Forest starts at 1:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261211013000 +0000" stop="20261211033000 +0000" channel="TSN012.ca">
+    <title lang="en">🔴 LIVE: NCAA Women's Soccer - SF#2: Duke vs Wake Forest</title>
+    <sub-title lang="en">NCAA</sub-title>
+    <desc lang="en">NCAA Women's Soccer - SF#2: Duke vs Wake Forest. Starts Fri 11 Dec, 1:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261210000000 +0000" stop="20261210020000 +0000" channel="TSN013.ca">
     <title lang="en">Next Match: LaLiga: Elche vs Sevilla (Fri 11 Dec, 8pm)</title>
