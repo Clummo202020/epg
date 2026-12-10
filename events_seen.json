@@ -1,10 +1,14 @@
 {
+ "CASOCCERPPV1.ca": {
+  "name": "Live | New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand | all | 8K EXCLUSIVE | CA: SOCCER PPV 1",
+  "seen": "2026-12-10T10:37:44+00:00"
+ },
  "CASOCCERPPV2.ca": {
   "name": "Live | India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women | all | 8K EXCLUSIVE | CA: SOCCER PPV 2",
   "seen": "2026-12-09T14:37:38+00:00"
  },
  "_timing": {
-  "updated": "2026-12-10T10:07:28Z",
+  "updated": "2026-12-10T10:37:26Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -15,13 +19,16 @@
     "max": -5
    },
    "CASOCCERPPV": {
-    "n": 0,
-    "missed": 15,
-    "applied": true
+    "n": 4,
+    "missed": 7,
+    "applied": true,
+    "median": 47,
+    "min": 47,
+    "max": 47
    },
    "ESPNPPV": {
     "n": 0,
-    "missed": 18,
+    "missed": 5,
     "applied": false
    },
    "MLB": {
@@ -37,17 +44,25 @@
     "min": 0,
     "max": 0
    },
+   "NFL": {
+    "n": 15,
+    "missed": 0,
+    "applied": false,
+    "median": 0,
+    "min": 0,
+    "max": 0
+   },
    "Paramount": {
-    "n": 73,
-    "missed": 31,
+    "n": 145,
+    "missed": 55,
     "applied": true,
     "median": 50,
     "min": 15,
     "max": 185
    },
    "Peacock": {
-    "n": 9,
-    "missed": 66,
+    "n": 16,
+    "missed": 122,
     "applied": true,
     "median": -10,
     "min": -80,
@@ -79,12 +94,12 @@
    },
    "UEFA": {
     "n": 0,
-    "missed": 35,
+    "missed": 44,
     "applied": false
    }
   },
   "check": {
-   "compared": 66,
+   "compared": 69,
    "differ": 1,
    "examples": [
     {
