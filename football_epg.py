@@ -1610,10 +1610,19 @@ def setanta_channel(matches):
 # One-off listings (21 Nov 2026, user): a single match on its own channel with its own id (random 4-character token). Shown as
 # "Next Match: A v B (Tue 24 Nov, 1pm)" until 10 minutes before kick-off, "LIVE: A v B" for the match, then the idle text. Add a row to ONE_OFFS;
 # remove it after the match (the channel then disappears from the guide).
-ONE_OFFS = [      # 11 Dec 2026 (user): Tyson Fury vs Anthony Joshua, Netflix (not pay-per-view); token h5kx (checked against all our guides). Broadcast starts 11pm, main-event ring walk expected about 1am Sat.
-    {"id": "FuryJoshua.h5kx", "name": "Tyson Fury vs Anthony Joshua", "comp": "Boxing", "title": "Tyson Fury vs Anthony Joshua",
+ONE_OFFS = [      # 11 Dec 2026 (user): Tyson Fury vs Anthony Joshua, Netflix (not pay-per-view); token jc7y (h5kx retired 11 Dec; checked against all our guides). Broadcast starts 11pm, main-event ring walk expected about 1am Sat.
+    {"id": "FuryJoshua.jc7y", "name": "Tyson Fury vs Anthony Joshua", "comp": "Boxing", "title": "Tyson Fury vs Anthony Joshua",
      "kickoff": (2026, 12, 11, 23, 0), "minutes": 300, "on": "Netflix", "where": "Principality Stadium, Cardiff",
-     "stakes": "WBA Super Heavyweight title", "note": "The main event ring walk is expected at around 1am.", "lead": "Coming Up"},
+     "stakes": "WBA Super Heavyweight title", "note": "The main event ring walk is expected at around 1am.", "lead": "Coming Up",
+     "before": [
+         {"start": (2026, 12, 11, 20, 0), "live_title": "🔴 LIVE: Fury vs Joshua Undercard", "live_sub": "Netflix prelims",
+          "live_desc": ("Boxing: the undercard from the Principality Stadium, Cardiff, building up to the Netflix main card and Tyson Fury vs Anthony Joshua. "
+                        "On the card: Joe Cordina vs Mauricio Lara and Roman Fury vs Adam Kolarik.")},
+         {"start": (2026, 12, 11, 23, 0), "live_title": "🔴 LIVE: Fury vs Joshua Main Undercard", "live_sub": "Netflix main card",
+          "live_desc": ("Boxing: The main card from the Principality Stadium, Cardiff, building up to Tyson Fury vs Anthony Joshua. "
+                        "On the card: Deontay Wilder vs Martin Bakole, Da'Mazion Vanhouter vs Michael Essomba and Moses Jolly vs Igor Adiel Macedo. "
+                        "The main event ring walk is expected at around 1am.")}],
+     "main_kickoff": (2026, 12, 12, 1, 0)},
 ]
 # (previous row, removed 30 Nov 2026) (user): the Arsenal U19 v Dortmund U19 row (ArsenalU19DortmundU19.p5w2, Tue 24 Nov) is removed - the match was over.
 #   Row format, for the next one: {"id": "<Name>.<token>", "name": "A v B", "comp": "UEFA Youth League", "title": "A v B",
@@ -1633,7 +1642,21 @@ def one_off_channel(o):
             "fixed_title": f"{o.get('lead', 'Next Match')}: {o['title']} ({when12})",
             "fixed_desc": desc, "filler_sub": o.get("stakes") or o["comp"], "live_sub": o.get("stakes") or o["comp"], "live_title": f"🔴 LIVE: {o['title']}"}
     show["tail"] = ("This event has now ended.", "", idle, "Sports")      # 11 Dec 2026 (user): was "Live at event time only."
-    return (o["id"], o["name"], None, [show])
+    before = o.get("before")
+    if not before:
+        return (o["id"], o["name"], None, [show])
+    show["start"] = datetime(*o["main_kickoff"], tzinfo=LONDON) - early
+    # 11 Dec 2026 (user): listings for the undercard and then the main card, each LIVE from 10 min before its start, then the main event.
+    main_start = show["start"]
+    shows = []
+    for i, bl in enumerate(before):
+        st = datetime(*bl["start"], tzinfo=LONDON) - early
+        en = (datetime(*before[i + 1]["start"], tzinfo=LONDON) - early) if i + 1 < len(before) else main_start
+        blk = dict(show, start=st, stop=en, live_title=bl["live_title"], live_sub=bl["live_sub"], live_desc=bl["live_desc"])
+        blk.pop("tail")
+        shows.append(blk)
+    show["live_desc"] = desc
+    return (o["id"], o["name"], None, shows + [show])
 
 
 PLPLUS_CHANNEL = False      # 21 Nov 2026 (user): the Premier League+ category was removed from the playlists; set True to bring the channel back (id unchanged)
@@ -2264,7 +2287,7 @@ def build_channels(matches, english, suffix, english_only):
                                           "Live at event time only.", SETANTA_IDLE))
     for o in ONE_OFFS:
         oc = one_off_channel(o)
-        if oc[3][0]["stop"] > datetime.now(timezone.utc) - timedelta(hours=1):          # gone an hour after the match
+        if oc[3][-1]["stop"] > datetime.now(timezone.utc) - timedelta(hours=1):          # gone an hour after the match
             channels.append((f"{oc[0]}{suffix}",) + oc[1:])
     if PLPLUS_CHANNEL:
         pl = plplus_channel(matches)
@@ -2444,7 +2467,7 @@ def build_xmltv(channels, filler):
             live_title = m.get("live_title") or (f"🔴 LIVE: {m['title']}" if m.get("teams")
                                                  else m.get("fixed_title", m["title"]))
             add_programme(tv, chan_id, start, stop, live_title,
-                          m.get("live_sub", m["sub"]), m.get("fixed_desc", live_desc(m)),   # 🔴 is in the title
+                          m.get("live_sub", m["sub"]), m.get("live_desc") or m.get("fixed_desc", live_desc(m)),   # 🔴 is in the title
                           m["comp"], live=not m.get("not_live"))
             count += 1
             last_stop = stop
