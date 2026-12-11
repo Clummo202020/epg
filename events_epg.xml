@@ -10695,6 +10695,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212013000 +0000" stop="20261212033000 +0000" channel="MPeacock003.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211000000 +0000" stop="20261211020000 +0000" channel="MPeacock004.us">
     <title lang="en">Next Event: Speed Skating World Cup: Stavanger Day 1 (Fri 11 Dec, 4pm)</title>
     <desc lang="en">Speed Skating World Cup: Stavanger Day 1. Starts Fri 11 Dec, 4pm UK time.</desc>
@@ -28271,6 +28276,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212013000 +0000" stop="20261212033000 +0000" channel="Peacock003.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211000000 +0000" stop="20261211020000 +0000" channel="Peacock004.us">
     <title lang="en">Next Event: Speed Skating World Cup: Stavanger Day 1 (Fri 11 Dec, 4pm)</title>
     <desc lang="en">Speed Skating World Cup: Stavanger Day 1. Starts Fri 11 Dec, 4pm UK time.</desc>
@@ -36368,10 +36378,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212000000 +0000" stop="20261212013000 +0000" channel="TSN019.ca">
-    <title lang="en">Next up: LIVE – NCAA Men's Soccer - SF#2: Oregon State vs SMU (Sat 12 Dec, 1:30am)</title>
+    <title lang="en">Next up: LIVE – NCAA Men's Soccer - SF#2: Oregon State vs SMU (1:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NCAA Men's Soccer - SF#2: Oregon State vs SMU starts Sat 12 Dec, 1:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NCAA Men's Soccer - SF#2: Oregon State vs SMU starts at 1:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212013000 +0000" stop="20261212033000 +0000" channel="TSN019.ca">
+    <title lang="en">🔴 LIVE: NCAA Men's Soccer - SF#2: Oregon State vs SMU</title>
+    <sub-title lang="en">NCAA</sub-title>
+    <desc lang="en">NCAA Men's Soccer - SF#2: Oregon State vs SMU. Starts Sat 12 Dec, 1:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211000000 +0000" stop="20261211020000 +0000" channel="TSN020.ca">
     <title lang="en">Next Match: LaLiga: Levante vs Alaves (Sat 12 Dec, 1pm)</title>
