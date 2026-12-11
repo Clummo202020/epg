@@ -1612,8 +1612,8 @@ def setanta_channel(matches):
 # remove it after the match (the channel then disappears from the guide).
 ONE_OFFS = [      # 11 Dec 2026 (user): Tyson Fury vs Anthony Joshua, Netflix (not pay-per-view); token jc7y (h5kx retired 11 Dec; checked against all our guides). Broadcast starts 11pm, main-event ring walk expected about 1am Sat.
     {"id": "FuryJoshua.jc7y", "name": "Tyson Fury vs Anthony Joshua", "comp": "Boxing", "title": "Tyson Fury vs Anthony Joshua",
-     "kickoff": (2026, 12, 11, 23, 0), "minutes": 300, "on": "Netflix", "where": "Principality Stadium, Cardiff",
-     "stakes": "WBA Super Heavyweight title", "note": "The main event ring walk is expected at around 1am.", "lead": "Coming Up",
+     "kickoff": (2026, 12, 11, 23, 0), "minutes": 300, "on": "Netflix", "where": "the Principality Stadium, Cardiff",
+     "stakes": "WBA Super Heavyweight title", "note": "The main event ring walk is expected at around 1am.", "lead": "Coming Up", "no_start_line": True, "no_on_line": True,
      "before": [
          {"start": (2026, 12, 11, 20, 0), "live_title": "🔴 LIVE: Fury vs Joshua Undercard", "live_sub": "Netflix prelims",
           "live_desc": ("Boxing: the undercard from the Principality Stadium, Cardiff, building up to the Netflix main card and Tyson Fury vs Anthony Joshua. "
@@ -1635,7 +1635,7 @@ def one_off_channel(o):
     early = timedelta(minutes=MATCH_EARLY_MINUTES)
     when = f"{ko:%a %d %b}, {ko:%H:%M}"
     when12 = f"{ko:%a %d %b}, {ko.hour % 12 or 12}{'' if ko.minute == 0 else f':{ko.minute:02d}'}{'am' if ko.hour < 12 else 'pm'}"
-    desc = f"{o['comp']}: " + (f"{o['stakes']}. " if o.get("stakes") else "") + f"{o['title']}" + (f" at {o['where']}" if o.get("where") else "") + f". Live on {o['on']}. Starts {when12} UK time." + (f" {o['note']}" if o.get("note") else "")
+    desc = f"{o['comp']}: " + (f"{o['stakes']}. " if o.get("stakes") else "") + f"{o['title']}" + (f" at {o['where']}" if o.get("where") else "") + "." + ("" if o.get("no_on_line") else f" Live on {o['on']}.") + ("" if o.get("no_start_line") else f" Starts {when12} UK time.") + (f" {o['note']}" if o.get("note") else "")
     idle = f"{o['comp']}: {o['title']} was live on {o['on']}."
     show = {"comp": o["comp"], "title": o["title"], "sub": o["comp"], "desc": desc, "start": ko - early, "stop": ko + timedelta(minutes=o["minutes"]),
             "when": when, "teams": [], "tbc": False,
