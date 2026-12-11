@@ -1610,8 +1610,8 @@ def setanta_channel(matches):
 # One-off listings (21 Nov 2026, user): a single match on its own channel with its own id (random 4-character token). Shown as
 # "Next Match: A v B (Tue 24 Nov, 1pm)" until 10 minutes before kick-off, "LIVE: A v B" for the match, then the idle text. Add a row to ONE_OFFS;
 # remove it after the match (the channel then disappears from the guide).
-ONE_OFFS = [      # 11 Dec 2026 (user): Tyson Fury vs Anthony Joshua, Netflix (not pay-per-view); token jc7y (h5kx retired 11 Dec; checked against all our guides). Broadcast starts 11pm, main-event ring walk expected about 1am Sat.
-    {"id": "FuryJoshua.jc7y", "name": "Tyson Fury vs Anthony Joshua", "comp": "Boxing", "title": "Tyson Fury vs Anthony Joshua",
+ONE_OFFS = [      # 11 Dec 2026 (user): Tyson Fury vs Anthony Joshua, Netflix (not pay-per-view); token ceg5 (h5kx and jc7y retired 11 Dec; checked against all our guides). Broadcast starts 11pm, main-event ring walk expected about 1am Sat.
+    {"id": "FuryJoshua.ceg5", "name": "Tyson Fury vs Anthony Joshua", "comp": "Boxing", "title": "Tyson Fury vs Anthony Joshua",
      "kickoff": (2026, 12, 11, 23, 0), "minutes": 300, "on": "Netflix", "where": "the Principality Stadium, Cardiff",
      "stakes": "WBA Super Heavyweight title", "note": "The main event ring walk is expected at around 1am.", "lead": "Coming Up", "no_start_line": True, "no_on_line": True,
      "before": [
