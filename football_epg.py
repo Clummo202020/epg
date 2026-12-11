@@ -1610,7 +1610,12 @@ def setanta_channel(matches):
 # One-off listings (21 Nov 2026, user): a single match on its own channel with its own id (random 4-character token). Shown as
 # "Next Match: A v B (Tue 24 Nov, 1pm)" until 10 minutes before kick-off, "LIVE: A v B" for the match, then the idle text. Add a row to ONE_OFFS;
 # remove it after the match (the channel then disappears from the guide).
-ONE_OFFS = []       # empty 30 Nov 2026 (user): the Arsenal U19 v Dortmund U19 row (ArsenalU19DortmundU19.p5w2, Tue 24 Nov) is removed - the match was over.
+ONE_OFFS = [      # 11 Dec 2026 (user): Tyson Fury vs Anthony Joshua, Netflix (not pay-per-view); token h5kx (checked against all our guides). Broadcast starts 11pm, main-event ring walk expected about 1am Sat.
+    {"id": "FuryJoshua.h5kx", "name": "Tyson Fury vs Anthony Joshua", "comp": "Boxing", "title": "Tyson Fury vs Anthony Joshua",
+     "kickoff": (2026, 12, 11, 23, 0), "minutes": 300, "on": "Netflix", "where": "Principality Stadium, Cardiff",
+     "stakes": "WBA Super Heavyweight title", "note": "The main event ring walk is expected at around 1am.", "lead": "Coming Up"},
+]
+# (previous row, removed 30 Nov 2026) (user): the Arsenal U19 v Dortmund U19 row (ArsenalU19DortmundU19.p5w2, Tue 24 Nov) is removed - the match was over.
 #   Row format, for the next one: {"id": "<Name>.<token>", "name": "A v B", "comp": "UEFA Youth League", "title": "A v B",
 #   "kickoff": (2026, 11, 24, 13, 0), "minutes": 120, "on": "TNT Sports 2", "where": "Meadow Park"}
 
@@ -1621,13 +1626,13 @@ def one_off_channel(o):
     early = timedelta(minutes=MATCH_EARLY_MINUTES)
     when = f"{ko:%a %d %b}, {ko:%H:%M}"
     when12 = f"{ko:%a %d %b}, {ko.hour % 12 or 12}{'' if ko.minute == 0 else f':{ko.minute:02d}'}{'am' if ko.hour < 12 else 'pm'}"
-    desc = f"{o['comp']}: {o['title']}" + (f" at {o['where']}" if o.get("where") else "") + f". Live on {o['on']}. Starts {when12} UK time."
+    desc = f"{o['comp']}: " + (f"{o['stakes']}. " if o.get("stakes") else "") + f"{o['title']}" + (f" at {o['where']}" if o.get("where") else "") + f". Live on {o['on']}. Starts {when12} UK time." + (f" {o['note']}" if o.get("note") else "")
     idle = f"{o['comp']}: {o['title']} was live on {o['on']}."
     show = {"comp": o["comp"], "title": o["title"], "sub": o["comp"], "desc": desc, "start": ko - early, "stop": ko + timedelta(minutes=o["minutes"]),
             "when": when, "teams": [], "tbc": False,
-            "fixed_title": f"Next Match: {o['title']} ({when12})",
-            "fixed_desc": desc, "filler_sub": o["comp"], "live_sub": o["comp"], "live_title": f"🔴 LIVE: {o['title']}"}
-    show["tail"] = ("Live at event time only.", "", idle, "Sports")
+            "fixed_title": f"{o.get('lead', 'Next Match')}: {o['title']} ({when12})",
+            "fixed_desc": desc, "filler_sub": o.get("stakes") or o["comp"], "live_sub": o.get("stakes") or o["comp"], "live_title": f"🔴 LIVE: {o['title']}"}
+    show["tail"] = ("This event has now ended.", "", idle, "Sports")      # 11 Dec 2026 (user): was "Live at event time only."
     return (o["id"], o["name"], None, [show])
 
 
