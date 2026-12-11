@@ -5655,6 +5655,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212145000 +0000" stop="20261212165000 +0000" channel="MParamount038.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MParamount039.us">
     <title lang="en">Next Match: Udinese vs Frosinone (Fri 11 Dec, 7:45pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -5723,6 +5728,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212124500 +0000" stop="20261212144500 +0000" channel="MParamount039.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212144500 +0000" stop="20261212164500 +0000" channel="MParamount039.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5798,6 +5808,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="MParamount040.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MParamount040.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -10473,6 +10488,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MPeacock005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MPeacock006.us">
     <title lang="en">Next Match: Michigan vs Maryland (Sat 12 Dec, Midnight)</title>
     <desc lang="en">Michigan vs Maryland. Starts Sat 12 Dec, Midnight UK time.</desc>
@@ -10537,6 +10557,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="MPeacock006.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MPeacock006.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -10828,6 +10853,11 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MPeacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MPeacock011.us">
     <title lang="en">Next Event: Figure Skating. Exhibition Gala (Sat 12 Dec, 1pm)</title>
     <desc lang="en">Figure Skating. Exhibition Gala. Starts Sat 12 Dec, 1pm UK time.</desc>
@@ -10890,6 +10920,12 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="MPeacock011.us">
+    <title lang="en">🔴 LIVE: Figure Skating. Exhibition Gala</title>
+    <desc lang="en">Figure Skating. Exhibition Gala. Starts Sat 12 Dec, 1pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212160000 +0000" channel="MPeacock011.us">
     <title lang="en">🔴 LIVE: Figure Skating. Exhibition Gala</title>
     <desc lang="en">Figure Skating. Exhibition Gala. Starts Sat 12 Dec, 1pm UK time.</desc>
     <category lang="en">Sports</category>
@@ -11035,10 +11071,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="MPeacock013.us">
-    <title lang="en">Next up: LIVE – Ipswich Town vs Newcastle (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Ipswich Town vs Newcastle (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Ipswich Town vs Newcastle starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Ipswich Town vs Newcastle starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MPeacock013.us">
+    <title lang="en">🔴 LIVE: Ipswich Town vs Newcastle</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Ipswich Town vs Newcastle. Premier League. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MPeacock014.us">
     <title lang="en">Next Event: Goal Rush: Matchweek 15 (Sat 12 Dec, 2:50pm)</title>
@@ -11101,10 +11144,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212145000 +0000" channel="MPeacock014.us">
-    <title lang="en">Next up: LIVE – Goal Rush: Matchweek 15 (Sat 12 Dec, 2:50pm)</title>
+    <title lang="en">Next up: LIVE – Goal Rush: Matchweek 15 (2:50pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Goal Rush: Matchweek 15 starts Sat 12 Dec, 2:50pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Goal Rush: Matchweek 15 starts at 2:50pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212145000 +0000" stop="20261212165000 +0000" channel="MPeacock014.us">
+    <title lang="en">🔴 LIVE: Goal Rush: Matchweek 15</title>
+    <desc lang="en">Goal Rush: Matchweek 15. Starts Sat 12 Dec, 2:50pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MPeacock015.us">
     <title lang="en">Next Match: Fulham vs Brentford (Sat 12 Dec, 3pm)</title>
@@ -11179,10 +11228,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="MPeacock015.us">
-    <title lang="en">Next up: LIVE – Fulham vs Brentford (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Fulham vs Brentford (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Fulham vs Brentford starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Fulham vs Brentford starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MPeacock015.us">
+    <title lang="en">🔴 LIVE: Fulham vs Brentford</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Fulham vs Brentford. Premier League. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MPeacock016.us">
     <title lang="en">Next Match: North Carolina vs Georgetown (Sat 12 Dec, 4:30pm)</title>
@@ -17194,10 +17250,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="MSTAN35.au">
-    <title lang="en">Next up: LIVE – Goal Rush: Liverpool vs Leeds United (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Goal Rush: Liverpool vs Leeds United (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Goal Rush: Liverpool vs Leeds United starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Goal Rush: Liverpool vs Leeds United starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MSTAN35.au">
+    <title lang="en">🔴 LIVE: Goal Rush: Liverpool vs Leeds United</title>
+    <sub-title lang="en">English Premier League</sub-title>
+    <desc lang="en">Goal Rush: Liverpool vs Leeds United. English Premier League. 13 Dec Premier League 2026/2027. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MSTAN36.au">
     <title lang="en">Next Match: Liverpool vs Leeds United (Sat 12 Dec, 3pm)</title>
@@ -17272,10 +17335,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="MSTAN36.au">
-    <title lang="en">Next up: LIVE – Liverpool vs Leeds United (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Liverpool vs Leeds United (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Liverpool vs Leeds United starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Liverpool vs Leeds United starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MSTAN36.au">
+    <title lang="en">🔴 LIVE: Liverpool vs Leeds United</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Liverpool vs Leeds United. Premier League Matchweek 15 2026/2027. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MSTAN37.au">
     <title lang="en">Next Match: Ipswich Town vs Newcastle United (Sat 12 Dec, 3pm)</title>
@@ -17350,10 +17420,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="MSTAN37.au">
-    <title lang="en">Next up: LIVE – Ipswich Town vs Newcastle United (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Ipswich Town vs Newcastle United (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Ipswich Town vs Newcastle United starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Ipswich Town vs Newcastle United starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MSTAN37.au">
+    <title lang="en">🔴 LIVE: Ipswich Town vs Newcastle United</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Ipswich Town vs Newcastle United. Premier League Matchweek 15 2026/2027. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MSTAN38.au">
     <title lang="en">Next Match: Fulham vs Brentford (Sat 12 Dec, 3pm)</title>
@@ -17428,10 +17505,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="MSTAN38.au">
-    <title lang="en">Next up: LIVE – Fulham vs Brentford (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Fulham vs Brentford (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Fulham vs Brentford starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Fulham vs Brentford starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MSTAN38.au">
+    <title lang="en">🔴 LIVE: Fulham vs Brentford</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Fulham vs Brentford. Premier League Matchweek 15 2026/2027. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MSTAN39.au">
     <title lang="en">Next Event: Final: PFL Africa 2026 (Sat 12 Dec, 3pm)</title>
@@ -17506,10 +17590,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="MSTAN39.au">
-    <title lang="en">Next up: LIVE – Final: PFL Africa 2026 (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Final: PFL Africa 2026 (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Final: PFL Africa 2026 starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Final: PFL Africa 2026 starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="MSTAN39.au">
+    <title lang="en">🔴 LIVE: Final: PFL Africa 2026</title>
+    <sub-title lang="en">PFL</sub-title>
+    <desc lang="en">Final: PFL Africa 2026. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="MSTAN40.au">
     <title lang="en">Next Match: Manchester City vs Chelsea (Sat 12 Dec, 5:30pm)</title>
@@ -23185,6 +23276,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212145000 +0000" stop="20261212165000 +0000" channel="Paramount038.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="Paramount039.us">
     <title lang="en">Next Match: Udinese vs Frosinone (Fri 11 Dec, 7:45pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -23253,6 +23349,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212124500 +0000" stop="20261212144500 +0000" channel="Paramount039.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212144500 +0000" stop="20261212164500 +0000" channel="Paramount039.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -23328,6 +23429,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="Paramount040.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="Paramount040.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -28003,6 +28109,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="Peacock005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="Peacock006.us">
     <title lang="en">Next Match: Basketball. Michigan vs Maryland (Sat 12 Dec, Midnight)</title>
     <desc lang="en">Basketball. Michigan vs Maryland. NCAA Women's Basketball. Starts Sat 12 Dec, Midnight UK time.</desc>
@@ -28067,6 +28178,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="Peacock006.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="Peacock006.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -28358,6 +28474,11 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="Peacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="Peacock011.us">
     <title lang="en">Next Event: Figure Skating. Exhibition Gala (Sat 12 Dec, 1pm)</title>
     <desc lang="en">Figure Skating. Exhibition Gala. Starts Sat 12 Dec, 1pm UK time.</desc>
@@ -28420,6 +28541,12 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="Peacock011.us">
+    <title lang="en">🔴 LIVE: Figure Skating. Exhibition Gala</title>
+    <desc lang="en">Figure Skating. Exhibition Gala. Starts Sat 12 Dec, 1pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212160000 +0000" channel="Peacock011.us">
     <title lang="en">🔴 LIVE: Figure Skating. Exhibition Gala</title>
     <desc lang="en">Figure Skating. Exhibition Gala. Starts Sat 12 Dec, 1pm UK time.</desc>
     <category lang="en">Sports</category>
@@ -28565,10 +28692,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="Peacock013.us">
-    <title lang="en">Next up: LIVE – Ipswich Town vs Newcastle (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Ipswich Town vs Newcastle (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Ipswich Town vs Newcastle starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Ipswich Town vs Newcastle starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="Peacock013.us">
+    <title lang="en">🔴 LIVE: Ipswich Town vs Newcastle</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Ipswich Town vs Newcastle. Premier League. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="Peacock014.us">
     <title lang="en">Next Event: Goal Rush: Matchweek 15 (Sat 12 Dec, 2:50pm)</title>
@@ -28631,10 +28765,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212145000 +0000" channel="Peacock014.us">
-    <title lang="en">Next up: LIVE – Goal Rush: Matchweek 15 (Sat 12 Dec, 2:50pm)</title>
+    <title lang="en">Next up: LIVE – Goal Rush: Matchweek 15 (2:50pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Goal Rush: Matchweek 15 starts Sat 12 Dec, 2:50pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Goal Rush: Matchweek 15 starts at 2:50pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212145000 +0000" stop="20261212165000 +0000" channel="Peacock014.us">
+    <title lang="en">🔴 LIVE: Goal Rush: Matchweek 15</title>
+    <desc lang="en">Goal Rush: Matchweek 15. Starts Sat 12 Dec, 2:50pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="Peacock015.us">
     <title lang="en">Next Match: Fulham vs Brentford (Sat 12 Dec, 3pm)</title>
@@ -28709,10 +28849,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212150000 +0000" channel="Peacock015.us">
-    <title lang="en">Next up: LIVE – Fulham vs Brentford (Sat 12 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Fulham vs Brentford (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Fulham vs Brentford starts Sat 12 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Fulham vs Brentford starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="Peacock015.us">
+    <title lang="en">🔴 LIVE: Fulham vs Brentford</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Fulham vs Brentford. Premier League. Starts Sat 12 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="Peacock016.us">
     <title lang="en">Next Match: Basketball. North Carolina vs Georgetown (Sat 12 Dec, 4:30pm)</title>
@@ -34415,6 +34562,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="TSN013.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="TSN014.ca">
     <title lang="en">Next Match: 2026 Global Lacrosse Games: Women's Day #2 - Australia vs Haudenosaunee (Fri 11 Dec, 10:30pm)</title>
     <desc lang="en">2026 Global Lacrosse Games: Women's Day #2 - Australia vs Haudenosaunee. Starts Fri 11 Dec, 10:30pm UK time.</desc>
@@ -34723,6 +34875,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212150000 +0000" stop="20261212170000 +0000" channel="TSN017.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211140000 +0000" stop="20261211160000 +0000" channel="TSN018.ca">
     <title lang="en">Next Match: 2026 Global Lacrosse Games: Women's Day #2 - Canada vs USA (Sat 12 Dec, 12:30am)</title>
     <desc lang="en">2026 Global Lacrosse Games: Women's Day #2 - Canada vs USA. Starts Sat 12 Dec, 12:30am UK time.</desc>
@@ -34952,6 +35109,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212150000 +0000" channel="TSN020.ca">
+    <title lang="en">🔴 LIVE: LaLiga: Levante vs Alaves</title>
+    <sub-title lang="en">Spanish La Liga (Primera)</sub-title>
+    <desc lang="en">LaLiga: Levante vs Alaves. Spanish La Liga (Primera). Starts Sat 12 Dec, 1pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212160000 +0000" channel="TSN020.ca">
     <title lang="en">🔴 LIVE: LaLiga: Levante vs Alaves</title>
     <sub-title lang="en">Spanish La Liga (Primera)</sub-title>
     <desc lang="en">LaLiga: Levante vs Alaves. Spanish La Liga (Primera). Starts Sat 12 Dec, 1pm UK time.</desc>
