@@ -10358,6 +10358,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212093000 +0000" stop="20261212113000 +0000" channel="MPeacock003.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211080000 +0000" stop="20261211100000 +0000" channel="MPeacock004.us">
     <title lang="en">Next Event: Speed Skating World Cup: Stavanger Day 1 (Fri 11 Dec, 4pm)</title>
     <desc lang="en">Speed Skating World Cup: Stavanger Day 1. Starts Fri 11 Dec, 4pm UK time.</desc>
@@ -10708,10 +10713,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212080000 +0000" stop="20261212093000 +0000" channel="MPeacock008.us">
-    <title lang="en">Next up: LIVE – Figure Skating. Pairs Free Skate (Sat 12 Dec, 9:30am)</title>
+    <title lang="en">Next up: LIVE – Figure Skating. Pairs Free Skate (9:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Figure Skating. Pairs Free Skate starts Sat 12 Dec, 9:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Figure Skating. Pairs Free Skate starts at 9:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212113000 +0000" channel="MPeacock008.us">
+    <title lang="en">🔴 LIVE: Figure Skating. Pairs Free Skate</title>
+    <desc lang="en">Figure Skating. Pairs Free Skate. Starts Sat 12 Dec, 9:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211080000 +0000" stop="20261211100000 +0000" channel="MPeacock009.us">
     <title lang="en">Next Event: Figure Skating. Women's Free Skate (Sat 12 Dec, 11:30am)</title>
@@ -27904,6 +27915,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261212093000 +0000" stop="20261212113000 +0000" channel="Peacock003.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261211080000 +0000" stop="20261211100000 +0000" channel="Peacock004.us">
     <title lang="en">Next Event: Speed Skating World Cup: Stavanger Day 1 (Fri 11 Dec, 4pm)</title>
     <desc lang="en">Speed Skating World Cup: Stavanger Day 1. Starts Fri 11 Dec, 4pm UK time.</desc>
@@ -28254,10 +28270,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212080000 +0000" stop="20261212093000 +0000" channel="Peacock008.us">
-    <title lang="en">Next up: LIVE – Figure Skating. Pairs Free Skate (Sat 12 Dec, 9:30am)</title>
+    <title lang="en">Next up: LIVE – Figure Skating. Pairs Free Skate (9:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Figure Skating. Pairs Free Skate starts Sat 12 Dec, 9:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Figure Skating. Pairs Free Skate starts at 9:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212093000 +0000" stop="20261212113000 +0000" channel="Peacock008.us">
+    <title lang="en">🔴 LIVE: Figure Skating. Pairs Free Skate</title>
+    <desc lang="en">Figure Skating. Pairs Free Skate. Starts Sat 12 Dec, 9:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261211080000 +0000" stop="20261211100000 +0000" channel="Peacock009.us">
     <title lang="en">Next Event: Figure Skating. Women's Free Skate (Sat 12 Dec, 11:30am)</title>
