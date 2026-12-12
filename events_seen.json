@@ -20,7 +20,7 @@
   "seen": "2026-12-12T12:37:34+00:00"
  },
  "_timing": {
-  "updated": "2026-12-12T12:37:18Z",
+  "updated": "2026-12-12T13:07:25Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -76,7 +76,7 @@
     "max": -120
    },
    "Paramount": {
-    "n": 60,
+    "n": 61,
     "missed": 46,
     "applied": true,
     "median": 50,
@@ -122,7 +122,7 @@
    }
   },
   "check": {
-   "compared": 66,
+   "compared": 67,
    "differ": 1,
    "examples": [
     {
