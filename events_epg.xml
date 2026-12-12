@@ -3356,93 +3356,13 @@
     <display-name lang="en">PPV EVENT 50</display-name>
     <display-name lang="en">PPV EVENT 50</display-name>
   </channel>
-  <channel id="PPVEVENT51.us">
-    <display-name lang="en">PPV EVENT 51</display-name>
-    <display-name lang="en">PPV EVENT 51</display-name>
-  </channel>
-  <channel id="PPVEVENT52.us">
-    <display-name lang="en">PPV EVENT 52</display-name>
-    <display-name lang="en">PPV EVENT 52</display-name>
-  </channel>
-  <channel id="PPVEVENT53.us">
-    <display-name lang="en">PPV EVENT 53</display-name>
-    <display-name lang="en">PPV EVENT 53</display-name>
-  </channel>
-  <channel id="PPVEVENT54.us">
-    <display-name lang="en">PPV EVENT 54</display-name>
-    <display-name lang="en">PPV EVENT 54</display-name>
-  </channel>
-  <channel id="PPVEVENT55.us">
-    <display-name lang="en">PPV EVENT 55</display-name>
-    <display-name lang="en">PPV EVENT 55</display-name>
-  </channel>
-  <channel id="PPVEVENT56.us">
-    <display-name lang="en">PPV EVENT 56</display-name>
-    <display-name lang="en">PPV EVENT 56</display-name>
-  </channel>
-  <channel id="PPVEVENT57.us">
-    <display-name lang="en">PPV EVENT 57</display-name>
-    <display-name lang="en">PPV EVENT 57</display-name>
-  </channel>
-  <channel id="PPVEVENT58.us">
-    <display-name lang="en">PPV EVENT 58</display-name>
-    <display-name lang="en">PPV EVENT 58</display-name>
-  </channel>
-  <channel id="PPVEVENT59.us">
-    <display-name lang="en">PPV EVENT 59</display-name>
-    <display-name lang="en">PPV EVENT 59</display-name>
-  </channel>
   <channel id="PPVEVENT6.us">
     <display-name lang="en">PPV EVENT 06: Lucas Oil Late Model Dirt Series Banquet (12.11 7:00 PM ET)</display-name>
     <display-name lang="en">PPV EVENT 06</display-name>
   </channel>
-  <channel id="PPVEVENT60.us">
-    <display-name lang="en">PPV EVENT 60</display-name>
-    <display-name lang="en">PPV EVENT 60</display-name>
-  </channel>
-  <channel id="PPVEVENT61.us">
-    <display-name lang="en">PPV EVENT 61</display-name>
-    <display-name lang="en">PPV EVENT 61</display-name>
-  </channel>
-  <channel id="PPVEVENT62.us">
-    <display-name lang="en">PPV EVENT 62</display-name>
-    <display-name lang="en">PPV EVENT 62</display-name>
-  </channel>
-  <channel id="PPVEVENT63.us">
-    <display-name lang="en">PPV EVENT 63</display-name>
-    <display-name lang="en">PPV EVENT 63</display-name>
-  </channel>
-  <channel id="PPVEVENT64.us">
-    <display-name lang="en">PPV EVENT 64</display-name>
-    <display-name lang="en">PPV EVENT 64</display-name>
-  </channel>
-  <channel id="PPVEVENT65.us">
-    <display-name lang="en">PPV EVENT 65</display-name>
-    <display-name lang="en">PPV EVENT 65</display-name>
-  </channel>
-  <channel id="PPVEVENT66.us">
-    <display-name lang="en">PPV EVENT 66</display-name>
-    <display-name lang="en">PPV EVENT 66</display-name>
-  </channel>
-  <channel id="PPVEVENT67.us">
-    <display-name lang="en">PPV EVENT 67</display-name>
-    <display-name lang="en">PPV EVENT 67</display-name>
-  </channel>
-  <channel id="PPVEVENT68.us">
-    <display-name lang="en">PPV EVENT 68</display-name>
-    <display-name lang="en">PPV EVENT 68</display-name>
-  </channel>
-  <channel id="PPVEVENT69.us">
-    <display-name lang="en">PPV EVENT 69</display-name>
-    <display-name lang="en">PPV EVENT 69</display-name>
-  </channel>
   <channel id="PPVEVENT7.us">
     <display-name lang="en">PPV EVENT 07: USAC Night of Champions (12.11 7:30 PM ET)</display-name>
     <display-name lang="en">PPV EVENT 07</display-name>
-  </channel>
-  <channel id="PPVEVENT70.us">
-    <display-name lang="en">PPV EVENT 70</display-name>
-    <display-name lang="en">PPV EVENT 70</display-name>
   </channel>
   <channel id="PPVEVENT8.us">
     <display-name lang="en">PPV EVENT 08: Gamebred FC (12.11 9:00 PM ET)</display-name>
@@ -5222,6 +5142,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="AppleMLS003.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="AppleMLS004.us">
     <title lang="en">Next Match: New England Revolution vs Charlotte FC (Spanish) (Sat 12 Dec, 11:30pm)</title>
     <sub-title lang="en">MLS</sub-title>
@@ -5290,6 +5215,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="AppleMLS004.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="AppleMLS004.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5966,6 +5896,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="CASOCCERPPV14.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="CASOCCERPPV15.ca">
     <title lang="en">🔴 LIVE: NHL. Devils vs Bruins</title>
     <sub-title lang="en">NHL</sub-title>
@@ -6473,78 +6408,6 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213173000 +0000" stop="20261213193000 +0000" channel="CASOCCERPPV22.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212131000 +0000" stop="20261212151000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">🔴 LIVE: RWS Superfight: Mungkornlek vs Petchsila</title>
-    <desc lang="en">RWS Superfight: Mungkornlek vs Petchsila. Starts Sat 12 Dec, 1:10pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261212151000 +0000" stop="20261212161000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">🔴 LIVE: RWS Superfight: Mungkornlek vs Petchsila</title>
-    <desc lang="en">RWS Superfight: Mungkornlek vs Petchsila. Starts Sat 12 Dec, 1:10pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261212161000 +0000" stop="20261212181000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212181000 +0000" stop="20261212201000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212201000 +0000" stop="20261212221000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212221000 +0000" stop="20261213001000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213001000 +0000" stop="20261213021000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213021000 +0000" stop="20261213041000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213041000 +0000" stop="20261213061000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213061000 +0000" stop="20261213081000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213081000 +0000" stop="20261213101000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213101000 +0000" stop="20261213121000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213121000 +0000" stop="20261213141000 +0000" channel="CASOCCERPPV23.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213141000 +0000" stop="20261213161000 +0000" channel="CASOCCERPPV23.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -7484,6 +7347,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213181500 +0000" stop="20261213201500 +0000" channel="ESPNPPV19.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212173000 +0000" stop="20261212193000 +0000" channel="ESPNPPV20.us">
     <title lang="en">🔴 LIVE: NHL. Montreal Canadiens vs Columbus Blue Jackets</title>
     <desc lang="en">NHL. Montreal Canadiens vs Columbus Blue Jackets. NHL. Starts Sat 12 Dec, 5:30pm UK time.</desc>
@@ -7547,6 +7415,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="ESPNPPV20.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="ESPNPPV20.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9883,6 +9756,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="ESPNPPV53.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212180000 +0000" stop="20261212193000 +0000" channel="ESPNPPV54.us">
     <title lang="en">Next up: LIVE – Sat, 12/12 - ESPN FC (7:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -9947,6 +9825,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="ESPNPPV54.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="ESPNPPV54.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -11981,6 +11864,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="ESPNPPV81.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="ESPNPPV82.us">
     <title lang="en">Next Match: Basketball. Kansas City vs Southeast Missouri State (Sat 12 Dec, 9:30pm)</title>
     <desc lang="en">Basketball. Kansas City vs Southeast Missouri State. NCAA Men's Basketball. Starts Sat 12 Dec, 9:30pm UK time.</desc>
@@ -12045,6 +11933,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="ESPNPPV82.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="ESPNPPV82.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13695,6 +13588,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="MParamount018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="MParamount018.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -20024,6 +19922,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="MPeacock012.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212173000 +0000" stop="20261212193000 +0000" channel="MPeacock013.us">
     <title lang="en">🔴 LIVE: Man City vs Chelsea</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -20089,6 +19992,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="MPeacock013.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="MPeacock013.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -26349,6 +26257,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="MSTAN07.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212173000 +0000" stop="20261212193000 +0000" channel="MSTAN08.au">
     <title lang="en">🔴 LIVE: Manchester City vs Chelsea</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -26414,6 +26327,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="MSTAN08.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="MSTAN08.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -27627,6 +27545,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="MSTAN23.au">
+    <title lang="en">🔴 LIVE: Coventry City vs Aston Villa</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Coventry City vs Aston Villa. Premier League Matchweek 15 2026/2027. Starts Sun 13 Dec, 4:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213193000 +0000" channel="MSTAN23.au">
     <title lang="en">🔴 LIVE: Coventry City vs Aston Villa</title>
     <sub-title lang="en">Premier League</sub-title>
     <desc lang="en">Coventry City vs Aston Villa. Premier League Matchweek 15 2026/2027. Starts Sun 13 Dec, 4:30pm UK time.</desc>
@@ -33595,6 +33520,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="NBA5.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="NBA6.uk">
     <title lang="en">Next Game: NBA. Minnesota Timberwolves @ Phoenix Suns (Sun 13 Dec, 2am)</title>
     <sub-title lang="en">NBA</sub-title>
@@ -36110,6 +36040,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="Paramount018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="Paramount018.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -42439,6 +42374,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="Peacock012.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212173000 +0000" stop="20261212193000 +0000" channel="Peacock013.us">
     <title lang="en">🔴 LIVE: Man City vs Chelsea</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -42504,6 +42444,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="Peacock013.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="Peacock013.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -49870,6 +49815,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213181500 +0000" stop="20261213201500 +0000" channel="SN023.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="SN024.ca">
     <title lang="en">Next Match: Crystal Palace vs Manchester City (Sun 13 Dec, 7pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -50313,6 +50263,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="TSN006.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="TSN006.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -50827,6 +50782,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="TSN013.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213203000 +0000" channel="TSN013.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -65780,6 +65740,71 @@
   </programme>
   <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="CASOCCERPPV200.ca">
     <title lang="en">No streams available at this time</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="CASOCCERPPV23.ca">
+    <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
@@ -80798,591 +80823,6 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT51.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT52.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT53.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT54.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT55.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT56.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT57.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT58.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT59.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT6.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
@@ -81448,656 +80888,6 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT60.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT61.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT62.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT63.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT64.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT65.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT66.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT67.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT68.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT69.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT7.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
@@ -82160,71 +80950,6 @@
   </programme>
   <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT7.us">
     <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213120000 +0000" stop="20261213140000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213160000 +0000" stop="20261213180000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261213180000 +0000" stop="20261213200000 +0000" channel="PPVEVENT70.us">
-    <title lang="en">No streams available at this time</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
