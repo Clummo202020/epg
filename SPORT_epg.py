@@ -9658,6 +9658,33 @@ def cyta_pl_live(records):
 
 
 
+# Cytavision (12 Dec 2026, user: Cytavision Sports 4 stayed on LFCTV until 5pm; the channel had switched to Lecce v Sassuolo at 4:55pm, 5 minutes before kick-off):
+# a live match on any Cytavision channel starts CYTA_EARLY_MINUTES before the listed start (= the kick-off), and the programme before it ends then. The kick-off
+# in the description is unchanged (it comes from the fixtures list). A match that would have to cut into something that started less than 5 minutes earlier is left.
+CYTA_EARLY_MINUTES = 5
+
+
+def cyta_early_start(records):
+    moved = 0
+    for rec in records:
+        if not str(rec.get("id", "")).startswith("CY."):
+            continue
+        evs = sorted(rec["events"], key=lambda e: e["start"])
+        for i, ev in enumerate(evs):
+            if not ev.get("live") or not re.search(r"(?i)\bvs?\.?\b", f"{ev.get('title') or ''} {ev.get('sub') or ''}"):
+                continue
+            new = ev["start"] - timedelta(minutes=CYTA_EARLY_MINUTES)
+            before = [e for e in evs[:i] if e.get("stop") and e["stop"] > new]
+            if any(e["start"] >= new for e in before):
+                continue
+            for e in before:
+                e["stop"] = new
+            ev["start"] = new
+            moved += 1
+    if moved:
+        print(f"  Cytavision: {moved} live match block(s) start {CYTA_EARLY_MINUTES} minutes before kick-off")
+
+
 def astro_trim_popup(records):
     """28 Nov 2026 (user: Astro Premier League 4 had Fulham vs Bournemouth as an 8 hour live block): on the pop-up channels (Astro Premier
     League 3 / 4 / 5) Astro lists the live match as one block that lasts until its next programme (13:55 to 22:00, or to the next morning).
@@ -11827,6 +11854,7 @@ def main():
     astro_replays(records)                          # Astro PL matches that are not live
     astro_replays_all(records)                      # the same for every other competition, checked against the fixtures list (28 Nov 2026): 'Full match replay.' (27 Nov 2026)
     astro_descriptions(records)                     # Astro sparse descriptions (27 Nov 2026)
+    cyta_early_start(records)                       # Cytavision live matches start 5 minutes before kick-off (12 Dec 2026)
     astro_trim_popup(records)                       # over-long live match blocks on Astro PL 3 / 4 / 5 (28 Nov 2026)
     astro_idle_fill(records)                        # PL 3 / 4 / 5: 'No live match scheduled' between matches (5 Nov 2026)
     records.extend(divider_records())               # country dividers '### FRANCE ###' -> DIV.FRANCE (5 Nov 2026)
