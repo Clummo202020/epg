@@ -8,7 +8,7 @@
   "seen": "2026-12-09T14:37:38+00:00"
  },
  "_timing": {
-  "updated": "2026-12-12T04:37:25Z",
+  "updated": "2026-12-12T05:07:25Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -58,8 +58,8 @@
     "max": 50
    },
    "Peacock": {
-    "n": 10,
-    "missed": 60,
+    "n": 12,
+    "missed": 58,
     "applied": true,
     "median": -10,
     "min": -80,
@@ -74,11 +74,11 @@
     "max": 0
    },
    "STAN": {
-    "n": 36,
-    "missed": 44,
+    "n": 38,
+    "missed": 42,
     "applied": true,
     "median": -10,
-    "min": -60,
+    "min": -90,
     "max": 295
    },
    "TSN": {
