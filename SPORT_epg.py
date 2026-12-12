@@ -7872,6 +7872,47 @@ def tnt5_also(m):
         return ""
 
 
+# Canadian channels (12 Dec 2026, user: Sportsnet One "LIVE: FA Women's Super League" had no sport, no teams and only "Coverage from: 12:30pm"): the epgshare listing
+# is just the competition. The same channel id and start time in the published CANADA_epg.xml.gz (USA_epg.py, TV Passport) names the teams and the sport, so a
+# soccer listing with no teams becomes title "Football. Chelsea v London City Lionesses", sub-title "FA Women's Super League"; the kick-off line comes from the
+# general pass (add_kickoff_lines_everywhere). If the CANADA guide is unavailable nothing changes.
+CANADA_GUIDE_URL = "https://raw.githubusercontent.com/Clummo202020/epg/main/CANADA_epg.xml.gz"
+_CANADA_TEAMS = None
+CA_PAIR_RE = re.compile(r"^(.+?)\s+(?:vs\.?|v)\s+(.+)$")
+
+
+def canada_teams():
+    """{(channel id, start "YYYYMMDDHHMM" UTC): "A v B"} for the soccer listings of the published CANADA guide"""
+    global _CANADA_TEAMS
+    if _CANADA_TEAMS is not None:
+        return _CANADA_TEAMS
+    _CANADA_TEAMS = {}
+    try:
+        import gzip
+        req = urllib.request.Request(CANADA_GUIDE_URL, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            root = ET.fromstring(gzip.decompress(r.read()))
+        for pr in root.findall("programme"):
+            if not any(c.text == "Soccer" for c in pr.findall("category")):
+                continue
+            mm = CA_PAIR_RE.match((pr.findtext("sub-title") or "").strip())
+            if mm:
+                _CANADA_TEAMS[(pr.get("channel", ""), pr.get("start", "")[:12])] = f"{mm.group(1).strip()} v {mm.group(2).strip()}"
+    except Exception as err:                       # never lose the guide over this
+        print(f"  NOTE: CANADA guide not available for team names ({err})")
+    return _CANADA_TEAMS
+
+
+def canada_football(cid, start, title, sub):
+    """(title, sub): "FA Women's Super League" -> "Football. Chelsea v London City Lionesses" + "FA Women's Super League" when the CANADA guide has the teams"""
+    if not cid.startswith("CA.") or sub or not title or re.search(r"\s(?:v|vs\.?)\s", title):
+        return title, sub
+    teams = canada_teams().get((cid, start.astimezone(timezone.utc).strftime("%Y%m%d%H%M")))
+    if not teams:
+        return title, sub
+    return f"Football. {teams}", title
+
+
 def add_programme(tv, cid, start, stop, title, sub, desc, live):
     title, sub, desc = tnt5_event(cid, start, stop, title, sub, desc)             # TNT Sports 5 overflow: the match on air
     if sub != "Coming up" and not re.search(r"\(\w{3} \d{1,2} \w{3},", title or ""):      # own date out of the title / sub-title / description
@@ -7887,6 +7928,7 @@ def add_programme(tv, cid, start, stop, title, sub, desc, live):
     title, sub, desc = pl_season(title, sub, desc)
     title, sub, desc = sky_titles(cid, title, sub, desc)
     title, sub, desc = tnt_placeholder(cid, title, sub, desc)
+    title, sub = canada_football(cid, start, title, sub)
     if cid == TNT5_CID and TNT_IDLE_TITLE_RE.match((title or "").strip()):       # (27 Nov 2026, user) nothing on: no "LIVE:", no Live tag
         title, live = EMPTY_FILLER_SUB, False
     title, sub, desc = nz_cricket(cid, title, sub, desc)
@@ -10071,7 +10113,10 @@ def add_idle_gap_fillers(tv):
 # standard "no schedule" block that is followed by a live programme names it instead - "Crystal Palace vs Hull City (Sun 29 Nov, 1:55pm)" with the
 # description "Next Match: Crystal Palace vs Hull City, Premier League 2026/27 - MW12. Coverage from Sun 29 Nov, 1:55pm UK time." Astro's pop-up Premier
 # League channels get the same wording from astro_matchday(). Runs on the finished guide, after the idle-gap fillers. Log: "Next Match blocks: N on M channel(s)".
-NEXT_MATCH_CHANNELS = ("SG.HubPremier", "SG.HubSports", "HK.NowSportsPL", "HK.NowSports4K", "UK.TNTSports5")   # Now Sports 4K 1-3 added 30 Nov 2026 (user)
+NEXT_MATCH_CHANNELS = ("SG.HubPremier", "SG.HubSports", "HK.NowSportsPL", "HK.NowSports4K", "UK.TNTSports5", "UK.TNTSportsUltimate")   # Now Sports 4K 1-3 added 30 Nov 2026 (user); TNT Sports Ultimate 12 Dec 2026 (user)
+ULTIMATE_CID = "UK.TNTSportsUltimate"
+ULTIMATE_IDLE_RE = re.compile(r"(?i)^This is TNT Sports Ultimate\s*$")      # 12 Dec 2026 (user): these filler blocks name the next live event (kept as they are when none is listed)
+ULTIMATE_COMP_RE = re.compile(r"^(.{3,40}?)(?::\s+|\.\s+)(.+\s(?:v|vs\.?)\s.+)$")      # "Premier League: A v B" / "Rugby Union. A v B"
 NEXT_MATCH_ROUND_RE = re.compile(r"^(.*?)\s*\((MW\d+|Round \d+|Match Week \d+)\)\s*[-\u2013]\s*(.+)$")
 
 
@@ -10081,8 +10126,8 @@ def kickoff_text(dt):
     return f"{uk:%a} {uk.day} {uk:%b}, {uk.hour % 12 or 12}:{uk:%M}{'pm' if uk.hour >= 12 else 'am'}"
 
 
-def kickoff_of(match_txt, start):
-    """the real kick-off (UTC) of "A vs B" from the fixtures list, within 5 minutes before to 45 minutes after the coverage start - or None"""
+def kickoff_of(match_txt, start, after=45):
+    """the real kick-off (UTC) of "A vs B" from the fixtures list, within 5 minutes before to `after` (45) minutes after the coverage start - or None"""
     txt = match_txt or ""
     if re.search(r"\s(?:vs?\.?)\s", txt):                 # "Premier League Xtra Select - Arsenal vs Manchester City": drop the part before the dash / full stop
         txt = re.split(r"\s+-\s+|\.\s+", txt)[-1] if re.search(r"\s+-\s+|\.\s+", txt) else txt
@@ -10101,7 +10146,7 @@ def kickoff_of(match_txt, start):
     except Exception:
         return None
     for ko, a, b, _wide in rows:
-        if not (start - timedelta(minutes=5) <= ko <= start + timedelta(minutes=45)):
+        if not (start - timedelta(minutes=5) <= ko <= start + timedelta(minutes=after)):
             continue
         xa, xb = _pl_team_key(a), _pl_team_key(b)
         if (same(ka, xa) and same(kb, xb)) or (same(ka, xb) and same(kb, xa)):
@@ -10124,7 +10169,8 @@ def add_next_match_blocks(tv):
     done = {}
     for p in tv.findall("programme"):
         cid = p.get("channel", "")
-        if cid not in lives or (p.findtext("title") or "").strip() != EMPTY_FILLER_SUB:
+        ult = cid == ULTIMATE_CID and bool(ULTIMATE_IDLE_RE.match((p.findtext("title") or "").strip()))
+        if cid not in lives or ((p.findtext("title") or "").strip() != EMPTY_FILLER_SUB and not ult):
             continue
         stop = datetime.strptime(p.get("stop"), "%Y%m%d%H%M%S %z")
         nxt = min((v for v in lives[cid] if v[0] >= stop), key=lambda v: v[0], default=None)
@@ -10140,7 +10186,12 @@ def add_next_match_blocks(tv):
             label = "Next Match" if re.search(r"\sv(?:s\.?)?\s", match_txt) else "Next Live Event"
         if cid == "UK.TNTSports5":                          # 1 Dec 2026 (user): the overflow channel names its next event, whatever the sport
             label = "Next Event"
-        ko = kickoff_of(match_txt, nxt[0])
+        if ult:                                             # 12 Dec 2026 (user): "Premier League: A v B" -> "A v B" + "Premier League"; no two sides -> "Next Live Event"
+            mu = ULTIMATE_COMP_RE.match(match_txt)
+            if mu:
+                match_txt, extra = mu.group(2).strip(), (extra or mu.group(1).strip())
+            label = "Next Match" if re.search(r"\s(?:v|vs\.?)\s", match_txt) else "Next Live Event"
+        ko = kickoff_of(match_txt, nxt[0], 150 if ult else 45)      # TNT Sports Ultimate starts its coverage up to 90 minutes before kick-off (12 Dec 2026, user: 5:30pm coverage, 7pm kick-off)
         when_txt = kickoff_text(ko) if ko else kickoff_text(nxt[0])
         tail = f"{when_txt.replace(', ', ', Kick Off ', 1)}." if ko else f"Coverage from {when_txt}."          # no kick-off known: the coverage start
         p.find("title").text = f"{match_txt} ({when_txt})"
