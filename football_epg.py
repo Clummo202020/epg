@@ -1681,6 +1681,15 @@ def monomax_channel(matches):
                            MONOMAX_COMPS, MONOMAX_IDLE, comp_in_title=False)
 
 
+# PPV Events (12 Dec 2026, user): ONE generic guide channel shared by all the "PPV Events" streams (no per-event listings). New id token w3jv.
+PPV_CHANNEL = True
+PPV_ID = "PPVEvents.w3jv"
+PPV_NAME = "PPV Events streams"
+PPV_TITLE = "Pay Per View Event"
+PPV_DESC = ("Pay Per View events are live at event time only. "
+            "Scroll the PPV Events channels to find the event you want.")
+
+
 # Coupang Play (20 Nov 2026, user): South Korean streaming service showing Premier League matches (LiveOnSat lists
 # "Coupang Play OTT" on every Premier League fixture). ONE guide channel, built like Premier League+: a block at every
 # Premier League kick-off listing that slot's matches; no 3pm blackout (not a UK service). New id CoupangPlay.m3zt (token like the other .x8vn / .4mwd ids).
@@ -2292,6 +2301,8 @@ def build_channels(matches, english, suffix, english_only):
         else:                                          # no matches in range: plain blocks, same id
             channels.append(dummy_channel(f"{MONOMAX_ID}{suffix}", MONOMAX_NAME,
                                           "Live at event time only.", MONOMAX_IDLE))
+    if PPV_CHANNEL:
+        channels.append(dummy_channel(f"{PPV_ID}{suffix}", PPV_NAME, PPV_TITLE, PPV_DESC))
     if COUPANG_CHANNEL:
         cp = coupang_channel(matches) if COUPANG_LIST_MATCHES else None
         if cp:
