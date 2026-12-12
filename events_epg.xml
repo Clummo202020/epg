@@ -1861,39 +1861,39 @@
     <display-name lang="en">US (Paramount 008) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount009.us">
-    <display-name lang="en">English Football League: Sheffield United vs Burnley @ Dec 12 9:50 AM :Paramount+ 09</display-name>
+    <display-name lang="en">US (Paramount 009) | Sheffield United vs. Burnley (2026-12-12 10:50:15)</display-name>
     <display-name lang="en">US (Paramount 009) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount010.us">
-    <display-name lang="en">English Football League: Cardiff City vs Southampton @ Dec 12 9:50 AM :Paramount+ 10</display-name>
+    <display-name lang="en">US (Paramount 010) | Cardiff City vs. Southampton (2026-12-12 10:50:20)</display-name>
     <display-name lang="en">US (Paramount 010) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount011.us">
-    <display-name lang="en">Serie A: Lecce vs Sassuolo @ Dec 12 11:50 AM :Paramount+ 11</display-name>
+    <display-name lang="en">US (Paramount 011) | Lecce vs. Sassuolo (2026-12-12 12:50:00)</display-name>
     <display-name lang="en">US (Paramount 011) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount012.us">
-    <display-name lang="en">Serie A: Como vs Bologna @ Dec 12 2:00 PM :Paramount+ 12</display-name>
+    <display-name lang="en">US (Paramount 012) | Como vs. Bologna (2026-12-12 15:00:00)</display-name>
     <display-name lang="en">US (Paramount 012) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount013.us">
-    <display-name lang="en">UFC: UFC 335 English @ Dec 12 4:00 PM :Paramount+ 13</display-name>
+    <display-name lang="en">US (Paramount 013) | UFC 335: English (2026-12-12 17:00:00)</display-name>
     <display-name lang="en">US (Paramount 013) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount014.us">
-    <display-name lang="en">UFC: UFC 335 em Português @ Dec 12 4:00 PM :Paramount+ 14</display-name>
+    <display-name lang="en">US (Paramount 014) | UFC 335 em Português (2026-12-12 17:00:05)</display-name>
     <display-name lang="en">US (Paramount 014) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount015.us">
-    <display-name lang="en">UFC: UFC 335 en Español @ Dec 12 4:00 PM :Paramount+ 15</display-name>
+    <display-name lang="en">US (Paramount 015) | UFC 335 en Español (2026-12-12 17:00:10)</display-name>
     <display-name lang="en">US (Paramount 015) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount016.us">
-    <display-name lang="en">PBR: Unleash The Beast: PBR Manchester Day 2 @ Dec 12 8:00 PM :Paramount+ 16</display-name>
+    <display-name lang="en">US (Paramount 016) | PBR Manchester Day 2 (2026-12-12 21:00:00)</display-name>
     <display-name lang="en">US (Paramount 016) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount017.us">
-    <display-name lang="en">UFC: UFC 335 Multiview @ Dec 12 9:00 PM :Paramount+ 17</display-name>
+    <display-name lang="en">US (Paramount 017) | UFC 335: Multiview (2026-12-12 22:00:00)</display-name>
     <display-name lang="en">US (Paramount 017) [Main IPTV]</display-name>
   </channel>
   <channel id="MParamount018.us">
@@ -5076,6 +5076,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213132500 +0000" stop="20261213152500 +0000" channel="AppleMLS001.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="AppleMLS002.us">
     <title lang="en">Next Event: MLS La Previa⁩ (Spanish) (Sat 12 Dec, 10:25pm)</title>
     <sub-title lang="en">MLS</sub-title>
@@ -5152,6 +5157,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213112500 +0000" stop="20261213132500 +0000" channel="AppleMLS002.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213132500 +0000" stop="20261213152500 +0000" channel="AppleMLS002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5561,6 +5571,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213132500 +0000" stop="20261213152500 +0000" channel="AppleMLS007.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="AppleMLS008.us">
     <title lang="en">Next Event: MLS El Resumen⁩ (Spanish) (Sun 13 Dec, 4:25am)</title>
     <sub-title lang="en">MLS</sub-title>
@@ -5640,6 +5655,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213112500 +0000" stop="20261213132500 +0000" channel="AppleMLS008.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213132500 +0000" stop="20261213152500 +0000" channel="AppleMLS008.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -6395,6 +6415,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="CASOCCERPPV18.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="CASOCCERPPV19.ca">
     <title lang="en">Next Event: PGA Tour Golf (Sat 12 Dec, 9pm)</title>
     <sub-title lang="en">PGA Tour</sub-title>
@@ -6626,6 +6651,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="CASOCCERPPV21.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="CASOCCERPPV22.ca">
     <title lang="en">Next Game: NHL. Penguins vs Lightning (Sat 12 Dec, 8:30pm)</title>
     <sub-title lang="en">NHL</sub-title>
@@ -6701,6 +6731,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="CASOCCERPPV22.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="CASOCCERPPV22.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -6846,6 +6881,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="CASOCCERPPV24.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="CASOCCERPPV25.ca">
     <title lang="en">Next up: LIVE – Stoke vs West Brom (12:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -6917,6 +6957,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="CASOCCERPPV25.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -7728,6 +7773,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213111500 +0000" stop="20261213131500 +0000" channel="ESPNPPV10.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213131500 +0000" stop="20261213151500 +0000" channel="ESPNPPV10.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -12622,6 +12672,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="ESPNPPV71.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="ESPNPPV72.us">
     <title lang="en">Next Match: Basketball. Marshall vs Kent State (Sat 12 Dec, 8:30pm)</title>
     <desc lang="en">Basketball. Marshall vs Kent State. NCAA Women's Basketball. Starts Sat 12 Dec, 8:30pm UK time.</desc>
@@ -12695,6 +12750,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="ESPNPPV72.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="ESPNPPV73.us">
     <title lang="en">Next Match: Harding vs Slippery Rock (Semifinal) (Sat 12 Dec, 8:30pm)</title>
     <desc lang="en">Harding vs Slippery Rock (Semifinal). Starts Sat 12 Dec, 8:30pm UK time.</desc>
@@ -12764,6 +12824,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="ESPNPPV73.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="ESPNPPV73.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14155,6 +14220,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="ESPNPPV90.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="MParamount001.us">
     <title lang="en">Next up: LIVE – Preston North End vs Middlesbrough (12:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -14226,6 +14296,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="MParamount001.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="MParamount001.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14305,6 +14380,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="MParamount002.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="MParamount003.us">
     <title lang="en">Next up: LIVE – Chesterfield vs Grimsby Town (12:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -14376,6 +14456,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="MParamount003.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="MParamount003.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -15066,40 +15151,46 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="MParamount013.us">
-    <title lang="en">Next Event: MMA. UFC 335 English (Sat 12 Dec, 10pm)</title>
-    <desc lang="en">MMA. UFC 335 English. Starts Sat 12 Dec, 10pm UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: English (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: English. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="MParamount013.us">
-    <title lang="en">Next Event: MMA. UFC 335 English (Sat 12 Dec, 10pm)</title>
-    <desc lang="en">MMA. UFC 335 English. Starts Sat 12 Dec, 10pm UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: English (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: English. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="MParamount013.us">
-    <title lang="en">Next Event: MMA. UFC 335 English (Sat 12 Dec, 10pm)</title>
-    <desc lang="en">MMA. UFC 335 English. Starts Sat 12 Dec, 10pm UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: English (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: English. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="MParamount013.us">
-    <title lang="en">Next Event: MMA. UFC 335 English (Sat 12 Dec, 10pm)</title>
-    <desc lang="en">MMA. UFC 335 English. Starts Sat 12 Dec, 10pm UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: English (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: English. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="MParamount013.us">
-    <title lang="en">Next up: LIVE – MMA. UFC 335 English (10pm)</title>
+    <title lang="en">Next up: LIVE – MMA. UFC 335: English (10pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. MMA. UFC 335 English starts at 10pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. MMA. UFC 335: English starts at 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="MParamount013.us">
-    <title lang="en">🔴 LIVE: MMA. UFC 335 English</title>
-    <desc lang="en">MMA. UFC 335 English. Starts Sat 12 Dec, 10pm UK time.</desc>
+    <title lang="en">🔴 LIVE: MMA. UFC 335: English</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: English. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="MParamount013.us">
-    <title lang="en">🔴 LIVE: MMA. UFC 335 English</title>
-    <desc lang="en">MMA. UFC 335 English. Starts Sat 12 Dec, 10pm UK time.</desc>
+    <title lang="en">🔴 LIVE: MMA. UFC 335: English</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: English. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
@@ -15140,21 +15231,25 @@
   </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="MParamount014.us">
     <title lang="en">Next Event: MMA. UFC 335 em Português (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 em Português. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="MParamount014.us">
     <title lang="en">Next Event: MMA. UFC 335 em Português (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 em Português. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="MParamount014.us">
     <title lang="en">Next Event: MMA. UFC 335 em Português (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 em Português. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="MParamount014.us">
     <title lang="en">Next Event: MMA. UFC 335 em Português (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 em Português. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
@@ -15166,12 +15261,14 @@
   </programme>
   <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="MParamount014.us">
     <title lang="en">🔴 LIVE: MMA. UFC 335 em Português</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 em Português. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="MParamount014.us">
     <title lang="en">🔴 LIVE: MMA. UFC 335 em Português</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 em Português. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
@@ -15213,21 +15310,25 @@
   </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="MParamount015.us">
     <title lang="en">Next Event: MMA. UFC 335 en Español (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 en Español. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="MParamount015.us">
     <title lang="en">Next Event: MMA. UFC 335 en Español (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 en Español. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="MParamount015.us">
     <title lang="en">Next Event: MMA. UFC 335 en Español (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 en Español. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="MParamount015.us">
     <title lang="en">Next Event: MMA. UFC 335 en Español (Sat 12 Dec, 10pm)</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 en Español. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
@@ -15239,12 +15340,14 @@
   </programme>
   <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="MParamount015.us">
     <title lang="en">🔴 LIVE: MMA. UFC 335 en Español</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 en Español. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213010000 +0000" channel="MParamount015.us">
     <title lang="en">🔴 LIVE: MMA. UFC 335 en Español</title>
+    <sub-title lang="en">UFC</sub-title>
     <desc lang="en">MMA. UFC 335 en Español. Starts Sat 12 Dec, 10pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
@@ -15285,68 +15388,68 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="MParamount016.us">
-    <title lang="en">Next Event: Unleash The Beast: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">Next Event: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="MParamount016.us">
-    <title lang="en">Next Event: Unleash The Beast: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">Next Event: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="MParamount016.us">
-    <title lang="en">Next Event: Unleash The Beast: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">Next Event: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="MParamount016.us">
-    <title lang="en">Next Event: Unleash The Beast: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">Next Event: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="MParamount016.us">
-    <title lang="en">Next Event: Unleash The Beast: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">Next Event: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="MParamount016.us">
-    <title lang="en">Next Event: Unleash The Beast: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">Next Event: PBR Manchester Day 2 (Sun 13 Dec, 2am)</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="MParamount016.us">
-    <title lang="en">Next up: LIVE – Unleash The Beast: PBR Manchester Day 2 (2am)</title>
+    <title lang="en">Next up: LIVE – PBR Manchester Day 2 (2am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Unleash The Beast: PBR Manchester Day 2 starts at 2am UK time.</desc>
+    <desc lang="en">Next up: LIVE. PBR Manchester Day 2 starts at 2am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213020000 +0000" stop="20261213040000 +0000" channel="MParamount016.us">
-    <title lang="en">🔴 LIVE: Unleash The Beast: PBR Manchester Day 2</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">🔴 LIVE: PBR Manchester Day 2</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261213040000 +0000" stop="20261213060000 +0000" channel="MParamount016.us">
-    <title lang="en">🔴 LIVE: Unleash The Beast: PBR Manchester Day 2</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">🔴 LIVE: PBR Manchester Day 2</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="MParamount016.us">
-    <title lang="en">🔴 LIVE: Unleash The Beast: PBR Manchester Day 2</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">🔴 LIVE: PBR Manchester Day 2</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261213080000 +0000" stop="20261213100000 +0000" channel="MParamount016.us">
-    <title lang="en">🔴 LIVE: Unleash The Beast: PBR Manchester Day 2</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">🔴 LIVE: PBR Manchester Day 2</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261213100000 +0000" stop="20261213120000 +0000" channel="MParamount016.us">
-    <title lang="en">🔴 LIVE: Unleash The Beast: PBR Manchester Day 2</title>
-    <desc lang="en">Unleash The Beast: PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
+    <title lang="en">🔴 LIVE: PBR Manchester Day 2</title>
+    <desc lang="en">PBR Manchester Day 2. Starts Sun 13 Dec, 2am UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
@@ -15356,55 +15459,64 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="MParamount017.us">
-    <title lang="en">Next Event: MMA. UFC 335 Multiview (Sun 13 Dec, 3am)</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: Multiview (Sun 13 Dec, 3am)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212140000 +0000" stop="20261212160000 +0000" channel="MParamount017.us">
-    <title lang="en">Next Event: MMA. UFC 335 Multiview (Sun 13 Dec, 3am)</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: Multiview (Sun 13 Dec, 3am)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212160000 +0000" stop="20261212180000 +0000" channel="MParamount017.us">
-    <title lang="en">Next Event: MMA. UFC 335 Multiview (Sun 13 Dec, 3am)</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: Multiview (Sun 13 Dec, 3am)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212180000 +0000" stop="20261212200000 +0000" channel="MParamount017.us">
-    <title lang="en">Next Event: MMA. UFC 335 Multiview (Sun 13 Dec, 3am)</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: Multiview (Sun 13 Dec, 3am)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212200000 +0000" stop="20261212220000 +0000" channel="MParamount017.us">
-    <title lang="en">Next Event: MMA. UFC 335 Multiview (Sun 13 Dec, 3am)</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: Multiview (Sun 13 Dec, 3am)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261212220000 +0000" stop="20261213000000 +0000" channel="MParamount017.us">
-    <title lang="en">Next Event: MMA. UFC 335 Multiview (Sun 13 Dec, 3am)</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: Multiview (Sun 13 Dec, 3am)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213000000 +0000" stop="20261213020000 +0000" channel="MParamount017.us">
-    <title lang="en">Next Event: MMA. UFC 335 Multiview (Sun 13 Dec, 3am)</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">Next Event: MMA. UFC 335: Multiview (Sun 13 Dec, 3am)</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213020000 +0000" stop="20261213030000 +0000" channel="MParamount017.us">
-    <title lang="en">Next up: LIVE – MMA. UFC 335 Multiview (3am)</title>
+    <title lang="en">Next up: LIVE – MMA. UFC 335: Multiview (3am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. MMA. UFC 335 Multiview starts at 3am UK time.</desc>
+    <desc lang="en">Next up: LIVE. MMA. UFC 335: Multiview starts at 3am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213030000 +0000" stop="20261213050000 +0000" channel="MParamount017.us">
-    <title lang="en">🔴 LIVE: MMA. UFC 335 Multiview</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">🔴 LIVE: MMA. UFC 335: Multiview</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
   <programme start="20261213050000 +0000" stop="20261213060000 +0000" channel="MParamount017.us">
-    <title lang="en">🔴 LIVE: MMA. UFC 335 Multiview</title>
-    <desc lang="en">MMA. UFC 335 Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
+    <title lang="en">🔴 LIVE: MMA. UFC 335: Multiview</title>
+    <sub-title lang="en">UFC</sub-title>
+    <desc lang="en">MMA. UFC 335: Multiview. Starts Sun 13 Dec, 3am UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
@@ -15501,6 +15613,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="MParamount018.us">
+    <title lang="en">🔴 LIVE: Lazio vs Roma</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Lazio vs Roma. Serie A. Starts Sun 13 Dec, 11:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213143000 +0000" channel="MParamount018.us">
     <title lang="en">🔴 LIVE: Lazio vs Roma</title>
     <sub-title lang="en">Serie A</sub-title>
     <desc lang="en">Lazio vs Roma. Serie A. Starts Sun 13 Dec, 11:30am UK time.</desc>
@@ -21751,6 +21870,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213131500 +0000" stop="20261213151500 +0000" channel="MPeacock006.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="MPeacock007.us">
     <title lang="en">Next Match: Ipswich Town vs Newcastle (Sat 12 Dec, 3pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -22045,6 +22169,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="MPeacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="MPeacock010.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -35752,6 +35881,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="NBA3.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="NBA4.uk">
     <title lang="en">Next Game: NBA. Golden State Warriors @ Cleveland Cavaliers (Sun 13 Dec, 1am)</title>
     <sub-title lang="en">NBA</sub-title>
@@ -36073,6 +36207,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="NBA7.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="NBA7.uk">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -37328,6 +37467,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="PDCEvent1.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="PDCEvent2.uk">
     <title lang="en">Next Event: 2026/27 World Championships (Sat 12 Dec, 7pm)</title>
     <sub-title lang="en">PDC Darts</sub-title>
@@ -37408,6 +37552,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="PDCEvent2.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="Paramount001.us">
     <title lang="en">Next up: LIVE – Preston North End vs Middlesbrough (12:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -37479,6 +37628,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="Paramount001.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="Paramount001.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -37558,6 +37712,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="Paramount002.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="Paramount003.us">
     <title lang="en">Next up: LIVE – Chesterfield vs Grimsby Town (12:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -37629,6 +37788,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="Paramount003.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="Paramount003.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -38781,6 +38945,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="Paramount018.us">
+    <title lang="en">🔴 LIVE: Lazio vs Roma</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Lazio vs Roma. Serie A. Starts Sun 13 Dec, 11:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213143000 +0000" channel="Paramount018.us">
     <title lang="en">🔴 LIVE: Lazio vs Roma</title>
     <sub-title lang="en">Serie A</sub-title>
     <desc lang="en">Lazio vs Roma. Serie A. Starts Sun 13 Dec, 11:30am UK time.</desc>
@@ -44959,6 +45130,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213131500 +0000" stop="20261213151500 +0000" channel="Peacock006.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="Peacock007.us">
     <title lang="en">Next Match: Ipswich Town vs Newcastle (Sat 12 Dec, 3pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -45253,6 +45429,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="Peacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="Peacock010.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -51822,6 +52003,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="SN007.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="SN008.ca">
     <title lang="en">Next Game: NHL. Winnipeg Jets @ Minnesota Wild (Sat 12 Dec, 8:30pm)</title>
     <sub-title lang="en">NHL</sub-title>
@@ -51897,6 +52083,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="SN008.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="SN008.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -52458,6 +52649,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="SN015.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="SN015.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -53096,6 +53292,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213111500 +0000" stop="20261213131500 +0000" channel="SN023.ca">
+    <title lang="en">🔴 LIVE: PSV Eindhoven vs Telstar</title>
+    <sub-title lang="en">Eredivisie</sub-title>
+    <desc lang="en">PSV Eindhoven vs Telstar. Eredivisie. Starts Sun 13 Dec, 11:15am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261213131500 +0000" stop="20261213141500 +0000" channel="SN023.ca">
     <title lang="en">🔴 LIVE: PSV Eindhoven vs Telstar</title>
     <sub-title lang="en">Eredivisie</sub-title>
     <desc lang="en">PSV Eindhoven vs Telstar. Eredivisie. Starts Sun 13 Dec, 11:15am UK time.</desc>
@@ -53873,6 +54076,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="TSN009.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261212120000 +0000" stop="20261212140000 +0000" channel="TSN010.ca">
     <title lang="en">Next Match: NCAA Women's Hockey: Vermont vs Dartmouth (Sat 12 Dec, 9pm)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -54262,6 +54470,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261213113000 +0000" stop="20261213133000 +0000" channel="TSN014.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213153000 +0000" channel="TSN014.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
