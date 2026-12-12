@@ -9871,22 +9871,22 @@ def build_xmltv(records, suffix, minutes):
             if cid.startswith("CY.") and CY_MOTORVISION.match(title or ""):   # (27 Nov 2026, user) Cytavision Sports 6's loop
                 title, sub = "Motorvision TV", "Motorsport and motoring programming"
                 about = ("Programming from Motorvision TV, the motorsport and motoring channel: racing series, car and motorcycle "
-                         "features, stunt and extreme-sports shows and documentaries. Shown as scheduled programming rather than live coverage.")
+                         "features, stunt and extreme-sports shows and documentaries.")
                 ev["no_lead"], ev["never_live"], ev["live"] = True, True, False
             if cid.startswith("CY.") and CY_HORSE_TV.match(title or ""):      # Cytavision Sports 7's loop (27 Nov 2026, user)
                 title, sub = "Horse TV", "Horse racing and equestrian programming"
                 about = ("Programming from Horse TV, the horse racing and equestrian channel: race replays, form and tipping shows, "
-                         "interviews, training and horse-world features. Shown as scheduled programming rather than live coverage.")
+                         "interviews, training and horse-world features.")
                 ev["no_lead"], ev["never_live"], ev["live"] = True, True, False
             if cid.startswith("CY.") and CY_REAL_MADRID_TV.match(title or ""):   # Cytavision Sports 8's loop (27 Nov 2026, user)
                 title, sub = "Real Madrid TV", "Club channel programming"
                 about = ("Programming from Real Madrid TV, Real Madrid's club channel: typically match replays, classic games, features and "
-                         "interviews with players and staff. Shown as scheduled programming rather than live coverage.")
+                         "interviews with players and staff.")
                 ev["no_lead"], ev["never_live"], ev["live"] = True, True, False
             if cid.startswith("CY.") and CY_MILAN_TV.match(title or ""):       # Cytavision Sports 2's loop (27 Nov 2026, user)
                 title, sub = "Milan TV", "Club channel programming"
                 about = ("Programming from Milan TV, AC Milan's club channel: typically match replays, classic games, features and "
-                         "interviews with players and staff. Shown as scheduled programming rather than live coverage.")
+                         "interviews with players and staff.")
                 ev["no_lead"], ev["never_live"], ev["live"] = True, True, False
             club_tv = CY_CLUB_TV.match(title or "") if cid.startswith("CY.") else None
             if club_tv:                                      # Cytavision's club channels (27 Nov 2026, user)
@@ -10016,11 +10016,11 @@ CY_CLUB_TV = re.compile(r"(?i)^\s*(?P<club>man(?:chester)?\.? ?utd|liverpool)\s+
 CY_CLUB_TV_NAMES = {
     "man utd": ("MUTV", "Manchester United",
                 "Programming from MUTV, Manchester United's club channel: typically archive match replays, classic games, features and "
-                "interviews with players and staff. Shown as scheduled programming rather than live coverage."),
+                "interviews with players and staff."),
     "manchester utd": ("MUTV", "Manchester United", ""), "man. utd": ("MUTV", "Manchester United", ""),
     "liverpool": ("LFCTV", "Liverpool",
                   "Programming from LFCTV, Liverpool's club channel: typically archive match replays, classic games, features and "
-                  "interviews with players and staff. Shown as scheduled programming rather than live coverage."),
+                  "interviews with players and staff."),
 }
 CY_CLUB_TV_NAMES["manchester utd"] = CY_CLUB_TV_NAMES["man. utd"] = CY_CLUB_TV_NAMES["man utd"]
 CY_CLUB_TV_NAMES["manutd"] = CY_CLUB_TV_NAMES["man utd"]
