@@ -7,8 +7,20 @@
   "name": "Live | India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women | all | 8K EXCLUSIVE | CA: SOCCER PPV 2",
   "seen": "2026-12-09T14:37:38+00:00"
  },
+ "CASOCCERPPV3.ca": {
+  "name": "Live | ACC Women's U19 Asia Cup 2026 - 4th Match - Bangladesh Women U19 vs Sri Lanka Women U19 | all | 8K EXCLUSIVE | CA: SOCCER PPV 3",
+  "seen": "2026-12-12T12:37:34+00:00"
+ },
+ "CASOCCERPPV4.ca": {
+  "name": "Live | Big Bash League 2026-27 - 1st Match - Melbourne Renegades vs Perth Scorchers | all | 8K EXCLUSIVE | CA: SOCCER PPV 4",
+  "seen": "2026-12-12T12:37:34+00:00"
+ },
+ "CASOCCERPPV5.ca": {
+  "name": "Live | Qatar T100 Final - Men's | all | 8K EXCLUSIVE | CA: SOCCER PPV 5",
+  "seen": "2026-12-12T12:37:34+00:00"
+ },
  "_timing": {
-  "updated": "2026-12-12T12:07:24Z",
+  "updated": "2026-12-12T12:37:18Z",
   "groups": {
    "AppleMLS": {
     "n": 6,
@@ -19,14 +31,20 @@
     "max": -5
    },
    "CASOCCERPPV": {
-    "n": 0,
-    "missed": 11,
-    "applied": true
+    "n": 11,
+    "missed": 12,
+    "applied": true,
+    "median": 48,
+    "min": 30,
+    "max": 60
    },
    "ESPNPPV": {
-    "n": 0,
-    "missed": 5,
-    "applied": false
+    "n": 15,
+    "missed": 68,
+    "applied": false,
+    "median": -10,
+    "min": -30,
+    "max": 0
    },
    "MLB": {
     "n": 0,
@@ -34,7 +52,7 @@
     "applied": false
    },
    "NBA": {
-    "n": 2,
+    "n": 8,
     "missed": 0,
     "applied": false,
     "median": 0,
@@ -42,7 +60,7 @@
     "max": 0
    },
    "NFL": {
-    "n": 15,
+    "n": 14,
     "missed": 0,
     "applied": false,
     "median": 0,
@@ -58,27 +76,27 @@
     "max": -120
    },
    "Paramount": {
-    "n": 97,
-    "missed": 106,
+    "n": 60,
+    "missed": 46,
     "applied": true,
     "median": 50,
     "min": -70,
     "max": 50
    },
    "Peacock": {
-    "n": 24,
-    "missed": 117,
+    "n": 12,
+    "missed": 61,
     "applied": true,
     "median": -10,
     "min": -80,
     "max": 0
    },
    "SN": {
-    "n": 8,
-    "missed": 3,
+    "n": 19,
+    "missed": 4,
     "applied": true,
     "median": 0,
-    "min": 0,
+    "min": -430,
     "max": 0
    },
    "STAN": {
@@ -90,8 +108,8 @@
     "max": 295
    },
    "TSN": {
-    "n": 7,
-    "missed": 36,
+    "n": 8,
+    "missed": 25,
     "applied": true,
     "median": -12,
     "min": -30,
@@ -99,14 +117,21 @@
    },
    "UEFA": {
     "n": 0,
-    "missed": 35,
+    "missed": 6,
     "applied": false
    }
   },
   "check": {
-   "compared": 57,
-   "differ": 0,
-   "examples": []
+   "compared": 66,
+   "differ": 1,
+   "examples": [
+    {
+     "match": "Crystal Palace vs. Manchester City",
+     "ours": "2026-12-13T19:00Z",
+     "liveonsat": "2026-12-13T12:00Z",
+     "source": "Premier League"
+    }
+   ]
   }
  }
 }
