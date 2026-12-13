@@ -43,7 +43,7 @@ def snap(page, name):
 def sign_in(page):
     page.goto(BASE, wait_until="domcontentloaded")
     try:
-        page.wait_for_selector("input[type=password], text=Playlist manager", timeout=30000)
+        page.locator("input[type=password]").or_(page.get_by_text("Playlist manager")).first.wait_for(timeout=30000)
     except PWTimeout:
         pass
     time.sleep(2)
