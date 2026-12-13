@@ -1,0 +1,35 @@
+name: PlaylistLabs force refresh
+
+# Started by cron-job.org (like the guide workflows) or by hand with "Run workflow".
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: playlistlabs-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install the browser
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+      - name: Force refresh the external EPG sources
+        env:
+          PLAYLISTLABS_EMAIL: ${{ secrets.PLAYLISTLABS_EMAIL }}
+          PLAYLISTLABS_PASSWORD: ${{ secrets.PLAYLISTLABS_PASSWORD }}
+        run: python playlistlabs_refresh.py
+      - name: Keep the screenshot if it failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playlistlabs-debug
+          path: debug/
+          retention-days: 3
