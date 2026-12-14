@@ -3483,8 +3483,19 @@ def cyta_json(path, params):
     return data
 
 
+# Cytavision Sports 4K 1 / 4K 2 (14 Dec 2026, user): Cyta's guide names them "CVSPORTS 4K1" / "CVSPORTS 4K2" (no "Cyta" in the name, so the keyword filter
+# missed them). They carry their own Premier League / UEFA matches. New ids end with the fixed token gy2e (CY.CytavisionSports4K1.gy2e); a plain "4K" must not
+# be stripped, or they would collide with Cytavision Sports 1 / 2.
+CY_4K_TOKEN = "gy2e"
+CY_4K_RAW = re.compile(r"(?i)^\s*cv\s*sports\s*4k\s*(\d)\s*$")
+CY_4K_NAME = re.compile(r"(?i)^\s*cytavision\s+sports\s+4k\s*(\d)\s*$")
+
+
 def cyta_part(name):
     """'Cytavision Sports 1 HD' / 'Cyta Vision Sports 1' -> 'CytavisionSports1' (steady ids)."""
+    m4 = CY_4K_NAME.match(name)
+    if m4:
+        return f"CytavisionSports4K{m4.group(1)}.{CY_4K_TOKEN}"
     n = re.sub(r"\s*\b(hd|uhd|4k)\b", "", name, flags=re.I)
     n = re.sub(r"(?i)^cyta\s*vision", "Cytavision", n.strip())
     n = re.sub(r"(?i)\bsport\b", "Sports", n)
@@ -3514,6 +3525,9 @@ def fetch_cyprus(days, keywords, details=True, debug=False):
         cid = c.get("id") or c.get("channelId")
         name = re.sub(r"\s+", " ", str(c.get("name") or c.get("title") or "")).strip()
         name = re.sub(r"\s*\b(HD|UHD)\b", "", name).strip() or name      # 'Cytavision Sports 1 HD' -> '... 1'
+        m4 = CY_4K_RAW.match(name)
+        if m4:
+            name = f"Cytavision Sports 4K {m4.group(1)}"       # 14 Dec 2026 (user): Cyta's "CVSPORTS 4K1" / "4K2"
         if name.lower() == "premier league":
             name = "Cytavision Sports Premier League"     # 28 Nov 2026 (user): Cyta now lists it as plain "Premier League" (id CY.CytavisionSportsPremierLeague)
         if "real time" in name.lower() or "realtime" in name.lower():
