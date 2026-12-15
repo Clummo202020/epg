@@ -1670,8 +1670,8 @@ MONOMAX_CHANNEL = True
 MONOMAX_ID = "MonoMaxPremierLeague.g4xr"
 MONOMAX_NAME = "MonoMax Premier League streams"
 MONOMAX_COMPS = ["Premier League"]
-MONOMAX_IDLE = ("MonoMax Premier League broadcasts Premier League matches. This is a streaming service so there is no TV Guide. "
-                "Scroll the MonoMax Premier League channels to find the game you want.")
+MONOMAX_IDLE = ("MonoMax Premier League broadcasts Premier League matches. This is a streaming service from Thailand so there is no TV Guide. "
+                "Commentary is in English. Scroll the MonoMax Premier League channels to find the game you want.")
 
 
 def monomax_channel(matches):
