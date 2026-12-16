@@ -5406,6 +5406,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261217203000 +0000" stop="20261217223000 +0000" channel="MParamount007.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="MParamount008.us">
     <title lang="en">🔴 LIVE: Bayern vs Barcelona</title>
     <sub-title lang="en">UEFA Women's Champions League</sub-title>
@@ -6461,10 +6466,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217203000 +0000" channel="MParamount022.us">
-    <title lang="en">Next up: LIVE – Crvena Zvezda vs Trabzonspor (Thu 17 Dec, 8:30pm)</title>
+    <title lang="en">Next up: LIVE – Crvena Zvezda vs Trabzonspor (8:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Crvena Zvezda vs Trabzonspor starts Thu 17 Dec, 8:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Crvena Zvezda vs Trabzonspor starts at 8:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217203000 +0000" stop="20261217223000 +0000" channel="MParamount022.us">
+    <title lang="en">🔴 LIVE: Crvena Zvezda vs Trabzonspor</title>
+    <desc lang="en">Crvena Zvezda vs Trabzonspor. Starts Thu 17 Dec, 8:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="MParamount023.us">
     <title lang="en">Next Match: Atalanta vs Mjällby (Thu 17 Dec, 8pm)</title>
@@ -25492,6 +25503,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261217203000 +0000" stop="20261217223000 +0000" channel="Paramount007.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="Paramount008.us">
     <title lang="en">🔴 LIVE: Bayern vs Barcelona</title>
     <sub-title lang="en">UEFA Women's Champions League</sub-title>
@@ -26547,10 +26563,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217203000 +0000" channel="Paramount022.us">
-    <title lang="en">Next up: LIVE – Crvena Zvezda vs Trabzonspor (Thu 17 Dec, 8:30pm)</title>
+    <title lang="en">Next up: LIVE – Crvena Zvezda vs Trabzonspor (8:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Crvena Zvezda vs Trabzonspor starts Thu 17 Dec, 8:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Crvena Zvezda vs Trabzonspor starts at 8:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217203000 +0000" stop="20261217223000 +0000" channel="Paramount022.us">
+    <title lang="en">🔴 LIVE: Crvena Zvezda vs Trabzonspor</title>
+    <desc lang="en">Crvena Zvezda vs Trabzonspor. Starts Thu 17 Dec, 8:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="Paramount023.us">
     <title lang="en">Next Match: Atalanta vs Mjällby (Thu 17 Dec, 8pm)</title>
