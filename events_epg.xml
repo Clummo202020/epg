@@ -5581,6 +5581,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261218093000 +0000" stop="20261218113000 +0000" channel="MParamount022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="MParamount023.us">
     <title lang="en">Next Match: Atalanta vs Mjällby (Thu 17 Dec, 8pm)</title>
     <sub-title lang="en">UEFA Conference League</sub-title>
@@ -11093,10 +11098,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218080000 +0000" stop="20261218093000 +0000" channel="MPeacock008.us">
-    <title lang="en">Next up: LIVE – Skiing. Women's Super-G: St. Moritz (Fri 18 Dec, 9:30am)</title>
+    <title lang="en">Next up: LIVE – Skiing. Women's Super-G: St. Moritz (9:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Skiing. Women's Super-G: St. Moritz starts Fri 18 Dec, 9:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Skiing. Women's Super-G: St. Moritz starts at 9:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218093000 +0000" stop="20261218113000 +0000" channel="MPeacock008.us">
+    <title lang="en">🔴 LIVE: Skiing. Women's Super-G: St. Moritz</title>
+    <desc lang="en">Skiing. Women's Super-G: St. Moritz. Starts Fri 18 Dec, 9:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="MPeacock009.us">
     <title lang="en">Next Event: Skiing. Men's Super-G: Val Gardena (Fri 18 Dec, 11am)</title>
@@ -17249,6 +17260,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218073000 +0000" stop="20261218093000 +0000" channel="MSTAN04.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218093000 +0000" stop="20261218113000 +0000" channel="MSTAN04.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -24804,6 +24820,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261218093000 +0000" stop="20261218113000 +0000" channel="Paramount022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="Paramount023.us">
     <title lang="en">Next Match: Atalanta vs Mjällby (Thu 17 Dec, 8pm)</title>
     <sub-title lang="en">UEFA Conference League</sub-title>
@@ -30316,10 +30337,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261218080000 +0000" stop="20261218093000 +0000" channel="Peacock008.us">
-    <title lang="en">Next up: LIVE – Skiing. Women's Super-G: St. Moritz (Fri 18 Dec, 9:30am)</title>
+    <title lang="en">Next up: LIVE – Skiing. Women's Super-G: St. Moritz (9:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Skiing. Women's Super-G: St. Moritz starts Fri 18 Dec, 9:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Skiing. Women's Super-G: St. Moritz starts at 9:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261218093000 +0000" stop="20261218113000 +0000" channel="Peacock008.us">
+    <title lang="en">🔴 LIVE: Skiing. Women's Super-G: St. Moritz</title>
+    <desc lang="en">Skiing. Women's Super-G: St. Moritz. Starts Fri 18 Dec, 9:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261217080000 +0000" stop="20261217100000 +0000" channel="Peacock009.us">
     <title lang="en">Next Event: Skiing. Men's Super-G: Val Gardena (Fri 18 Dec, 11am)</title>
