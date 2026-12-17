@@ -4,7 +4,7 @@
   "seen": "2026-12-14T13:37:34+00:00"
  },
  "_timing": {
-  "updated": "2026-12-17T01:07:20Z",
+  "updated": "2026-12-17T01:37:19Z",
   "groups": {
    "AppleMLS": {
     "n": 2,
@@ -76,8 +76,8 @@
     "max": 0
    },
    "STAN": {
-    "n": 48,
-    "missed": 32,
+    "n": 47,
+    "missed": 33,
     "applied": true,
     "median": -5,
     "min": -90,
