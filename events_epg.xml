@@ -15832,6 +15832,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219153000 +0000" stop="20261219173000 +0000" channel="MSTAN23.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN24.au">
     <title lang="en">Next Match: Newcastle vs Bath (Fri 18 Dec, 7:45pm)</title>
     <sub-title lang="en">English Premiership</sub-title>
@@ -16314,6 +16319,11 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261219153000 +0000" stop="20261219173000 +0000" channel="MSTAN29.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN30.au">
     <title lang="en">Next Event: Cycling. Women's Elite: Antwerp (Sat 19 Dec, 12:30pm)</title>
     <desc lang="en">Cycling. Women's Elite: Antwerp. UCI Cyclocross World Cup 2026/27. Starts Sat 19 Dec, 12:30pm UK time.</desc>
@@ -16386,6 +16396,11 @@
     <desc lang="en">Cycling. Women's Elite: Antwerp. UCI Cyclocross World Cup 2026/27. Starts Sat 19 Dec, 12:30pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219173000 +0000" channel="MSTAN30.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN31.au">
     <title lang="en">Next Match: Football. Brighton &amp; Hove Albion vs Chelsea (Sat 19 Dec, 12:45pm)</title>
@@ -17442,6 +17457,11 @@
     <desc lang="en">Northampton vs Exeter. League Two. Premiership Rugby Round 7 2026/27. Starts Sat 19 Dec, 12:30pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219153000 +0000" stop="20261219173000 +0000" channel="MSTAN43.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN44.au">
     <title lang="en">Next Event: Day 3 • Auckland Global Youth Sevens 2026 (Sat 19 Dec, 7:30pm)</title>
@@ -32319,10 +32339,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219151500 +0000" channel="TSN017.ca">
-    <title lang="en">Next up: LIVE – LaLiga: Valencia vs Espanyol (Sat 19 Dec, 3:15pm)</title>
+    <title lang="en">Next up: LIVE – LaLiga: Valencia vs Espanyol (3:15pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. LaLiga: Valencia vs Espanyol starts Sat 19 Dec, 3:15pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. LaLiga: Valencia vs Espanyol starts at 3:15pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219151500 +0000" stop="20261219171500 +0000" channel="TSN017.ca">
+    <title lang="en">🔴 LIVE: LaLiga: Valencia vs Espanyol</title>
+    <sub-title lang="en">Spanish La Liga (Primera)</sub-title>
+    <desc lang="en">LaLiga: Valencia vs Espanyol. Spanish La Liga (Primera). Starts Sat 19 Dec, 3:15pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="TSN018.ca">
     <title lang="en">Next Match: LaLiga: Osasuna vs Villarreal (Sat 19 Dec, 5:30pm)</title>
