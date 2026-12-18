@@ -5185,6 +5185,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="AppleMLS001.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="AppleMLS002.us">
     <title lang="en">Next Match: Vancouver Whitecaps vs New England Revolution (Spanish) (Sat 19 Dec, 2am)</title>
     <sub-title lang="en">MLS</sub-title>
@@ -5254,6 +5259,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="AppleMLS002.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="AppleMLS002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5402,6 +5412,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219184500 +0000" stop="20261219204500 +0000" channel="MParamount039.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="MParamount040.us">
     <title lang="en">Next Match: Sassuolo vs Parma (Sat 19 Dec, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -5477,6 +5492,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="MParamount040.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MParamount040.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5560,6 +5580,13 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="MParamount041.us">
+    <title lang="en">🔴 LIVE: Milan vs Como</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Milan vs Como. Serie A. Starts Sat 19 Dec, 5pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="MParamount042.us">
     <title lang="en">Next Match: Milan vs Como - Augmented Reality (Sat 19 Dec, 5pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -5633,6 +5660,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="MParamount042.us">
+    <title lang="en">🔴 LIVE: Milan vs Como - Augmented Reality</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Milan vs Como - Augmented Reality. Serie A. Starts Sat 19 Dec, 5pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="MParamount042.us">
     <title lang="en">🔴 LIVE: Milan vs Como - Augmented Reality</title>
     <sub-title lang="en">Serie A</sub-title>
     <desc lang="en">Milan vs Como - Augmented Reality. Serie A. Starts Sat 19 Dec, 5pm UK time.</desc>
@@ -9567,6 +9601,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MPeacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="MPeacock011.us">
     <title lang="en">Next Event: Skiing. Women's Super-G: St. Moritz (Sat 19 Dec, 9:30am)</title>
     <desc lang="en">Skiing. Women's Super-G: St. Moritz. Starts Sat 19 Dec, 9:30am UK time.</desc>
@@ -10163,10 +10202,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="MPeacock018.us">
-    <title lang="en">Next up: LIVE – SB Halfpipe: Copper (Sat 19 Dec, 7pm)</title>
+    <title lang="en">Next up: LIVE – SB Halfpipe: Copper (7pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. SB Halfpipe: Copper starts Sat 19 Dec, 7pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. SB Halfpipe: Copper starts at 7pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MPeacock018.us">
+    <title lang="en">🔴 LIVE: SB Halfpipe: Copper</title>
+    <desc lang="en">SB Halfpipe: Copper. Starts Sat 19 Dec, 7pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="MPeacock019.us">
     <title lang="en">Next Match: Lafayette vs Penn State (Sat 19 Dec, 7:30pm)</title>
@@ -15809,6 +15854,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219184500 +0000" stop="20261219204500 +0000" channel="MSTAN24.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="MSTAN25.au">
     <title lang="en">Next Match: Kyoto Sanga vs Fagiano Okayama (Sat 19 Dec, 4am)</title>
     <sub-title lang="en">Japanese J1 League</sub-title>
@@ -15879,6 +15929,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="MSTAN25.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MSTAN25.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -16027,6 +16082,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="MSTAN27.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MSTAN27.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -16501,6 +16561,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="MSTAN33.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MSTAN33.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -17082,6 +17147,11 @@
     <desc lang="en">PFL 16 Lyon 2026. Starts Sat 19 Dec, 4pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MSTAN40.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
   </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="MSTAN41.au">
     <title lang="en">Next Match: Liverpool vs Tottenham Hotspur (Sat 19 Dec, 5:30pm)</title>
@@ -21617,6 +21687,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219184500 +0000" stop="20261219204500 +0000" channel="Paramount039.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="Paramount040.us">
     <title lang="en">Next Match: Sassuolo vs Parma (Sat 19 Dec, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -21692,6 +21767,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="Paramount040.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="Paramount040.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -21775,6 +21855,13 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="Paramount041.us">
+    <title lang="en">🔴 LIVE: Milan vs Como</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Milan vs Como. Serie A. Starts Sat 19 Dec, 5pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="Paramount042.us">
     <title lang="en">Next Match: Milan vs Como - Augmented Reality (Sat 19 Dec, 5pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -21848,6 +21935,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="Paramount042.us">
+    <title lang="en">🔴 LIVE: Milan vs Como - Augmented Reality</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Milan vs Como - Augmented Reality. Serie A. Starts Sat 19 Dec, 5pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="Paramount042.us">
     <title lang="en">🔴 LIVE: Milan vs Como - Augmented Reality</title>
     <sub-title lang="en">Serie A</sub-title>
     <desc lang="en">Milan vs Como - Augmented Reality. Serie A. Starts Sat 19 Dec, 5pm UK time.</desc>
@@ -25782,6 +25876,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="Peacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="Peacock011.us">
     <title lang="en">Next Event: Skiing. Women's Super-G: St. Moritz (Sat 19 Dec, 9:30am)</title>
     <desc lang="en">Skiing. Women's Super-G: St. Moritz. Starts Sat 19 Dec, 9:30am UK time.</desc>
@@ -26378,10 +26477,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="Peacock018.us">
-    <title lang="en">Next up: LIVE – SB Halfpipe: Copper (Sat 19 Dec, 7pm)</title>
+    <title lang="en">Next up: LIVE – SB Halfpipe: Copper (7pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. SB Halfpipe: Copper starts Sat 19 Dec, 7pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. SB Halfpipe: Copper starts at 7pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="Peacock018.us">
+    <title lang="en">🔴 LIVE: SB Halfpipe: Copper</title>
+    <desc lang="en">SB Halfpipe: Copper. Starts Sat 19 Dec, 7pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="Peacock019.us">
     <title lang="en">Next Match: Basketball. Lafayette vs Penn State (Sat 19 Dec, 7:30pm)</title>
