@@ -5187,6 +5187,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="AppleMLS001.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="AppleMLS002.us">
     <title lang="en">Next Match: Vancouver Whitecaps vs New England Revolution (Spanish) (Sat 19 Dec, 2am)</title>
     <sub-title lang="en">MLS</sub-title>
@@ -5258,6 +5263,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="AppleMLS002.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="AppleMLS002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5406,6 +5416,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219124500 +0000" stop="20261219144500 +0000" channel="MParamount039.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219144500 +0000" stop="20261219164500 +0000" channel="MParamount039.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9646,6 +9661,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MPeacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MPeacock011.us">
     <title lang="en">Next Event: Skiing. Women's Super-G: St. Moritz (Sat 19 Dec, 9:30am)</title>
     <desc lang="en">Skiing. Women's Super-G: St. Moritz. Starts Sat 19 Dec, 9:30am UK time.</desc>
@@ -9865,10 +9885,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="MPeacock013.us">
-    <title lang="en">Next up: LIVE – Man City vs Hull City (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Man City vs Hull City (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Man City vs Hull City starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Man City vs Hull City starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MPeacock013.us">
+    <title lang="en">🔴 LIVE: Man City vs Hull City</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Man City vs Hull City. Premier League. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MPeacock014.us">
     <title lang="en">Next Match: Bournemouth vs Coventry City (Sat 19 Dec, 3pm)</title>
@@ -9943,10 +9970,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="MPeacock014.us">
-    <title lang="en">Next up: LIVE – Bournemouth vs Coventry City (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Bournemouth vs Coventry City (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Bournemouth vs Coventry City starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Bournemouth vs Coventry City starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MPeacock014.us">
+    <title lang="en">🔴 LIVE: Bournemouth vs Coventry City</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Bournemouth vs Coventry City. Premier League. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MPeacock015.us">
     <title lang="en">Next Event: Goal Rush: Matchweek 16 (Sat 19 Dec, 2:50pm)</title>
@@ -10009,10 +10043,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219145000 +0000" channel="MPeacock015.us">
-    <title lang="en">Next up: LIVE – Goal Rush: Matchweek 16 (Sat 19 Dec, 2:50pm)</title>
+    <title lang="en">Next up: LIVE – Goal Rush: Matchweek 16 (2:50pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Goal Rush: Matchweek 16 starts Sat 19 Dec, 2:50pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Goal Rush: Matchweek 16 starts at 2:50pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219145000 +0000" stop="20261219165000 +0000" channel="MPeacock015.us">
+    <title lang="en">🔴 LIVE: Goal Rush: Matchweek 16</title>
+    <desc lang="en">Goal Rush: Matchweek 16. Starts Sat 19 Dec, 2:50pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MPeacock016.us">
     <title lang="en">Next Match: Liverpool vs Spurs (Sat 19 Dec, 5:30pm)</title>
@@ -15864,6 +15904,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219144500 +0000" stop="20261219164500 +0000" channel="MSTAN24.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN25.au">
     <title lang="en">Next Match: Kyoto Sanga vs Fagiano Okayama (Sat 19 Dec, 4am)</title>
     <sub-title lang="en">Japanese J1 League</sub-title>
@@ -15936,6 +15981,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="MSTAN25.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MSTAN25.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -16086,6 +16136,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="MSTAN27.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MSTAN27.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -16411,6 +16466,13 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261219144500 +0000" stop="20261219154500 +0000" channel="MSTAN31.au">
+    <title lang="en">🔴 LIVE: Football. Brighton &amp; Hove Albion vs Chelsea</title>
+    <sub-title lang="en">English Women's Super League</sub-title>
+    <desc lang="en">Football. Brighton &amp; Hove Albion vs Chelsea. English Women's Super League. WSL 2026/27. Starts Sat 19 Dec, 12:45pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN32.au">
     <title lang="en">Next Match: Football. Aston Villa vs London City Lionesses (Sat 19 Dec, 12:45pm)</title>
     <sub-title lang="en">English Women's Super League</sub-title>
@@ -16484,6 +16546,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219124500 +0000" stop="20261219144500 +0000" channel="MSTAN32.au">
+    <title lang="en">🔴 LIVE: Football. Aston Villa vs London City Lionesses</title>
+    <sub-title lang="en">English Women's Super League</sub-title>
+    <desc lang="en">Football. Aston Villa vs London City Lionesses. English Women's Super League. WSL 2026/27. Starts Sat 19 Dec, 12:45pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219144500 +0000" stop="20261219154500 +0000" channel="MSTAN32.au">
     <title lang="en">🔴 LIVE: Football. Aston Villa vs London City Lionesses</title>
     <sub-title lang="en">English Women's Super League</sub-title>
     <desc lang="en">Football. Aston Villa vs London City Lionesses. English Women's Super League. WSL 2026/27. Starts Sat 19 Dec, 12:45pm UK time.</desc>
@@ -16630,10 +16699,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="MSTAN34.au">
-    <title lang="en">Next up: LIVE – Leeds United vs Fulham (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Leeds United vs Fulham (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Leeds United vs Fulham starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Leeds United vs Fulham starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MSTAN34.au">
+    <title lang="en">🔴 LIVE: Leeds United vs Fulham</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Leeds United vs Fulham. Premier League Matchweek 16 2026/2027. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN35.au">
     <title lang="en">Next Event: Goal Rush • 20 Dec (Sat 19 Dec, 2:50pm)</title>
@@ -16708,10 +16784,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219145000 +0000" channel="MSTAN35.au">
-    <title lang="en">Next up: LIVE – Goal Rush • 20 Dec (Sat 19 Dec, 2:50pm)</title>
+    <title lang="en">Next up: LIVE – Goal Rush • 20 Dec (2:50pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Goal Rush • 20 Dec starts Sat 19 Dec, 2:50pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Goal Rush • 20 Dec starts at 2:50pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219145000 +0000" stop="20261219165000 +0000" channel="MSTAN35.au">
+    <title lang="en">🔴 LIVE: Goal Rush • 20 Dec</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Goal Rush • 20 Dec. Premier League 2026/2027. Starts Sat 19 Dec, 2:50pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN36.au">
     <title lang="en">Next Match: Manchester City vs Hull City (Sat 19 Dec, 3pm)</title>
@@ -16786,10 +16869,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="MSTAN36.au">
-    <title lang="en">Next up: LIVE – Manchester City vs Hull City (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Manchester City vs Hull City (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Manchester City vs Hull City starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Manchester City vs Hull City starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MSTAN36.au">
+    <title lang="en">🔴 LIVE: Manchester City vs Hull City</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Manchester City vs Hull City. Premier League Matchweek 16 2026/2027. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN37.au">
     <title lang="en">Next Match: Bournemouth vs Coventry City (Sat 19 Dec, 3pm)</title>
@@ -16864,10 +16954,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="MSTAN37.au">
-    <title lang="en">Next up: LIVE – Bournemouth vs Coventry City (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Bournemouth vs Coventry City (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Bournemouth vs Coventry City starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Bournemouth vs Coventry City starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MSTAN37.au">
+    <title lang="en">🔴 LIVE: Bournemouth vs Coventry City</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Bournemouth vs Coventry City. Premier League Matchweek 16 2026/2027. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN38.au">
     <title lang="en">Next Match: Gloucester vs Saracens (Sat 19 Dec, 3pm)</title>
@@ -16942,10 +17039,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="MSTAN38.au">
-    <title lang="en">Next up: LIVE – Gloucester vs Saracens (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Gloucester vs Saracens (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Gloucester vs Saracens starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Gloucester vs Saracens starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MSTAN38.au">
+    <title lang="en">🔴 LIVE: Gloucester vs Saracens</title>
+    <sub-title lang="en">English Premiership</sub-title>
+    <desc lang="en">Gloucester vs Saracens. English Premiership. Premiership Rugby Round 7 2026/27. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN39.au">
     <title lang="en">Next Match: Leicester vs Sale (Sat 19 Dec, 3pm)</title>
@@ -17008,10 +17112,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="MSTAN39.au">
-    <title lang="en">Next up: LIVE – Leicester vs Sale (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Leicester vs Sale (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Leicester vs Sale starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Leicester vs Sale starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MSTAN39.au">
+    <title lang="en">🔴 LIVE: Leicester vs Sale</title>
+    <desc lang="en">Leicester vs Sale. Premiership Rugby Round 7 2026/27. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="MSTAN40.au">
     <title lang="en">Next Event: PFL 16 Lyon 2026 (Sat 19 Dec, 4pm)</title>
@@ -21628,6 +21738,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219144500 +0000" stop="20261219164500 +0000" channel="Paramount039.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="Paramount040.us">
     <title lang="en">Next Match: Sassuolo vs Parma (Sat 19 Dec, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -25864,6 +25979,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="Peacock010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="Peacock011.us">
     <title lang="en">Next Event: Skiing. Women's Super-G: St. Moritz (Sat 19 Dec, 9:30am)</title>
     <desc lang="en">Skiing. Women's Super-G: St. Moritz. Starts Sat 19 Dec, 9:30am UK time.</desc>
@@ -26083,10 +26203,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="Peacock013.us">
-    <title lang="en">Next up: LIVE – Man City vs Hull City (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Man City vs Hull City (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Man City vs Hull City starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Man City vs Hull City starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="Peacock013.us">
+    <title lang="en">🔴 LIVE: Man City vs Hull City</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Man City vs Hull City. Premier League. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="Peacock014.us">
     <title lang="en">Next Match: Bournemouth vs Coventry City (Sat 19 Dec, 3pm)</title>
@@ -26161,10 +26288,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="Peacock014.us">
-    <title lang="en">Next up: LIVE – Bournemouth vs Coventry City (Sat 19 Dec, 3pm)</title>
+    <title lang="en">Next up: LIVE – Bournemouth vs Coventry City (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Bournemouth vs Coventry City starts Sat 19 Dec, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Bournemouth vs Coventry City starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="Peacock014.us">
+    <title lang="en">🔴 LIVE: Bournemouth vs Coventry City</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Bournemouth vs Coventry City. Premier League. Starts Sat 19 Dec, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="Peacock015.us">
     <title lang="en">Next Event: Goal Rush: Matchweek 16 (Sat 19 Dec, 2:50pm)</title>
@@ -26227,10 +26361,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219140000 +0000" stop="20261219145000 +0000" channel="Peacock015.us">
-    <title lang="en">Next up: LIVE – Goal Rush: Matchweek 16 (Sat 19 Dec, 2:50pm)</title>
+    <title lang="en">Next up: LIVE – Goal Rush: Matchweek 16 (2:50pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Goal Rush: Matchweek 16 starts Sat 19 Dec, 2:50pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Goal Rush: Matchweek 16 starts at 2:50pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219145000 +0000" stop="20261219165000 +0000" channel="Peacock015.us">
+    <title lang="en">🔴 LIVE: Goal Rush: Matchweek 16</title>
+    <desc lang="en">Goal Rush: Matchweek 16. Starts Sat 19 Dec, 2:50pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="Peacock016.us">
     <title lang="en">Next Match: Liverpool vs Spurs (Sat 19 Dec, 5:30pm)</title>
@@ -32093,6 +32233,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="TSN016.ca">
+    <title lang="en">🔴 LIVE: LaLiga: Sevilla vs Racing Santander</title>
+    <sub-title lang="en">Spanish La Liga (Primera)</sub-title>
+    <desc lang="en">LaLiga: Sevilla vs Racing Santander. Spanish La Liga (Primera). Starts Sat 19 Dec, 1pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="TSN016.ca">
     <title lang="en">🔴 LIVE: LaLiga: Sevilla vs Racing Santander</title>
     <sub-title lang="en">Spanish La Liga (Primera)</sub-title>
     <desc lang="en">LaLiga: Sevilla vs Racing Santander. Spanish La Liga (Primera). Starts Sat 19 Dec, 1pm UK time.</desc>
