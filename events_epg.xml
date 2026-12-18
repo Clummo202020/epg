@@ -15978,6 +15978,11 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261219053000 +0000" stop="20261219073000 +0000" channel="MSTAN23.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="MSTAN24.au">
     <title lang="en">Next Match: Newcastle vs Bath (Fri 18 Dec, 7:45pm)</title>
     <sub-title lang="en">English Premiership</sub-title>
@@ -16200,10 +16205,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261219040000 +0000" stop="20261219052500 +0000" channel="MSTAN26.au">
-    <title lang="en">Next up: LIVE – Avispa Fukuoka vs Shimizu SPulse (Sat 19 Dec, 5:25am)</title>
+    <title lang="en">Next up: LIVE – Avispa Fukuoka vs Shimizu SPulse (5:25am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Avispa Fukuoka vs Shimizu SPulse starts Sat 19 Dec, 5:25am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Avispa Fukuoka vs Shimizu SPulse starts at 5:25am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219052500 +0000" stop="20261219072500 +0000" channel="MSTAN26.au">
+    <title lang="en">🔴 LIVE: Avispa Fukuoka vs Shimizu SPulse</title>
+    <desc lang="en">Avispa Fukuoka vs Shimizu SPulse. J.League 2026. Starts Sat 19 Dec, 5:25am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261218040000 +0000" stop="20261218060000 +0000" channel="MSTAN27.au">
     <title lang="en">Next Match: Vissel Kobe vs Yokohama F. Marinos (Sat 19 Dec, 6am)</title>
