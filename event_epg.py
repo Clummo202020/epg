@@ -587,6 +587,26 @@ def load_fixtures():
     return _FIXTURES or None
 
 
+def fixture_names(title, ko):
+    """The football guide's own spelling of the two sides of the fixture in `title` that kicks off at `ko`, in the stream name's order, else None."""
+    fx = load_fixtures()
+    sides = re.split(r"\s+(?:vs?\.?|-)\s+", title, maxsplit=1, flags=re.I)
+    if not fx or len(sides) != 2:
+        return None
+    strip = lambda x: re.sub(r"(?i)^(?:⏭\s*)?(?:next match|up next|next up|next)\s*:\s*", "", x).strip()
+    hk, ak = _team_key(sides[0]), _team_key(sides[1])
+    best, best_score = None, 0.0
+    for fh, fa, fhn, fan, fko, comp in fx:
+        if fko != ko:
+            continue
+        straight = SequenceMatcher(None, hk, fh).ratio() + SequenceMatcher(None, ak, fa).ratio()
+        swapped = SequenceMatcher(None, hk, fa).ratio() + SequenceMatcher(None, ak, fh).ratio()
+        score, names = (straight, (strip(fhn), strip(fan))) if straight >= swapped else (swapped, (strip(fan), strip(fhn)))
+        if score > best_score:
+            best, best_score = names, score
+    return best if best and best_score >= 1.6 else None
+
+
 def fixture_info(title, ko):
     """\"Matchweek 16. Etihad Stadium.\" for the fixture named in `title` that kicks off at `ko` (football guide), else \"\"."""
     sides = re.split(r"\s+(?:vs?\.?|-)\s+", title, maxsplit=1, flags=re.I)
@@ -1527,12 +1547,15 @@ def _parse_name(name):
             local = now.replace(hour=h, minute=mi, second=0, microsecond=0)
             if local + timedelta(hours=EVENT_HOURS + PAST_EVENT_HOURS) < now:
                 local += timedelta(days=1)
+        gn = fixture_names(title, found) if found else None      # 19 Dec 2026 (user): club names as in the other streams - the football guide's spelling ("Leeds United" -> "Leeds Utd", "AFC Bournemouth" -> "Bournemouth")
+        info = fixture_info(title, found) if found else ""
+        if gn:
+            title = f"{gn[0]} vs {gn[1]}"
+        title = viaplay_display(title)                           # and United -> Utd for a name the football guide does not have
         ev = {"name": name, "slot_id": sid, "slot_name": sname, "title": title, "extra": "", "comp": "Premier League",
               "hours": EPL_EVENT_HOURS, "early": KICKOFF_EARLY_MINUTES, "start": local.astimezone(timezone.utc)}
-        if found:
-            info = fixture_info(title, found)        # 19 Dec 2026 (user): the matchweek and the stadium in the description
-            if info:
-                ev["info"] = info
+        if info:                                     # 19 Dec 2026 (user): the matchweek and the stadium in the description
+            ev["info"] = info
         return ev
 
     fd = parse_darts(name) or parse_tod(name)
@@ -2748,6 +2771,10 @@ def main():
         names.extend(new)
         name_pl.update({n: idx for n in new})
         print(f"{label}: {len(mine)} streams, {len(new)} names not already read")
+        epl_names = [n for n in dict.fromkeys(mine) if re.search(r"\bEPL\b", n, re.I)]            # 19 Dec 2026: what the provider's Premier League Live streams are called
+        epl_group = sum(1 for ln in text.splitlines() if ln.startswith("#EXTINF") and re.search(r'group-title="[^"]*Premier League Live', ln, re.I))
+        print(f"  Premier League Live: {epl_group} streams in the group, {len(epl_names)} names with EPL"
+              + ("; e.g. " + " / ".join(repr(n) for n in epl_names[:4]) if epl_names else ""))
     events, parsed = [], {}
 
     def parse_once(n):                                # every name is parsed (and counted in the statistics) once
@@ -2786,6 +2813,7 @@ def main():
     apply_overrides(events, now)
     add_tv_lines(events, now)
     print(f"{len(names)} streams in the playlist(s), {len(events)} with an event time")
+    print(f"  EPL slots with a match or empty: {sum(1 for e in events if str(e.get('slot_id', '')).startswith('EPL') and str(e.get('slot_id', '')).endswith('.' + EPL_TOKEN))}")
     tv, chans, progs = build(events, now)
     save_seen(now)
     ET.indent(tv, space="  ")
