@@ -44,15 +44,12 @@
   "seen": "2026-12-19T15:07:42+00:00"
  },
  "_timing": {
-  "updated": "2026-12-19T19:07:25Z",
+  "updated": "2026-12-19T19:37:25Z",
   "groups": {
    "AppleMLS": {
-    "n": 1,
-    "missed": 1,
-    "applied": true,
-    "median": -95,
-    "min": -95,
-    "max": -95
+    "n": 0,
+    "missed": 2,
+    "applied": true
    },
    "CASOCCERPPV": {
     "n": 14,
