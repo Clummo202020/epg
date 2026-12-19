@@ -2123,7 +2123,10 @@ def nba_away_at_home(title):
 
 def next_label(title, comp="", sid=""):
     """"Next Game" for a US-style "A @ B" / "A at B" and for the NFL / NBA / NHL / MLB (like the Teams guide), "Next Match" for "A vs B",
-    "Next Event" for anything else (a race, a card, a tournament day)."""
+    "Next Event" for anything else (a race, a card, a tournament day). PPV Events are always "Next Event" (19 Dec 2026, user: a fight card or a wrestling
+    show is not a "match")."""
+    if re.match(r"PPVEVENT\d", sid or ""):
+        return "Next Event"
     if re.search(r"\s(?:@|at)\s", title) or re.match(r"(?:NFL|NBA|NHL|MLB)\d", sid or "") or (comp or "").upper() in US_GAME_COMPS:
         return "Next Game"
     if re.search(r"\s(?:vs?\.?|x)\s", title, re.I):
@@ -2552,6 +2555,28 @@ def tidy_title_text(text):
     return text
 
 
+# PPV Events (19 Dec 2026, user): the sport in front of the title like every other section ("Boxing. Haney vs Paro"), worked out from the stream name.
+# A name that matches nothing gets no prefix (never a wrong one). A plain "Surname vs Surname" with no promotion named is taken to be boxing
+# (PPV_PLAIN_VS_IS_BOXING = False switches that guess off).
+PPV_PLAIN_VS_IS_BOXING = True
+PPV_SPORTS = [
+    (re.compile(r"(?i)\b(?:BKFC|BKB|Bare[- ]?Knuckle)\b"), "Bare Knuckle Boxing"),
+    (re.compile(r"(?i)\b(?:UFC|PFL|Bellator|Cage\s*Fury|Cage\s*Warriors|OKTAGON|KSW|ONE\s+(?:Fight|Championship)|Fight\s*Night|Open\s*FC|Contender\s*Series)\b"), "MMA"),
+    (re.compile(r"(?i)\b(?:WWE|AEW|NXT|TNA|NJPW|Worlds?\s*End|WrestleMania|Royal\s*Rumble|SummerSlam|RAF|Real American Freestyle)\b"), "Wrestling"),
+    (re.compile(r"(?i)\b(?:Formula\s*1|F1|MotoGP|NASCAR|IndyCar|Supercross|Grand Prix)\b"), "Racing"),
+]
+PPV_PLAIN_VS = re.compile(r"^(?:(?:PRELIMS?|Main Card|Undercard|Early Prelims)\s+)?[^:,.@\d]{2,30}?\s+vs\.?\s+[^:,.@\d]{2,30}$", re.I)
+
+
+def ppv_sport(title):
+    for rx, name in PPV_SPORTS:
+        if rx.search(title):
+            return name
+    if PPV_PLAIN_VS_IS_BOXING and PPV_PLAIN_VS.match(title.strip()):
+        return "Boxing"
+    return None
+
+
 def tidy_event(ev):
     """A tidied copy of `ev` for display (see above); the original object is never changed."""
     if not TIDY_TITLES or not ev.get("title"):
@@ -2606,6 +2631,8 @@ def tidy_event(ev):
                     sport = looked[0]
                     if looked[1] and looked[1].lower() not in f"{tail} {extra} {comp}".lower():
                         tail = f"{looked[1]}. {tail}".rstrip(". ") if tail else looked[1]
+        if sport is None and str(e.get("slot_id") or "").startswith("PPVEVENT") and e.get("start") and not SPORT_SAID_RE.search(title):
+            sport = ppv_sport(title)                          # 19 Dec 2026 (user): "Boxing. Haney vs Paro" like the other sections
         lg = None                                         # NFL / NBA games (both teams known): the league is the prefix, not the sport (user, 25 Nov 2026)
         if not title.startswith("Performance View"):
             lg = "NFL" if _NFL_AT.search(title) else "NBA" if _NBA_AT.search(title) else "NHL" if _NHL_AT.search(title) else None
