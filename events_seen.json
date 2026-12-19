@@ -44,7 +44,7 @@
   "seen": "2026-12-19T15:07:42+00:00"
  },
  "_timing": {
-  "updated": "2026-12-19T21:55:45Z",
+  "updated": "2026-12-19T22:07:23Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -58,14 +58,6 @@
     "median": 45,
     "min": 44,
     "max": 180
-   },
-   "EPL": {
-    "n": 4,
-    "missed": 0,
-    "applied": false,
-    "median": 0,
-    "min": 0,
-    "max": 0
    },
    "ESPNPPV": {
     "n": 19,
@@ -143,7 +135,7 @@
    }
   },
   "check": {
-   "compared": 54,
+   "compared": 51,
    "differ": 1,
    "examples": [
     {
