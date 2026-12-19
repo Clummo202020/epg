@@ -1168,6 +1168,26 @@
     <display-name lang="en">NO EVENT STREAMING NOW - | 8K EXCLUSIVE | CA: SOCCER PPV 99</display-name>
     <display-name lang="en">CA: SOCCER PPV 99</display-name>
   </channel>
+  <channel id="EPL01.pl8x">
+    <display-name lang="en">EPL 01: 12:30 Brentford vs Newcastle United</display-name>
+    <display-name lang="en">EPL 01</display-name>
+  </channel>
+  <channel id="EPL02.pl8x">
+    <display-name lang="en">EPL 02: 15:00 Manchester City vs Hull City</display-name>
+    <display-name lang="en">EPL 02</display-name>
+  </channel>
+  <channel id="EPL03.pl8x">
+    <display-name lang="en">EPL 03: 15:00 Leeds United vs Fulham</display-name>
+    <display-name lang="en">EPL 03</display-name>
+  </channel>
+  <channel id="EPL04.pl8x">
+    <display-name lang="en">EPL 04: 15:00 AFC Bournemouth vs Coventry City</display-name>
+    <display-name lang="en">EPL 04</display-name>
+  </channel>
+  <channel id="EPL05.pl8x">
+    <display-name lang="en">EPL 05: 17:30 Liverpool vs Tottenham Hotspur</display-name>
+    <display-name lang="en">EPL 05</display-name>
+  </channel>
   <channel id="ESPNPPV1.us">
     <display-name lang="en">ENDED | MELBOURNE CITY FC VS. MELBOURNE VICTORY | Sat 19 Dec 03:40 EST (US) | 8K EXCLUSIVE | US: ESPN+ PPV 1</display-name>
     <display-name lang="en">US: ESPN+ PPV 1</display-name>
@@ -5014,6 +5034,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="CASOCCERPPV1.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="CASOCCERPPV10.ca">
     <title lang="en">🔴 LIVE: Brentford vs Newcastle</title>
     <desc lang="en">Brentford vs Newcastle. Starts Sat 19 Dec, 3pm UK time.</desc>
@@ -5156,75 +5181,6 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="CASOCCERPPV11.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">🔴 LIVE: NHL. Flames vs Panthers</title>
-    <sub-title lang="en">NHL</sub-title>
-    <desc lang="en">NHL. Flames vs Panthers. Starts Sat 19 Dec, 6pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">🔴 LIVE: NHL. Flames vs Panthers</title>
-    <sub-title lang="en">NHL</sub-title>
-    <desc lang="en">NHL. Flames vs Panthers. Starts Sat 19 Dec, 6pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="CASOCCERPPV13.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="CASOCCERPPV13.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5674,6 +5630,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="CASOCCERPPV20.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="CASOCCERPPV21.ca">
     <title lang="en">🔴 LIVE: RWS: Duan 99 vs Petchmuangkan</title>
     <desc lang="en">RWS: Duan 99 vs Petchmuangkan. Starts Sat 19 Dec, 3pm UK time.</desc>
@@ -5958,80 +5919,6 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="CASOCCERPPV24.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">🔴 LIVE: Sassuolo vs Parma</title>
-    <sub-title lang="en">Serie A</sub-title>
-    <desc lang="en">Sassuolo vs Parma. Serie A. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">🔴 LIVE: Sassuolo vs Parma</title>
-    <sub-title lang="en">Serie A</sub-title>
-    <desc lang="en">Sassuolo vs Parma. Serie A. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="CASOCCERPPV25.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="CASOCCERPPV25.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -6908,6 +6795,73 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="CASOCCERPPV9.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219173000 +0000" stop="20261219193000 +0000" channel="EPL05.pl8x">
+    <title lang="en">🔴 LIVE: Liverpool vs Tottenham Hotspur</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Liverpool vs Tottenham Hotspur. Premier League. Starts Sat 19 Dec, 5:30pm UK time. Matchweek 16. Anfield.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219213000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219233000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219233000 +0000" stop="20261220013000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220033000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220053000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220053000 +0000" stop="20261220073000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220093000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220113000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220113000 +0000" stop="20261220133000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220133000 +0000" stop="20261220153000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220153000 +0000" stop="20261220173000 +0000" channel="EPL05.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220173000 +0000" stop="20261220193000 +0000" channel="EPL05.pl8x">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -8000,6 +7954,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV112.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV113.us">
     <title lang="en">Next Event: Sat, 12/19 - ESPN FC (Sat 19 Dec, 10pm)</title>
     <desc lang="en">Sat, 12/19 - ESPN FC. Starts Sat 19 Dec, 10pm UK time.</desc>
@@ -8064,6 +8023,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV113.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV113.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -8136,6 +8100,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV114.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV115.us">
     <title lang="en">Next Match: Basketball. Southeast Missouri State vs Lipscomb (Sat 19 Dec, 10pm)</title>
     <desc lang="en">Basketball. Southeast Missouri State vs Lipscomb. NCAA Men's Basketball. Starts Sat 19 Dec, 10pm UK time.</desc>
@@ -8200,6 +8169,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV115.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV115.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -8272,6 +8246,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV116.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV117.us">
     <title lang="en">Next Match: Basketball. Wyoming vs Portland (Sat 19 Dec, 10pm)</title>
     <desc lang="en">Basketball. Wyoming vs Portland. NCAA Women's Basketball. Starts Sat 19 Dec, 10pm UK time.</desc>
@@ -8340,6 +8319,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV117.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV118.us">
     <title lang="en">Next Match: Basketball. Wofford vs Samford (Sat 19 Dec, 10pm)</title>
     <desc lang="en">Basketball. Wofford vs Samford. NCAA Men's Basketball. Starts Sat 19 Dec, 10pm UK time.</desc>
@@ -8404,6 +8388,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV118.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV118.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9343,6 +9332,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV24.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV25.us">
     <title lang="en">🔴 LIVE: Basketball. Vermont vs Boston University</title>
     <desc lang="en">Basketball. Vermont vs Boston University. NCAA Women's Basketball. Starts Sat 19 Dec, 6pm UK time.</desc>
@@ -9406,6 +9400,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV25.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV25.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9477,6 +9476,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV26.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV27.us">
     <title lang="en">🔴 LIVE: NBA. Valley Suns vs College Park Skyhawks</title>
     <desc lang="en">NBA. Valley Suns vs College Park Skyhawks. NBA G League. Starts Sat 19 Dec, 6pm UK time.</desc>
@@ -9540,6 +9544,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV27.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV27.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9611,6 +9620,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV28.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV29.us">
     <title lang="en">🔴 LIVE: Basketball. Murray State vs Indiana State</title>
     <desc lang="en">Basketball. Murray State vs Indiana State. NCAA Men's Basketball. Starts Sat 19 Dec, 6pm UK time.</desc>
@@ -9674,6 +9688,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV29.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV29.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9745,6 +9764,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV30.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV31.us">
     <title lang="en">🔴 LIVE: Basketball. Tennessee Tech vs The Citadel</title>
     <desc lang="en">Basketball. Tennessee Tech vs The Citadel. NCAA Men's Basketball. Starts Sat 19 Dec, 6pm UK time.</desc>
@@ -9808,6 +9832,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV31.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV31.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9879,6 +9908,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV32.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV33.us">
     <title lang="en">🔴 LIVE: Basketball. Stonehill vs Tulane</title>
     <desc lang="en">Basketball. Stonehill vs Tulane. NCAA Women's Basketball. Starts Sat 19 Dec, 6pm UK time.</desc>
@@ -9942,6 +9976,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV33.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV33.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -10013,6 +10052,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV34.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV35.us">
     <title lang="en">🔴 LIVE: Basketball. Purdue vs Dayton</title>
     <desc lang="en">Basketball. Purdue vs Dayton. NCAA Women's Basketball. Starts Sat 19 Dec, 6pm UK time.</desc>
@@ -10076,6 +10120,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV35.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV35.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -10147,6 +10196,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV36.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV37.us">
     <title lang="en">🔴 LIVE: Basketball. Monmouth vs Pennsylvania</title>
     <desc lang="en">Basketball. Monmouth vs Pennsylvania. NCAA Men's Basketball. Starts Sat 19 Dec, 6pm UK time.</desc>
@@ -10214,6 +10268,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV37.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV38.us">
     <title lang="en">🔴 LIVE: Basketball. Oakland vs Western Michigan</title>
     <desc lang="en">Basketball. Oakland vs Western Michigan. NCAA Women's Basketball. Starts Sat 19 Dec, 6pm UK time.</desc>
@@ -10277,6 +10336,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV38.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV38.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -12978,6 +13042,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220185000 +0000" stop="20261220205000 +0000" channel="ESPNPPV74.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219195000 +0000" channel="ESPNPPV75.us">
     <title lang="en">Next up: LIVE – Almeria vs Valladolid (7:50pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -13042,6 +13111,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220165000 +0000" stop="20261220185000 +0000" channel="ESPNPPV75.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220185000 +0000" stop="20261220205000 +0000" channel="ESPNPPV75.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13114,6 +13188,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV76.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV77.us">
     <title lang="en">Next up: LIVE – Basketball. James Madison vs Southern Miss (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -13178,6 +13257,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV77.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV77.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13250,6 +13334,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV78.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV79.us">
     <title lang="en">Next up: LIVE – NHL. Utah Mammoth vs Edmonton Oilers (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -13314,6 +13403,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV79.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV79.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13458,6 +13552,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV80.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV81.us">
     <title lang="en">Next up: LIVE – Grand Slam of Curling: Players' Cup (Men's &amp; Women's Quarterfinals) (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -13524,6 +13623,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV81.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV81.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13596,6 +13700,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV82.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV83.us">
     <title lang="en">Next up: LIVE – Basketball. Jackson State vs UAB (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -13660,6 +13769,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV83.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV83.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13732,6 +13846,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV84.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV85.us">
     <title lang="en">Next up: LIVE – Basketball. Rice vs Denver (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -13796,6 +13915,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV85.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV85.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13868,6 +13992,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV86.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV87.us">
     <title lang="en">Next up: LIVE – Stephen F. Austin vs UT Rio Grande Valley (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -13932,6 +14061,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV87.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV87.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14004,6 +14138,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV88.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV89.us">
     <title lang="en">Next up: LIVE – Basketball. Marshall vs South Alabama (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -14068,6 +14207,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV89.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV89.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14212,6 +14356,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV90.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV91.us">
     <title lang="en">Next up: LIVE – Basketball. Cal Poly vs Utah Tech (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -14276,6 +14425,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="ESPNPPV91.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="ESPNPPV91.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14860,80 +15014,6 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="ESPNPPV99.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="MParamount005.us">
-    <title lang="en">🔴 LIVE: Sassuolo vs Parma</title>
-    <sub-title lang="en">Serie A</sub-title>
-    <desc lang="en">Sassuolo vs Parma. Serie A. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="MParamount005.us">
-    <title lang="en">🔴 LIVE: Sassuolo vs Parma</title>
-    <sub-title lang="en">Serie A</sub-title>
-    <desc lang="en">Sassuolo vs Parma. Serie A. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="MParamount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="MParamount005.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -15600,6 +15680,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220184500 +0000" stop="20261220204500 +0000" channel="MParamount014.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MParamount015.us">
     <title lang="en">Next Event: PBR Chicago Day 1 (Sun 20 Dec, 1:45am)</title>
     <desc lang="en">PBR Chicago Day 1. Starts Sun 20 Dec, 1:45am UK time.</desc>
@@ -15832,6 +15917,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MParamount017.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MParamount018.us">
     <title lang="en">Next Match: Football. Manchester City vs Everton (Sun 20 Dec, Midday)</title>
     <sub-title lang="en">English Women's Super League</sub-title>
@@ -15910,6 +16000,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MParamount018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MParamount019.us">
     <title lang="en">Next Match: Aberdeen vs Celtic (Sun 20 Dec, Midday)</title>
     <sub-title lang="en">Scottish Premiership</sub-title>
@@ -15984,6 +16079,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="MParamount019.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MParamount019.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -16067,6 +16167,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MParamount020.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MParamount021.us">
     <title lang="en">Next Match: Torino vs Cagliari (Sun 20 Dec, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -16146,6 +16251,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MParamount021.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MParamount022.us">
     <title lang="en">Next Match: Genoa vs Udinese (Sun 20 Dec, 5pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -16219,6 +16329,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="MParamount022.us">
+    <title lang="en">🔴 LIVE: Genoa vs Udinese</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Genoa vs Udinese. Serie A. Starts Sun 20 Dec, 5pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="MParamount022.us">
     <title lang="en">🔴 LIVE: Genoa vs Udinese</title>
     <sub-title lang="en">Serie A</sub-title>
     <desc lang="en">Genoa vs Udinese. Serie A. Starts Sun 20 Dec, 5pm UK time.</desc>
@@ -22546,6 +22663,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MPeacock018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MPeacock019.us">
     <title lang="en">Next Match: Sunderland vs Crystal Palace (Sun 20 Dec, 2pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -22625,6 +22747,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MPeacock019.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MPeacock020.us">
     <title lang="en">Next Event: Goal Rush: Matchweek 16 (Sun 20 Dec, 1:50pm)</title>
     <desc lang="en">Goal Rush: Matchweek 16. Starts Sun 20 Dec, 1:50pm UK time.</desc>
@@ -22689,6 +22816,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261220165000 +0000" stop="20261220185000 +0000" channel="MPeacock020.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220185000 +0000" stop="20261220205000 +0000" channel="MPeacock020.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -22986,10 +23118,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="MPeacock024.us">
-    <title lang="en">Next up: LIVE – Ski Halfpipe: Copper (Sun 20 Dec, 7pm)</title>
+    <title lang="en">Next up: LIVE – Ski Halfpipe: Copper (7pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Ski Halfpipe: Copper starts Sun 20 Dec, 7pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Ski Halfpipe: Copper starts at 7pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MPeacock024.us">
+    <title lang="en">🔴 LIVE: Ski Halfpipe: Copper</title>
+    <desc lang="en">Ski Halfpipe: Copper. Starts Sun 20 Dec, 7pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MPeacock025.us">
     <title lang="en">Next Match: Portland State vs Oregon (Sun 20 Dec, 9:30pm)</title>
@@ -28126,78 +28264,6 @@
     <desc lang="en">Race Day Live: San Diego. Starts Sat 16 Jan, 6pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="MSTAN05.au">
-    <title lang="en">🔴 LIVE: Cycling. Men's Elite: Antwerp</title>
-    <desc lang="en">Cycling. Men's Elite: Antwerp. UCI Cyclocross World Cup 2026/27. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="MSTAN05.au">
-    <title lang="en">🔴 LIVE: Cycling. Men's Elite: Antwerp</title>
-    <desc lang="en">Cycling. Men's Elite: Antwerp. UCI Cyclocross World Cup 2026/27. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="MSTAN05.au">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="MSTAN06.au">
     <title lang="en">🔴 LIVE: Leeds United vs Fulham</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -29152,6 +29218,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN18.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MSTAN19.au">
     <title lang="en">Next Match: Football. Charlton Athletic vs Arsenal (Sun 20 Dec, Midday)</title>
     <sub-title lang="en">English Women's Super League</sub-title>
@@ -29230,6 +29301,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN19.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MSTAN20.au">
     <title lang="en">Next Match: Football. Manchester City vs Everton (Sun 20 Dec, Midday)</title>
     <sub-title lang="en">English Women's Super League</sub-title>
@@ -29304,6 +29380,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="MSTAN20.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN20.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -29460,6 +29541,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN22.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MSTAN23.au">
     <title lang="en">Next Match: Brighton &amp; Hove Albion vs Ipswich Town (Sun 20 Dec, 2pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -29535,6 +29621,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="MSTAN23.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN23.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -29618,6 +29709,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN24.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MSTAN25.au">
     <title lang="en">Next Match: Nottingham Forest vs Everton (Sun 20 Dec, 2pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -29693,6 +29789,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="MSTAN25.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN25.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -29776,6 +29877,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN26.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MSTAN27.au">
     <title lang="en">Next Match: Football. West Ham United vs Birmingham City (Sun 20 Dec, 2pm)</title>
     <sub-title lang="en">English Women's Super League</sub-title>
@@ -29855,6 +29961,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN27.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MSTAN28.au">
     <title lang="en">Next Event: Cycling. Men's Elite: Koksijde (Sun 20 Dec, 2pm)</title>
     <desc lang="en">Cycling. Men's Elite: Koksijde. UCI Cyclocross World Cup 2026/27. Starts Sun 20 Dec, 2pm UK time.</desc>
@@ -29919,6 +30030,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="MSTAN28.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN28.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -30326,10 +30442,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="MSTAN33.au">
-    <title lang="en">Next up: LIVE – PL Weekend Wrap: Matchweek 16 Dec 21 (Sun 20 Dec, 7pm)</title>
+    <title lang="en">Next up: LIVE – PL Weekend Wrap: Matchweek 16 Dec 21 (7pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. PL Weekend Wrap: Matchweek 16 Dec 21 starts Sun 20 Dec, 7pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. PL Weekend Wrap: Matchweek 16 Dec 21 starts at 7pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="MSTAN33.au">
+    <title lang="en">🔴 LIVE: PL Weekend Wrap: Matchweek 16 Dec 21</title>
+    <desc lang="en">PL Weekend Wrap: Matchweek 16 Dec 21. Starts Sun 20 Dec, 7pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MSTAN34.au">
     <title lang="en">Next Match: Chelsea vs Aston Villa (Mon 21 Dec, 8pm)</title>
@@ -35303,6 +35425,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="NBA2.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="NBA3.uk">
     <title lang="en">Next Game: NBA. Chicago Bulls @ Dallas Mavericks (Sun 20 Dec, 1am)</title>
     <sub-title lang="en">NBA</sub-title>
@@ -35450,6 +35577,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="NBA4.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="NBA4.uk">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -36778,6 +36910,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="PPVEVENT3.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="PPVEVENT4.us">
     <title lang="en">Next up: LIVE – FSC 39 London (7pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -36844,6 +36981,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="PPVEVENT4.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="PPVEVENT4.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -36916,6 +37058,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220164500 +0000" stop="20261220184500 +0000" channel="PPVEVENT5.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220184500 +0000" stop="20261220204500 +0000" channel="PPVEVENT5.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -36999,6 +37146,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="PPVEVENT6.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="PPVEVENT7.us">
     <title lang="en">Next Event: AEW Worlds End (Sun 20 Dec, 1am)</title>
     <sub-title lang="en">PPV Event</sub-title>
@@ -37068,6 +37220,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="PPVEVENT7.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="PPVEVENT7.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -37151,6 +37308,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="PPVEVENT8.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="PPVEVENT9.us">
     <title lang="en">Next Match: BKB 63 Nelson vs Montgomery (Sun 20 Dec, 1am)</title>
     <sub-title lang="en">PPV Event</sub-title>
@@ -37230,76 +37392,7 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="Paramount005.us">
-    <title lang="en">🔴 LIVE: Sassuolo vs Parma</title>
-    <sub-title lang="en">Serie A</sub-title>
-    <desc lang="en">Sassuolo vs Parma. Serie A. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="Paramount005.us">
-    <title lang="en">🔴 LIVE: Sassuolo vs Parma</title>
-    <sub-title lang="en">Serie A</sub-title>
-    <desc lang="en">Sassuolo vs Parma. Serie A. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="Paramount005.us">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="Paramount005.us">
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="PPVEVENT9.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -37966,6 +38059,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220184500 +0000" stop="20261220204500 +0000" channel="Paramount014.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Paramount015.us">
     <title lang="en">Next Event: PBR Chicago Day 1 (Sun 20 Dec, 1:45am)</title>
     <desc lang="en">PBR Chicago Day 1. Starts Sun 20 Dec, 1:45am UK time.</desc>
@@ -38198,6 +38296,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="Paramount017.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Paramount018.us">
     <title lang="en">Next Match: Football. Manchester City vs Everton (Sun 20 Dec, Midday)</title>
     <sub-title lang="en">English Women's Super League</sub-title>
@@ -38276,6 +38379,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="Paramount018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Paramount019.us">
     <title lang="en">Next Match: Aberdeen vs Celtic (Sun 20 Dec, Midday)</title>
     <sub-title lang="en">Scottish Premiership</sub-title>
@@ -38350,6 +38458,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="Paramount019.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="Paramount019.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -38433,6 +38546,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="Paramount020.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Paramount021.us">
     <title lang="en">Next Match: Torino vs Cagliari (Sun 20 Dec, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -38512,6 +38630,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="Paramount021.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Paramount022.us">
     <title lang="en">Next Match: Genoa vs Udinese (Sun 20 Dec, 5pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -38585,6 +38708,13 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="Paramount022.us">
+    <title lang="en">🔴 LIVE: Genoa vs Udinese</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Genoa vs Udinese. Serie A. Starts Sun 20 Dec, 5pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="Paramount022.us">
     <title lang="en">🔴 LIVE: Genoa vs Udinese</title>
     <sub-title lang="en">Serie A</sub-title>
     <desc lang="en">Genoa vs Udinese. Serie A. Starts Sun 20 Dec, 5pm UK time.</desc>
@@ -44912,6 +45042,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="Peacock018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Peacock019.us">
     <title lang="en">Next Match: Sunderland vs Crystal Palace (Sun 20 Dec, 2pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -44991,6 +45126,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="Peacock019.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Peacock020.us">
     <title lang="en">Next Event: Goal Rush: Matchweek 16 (Sun 20 Dec, 1:50pm)</title>
     <desc lang="en">Goal Rush: Matchweek 16. Starts Sun 20 Dec, 1:50pm UK time.</desc>
@@ -45055,6 +45195,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20261220165000 +0000" stop="20261220185000 +0000" channel="Peacock020.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220185000 +0000" stop="20261220205000 +0000" channel="Peacock020.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -45352,10 +45497,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="Peacock024.us">
-    <title lang="en">Next up: LIVE – Ski Halfpipe: Copper (Sun 20 Dec, 7pm)</title>
+    <title lang="en">Next up: LIVE – Ski Halfpipe: Copper (7pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Ski Halfpipe: Copper starts Sun 20 Dec, 7pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Ski Halfpipe: Copper starts at 7pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="Peacock024.us">
+    <title lang="en">🔴 LIVE: Ski Halfpipe: Copper</title>
+    <desc lang="en">Ski Halfpipe: Copper. Starts Sun 20 Dec, 7pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Peacock025.us">
     <title lang="en">Next Match: Basketball. Portland State vs Oregon (Sun 20 Dec, 9:30pm)</title>
@@ -50492,80 +50643,6 @@
     <desc lang="en">Race Day Live: San Diego. Starts Sat 16 Jan, 6pm UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="SN004.ca">
-    <title lang="en">🔴 LIVE: DHL Stormers vs Lions</title>
-    <sub-title lang="en">United Rugby Championship</sub-title>
-    <desc lang="en">DHL Stormers vs Lions. United Rugby Championship. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="SN004.ca">
-    <title lang="en">🔴 LIVE: DHL Stormers vs Lions</title>
-    <sub-title lang="en">United Rugby Championship</sub-title>
-    <desc lang="en">DHL Stormers vs Lions. United Rugby Championship. Starts Sat 19 Dec, 2pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219190000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261219230000 +0000" stop="20261220010000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220050000 +0000" stop="20261220070000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220090000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="SN004.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="SN005.ca">
     <title lang="en">🔴 LIVE: Gloucester Rugby vs Saracens</title>
     <sub-title lang="en">English Premiership</sub-title>
@@ -51077,6 +51154,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN012.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="SN013.ca">
     <title lang="en">Next up: LIVE – GSOC Players' Cup - Men's &amp; Women's Quarterfinals (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -51141,6 +51223,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="SN013.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN013.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -51293,6 +51380,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN015.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="SN016.ca">
     <title lang="en">Next Event: GSOC Players' Cup - Men's &amp; Women's Semifinals (Sun 20 Dec, Midnight)</title>
     <desc lang="en">GSOC Players' Cup - Men's &amp; Women's Semifinals. Starts Sun 20 Dec, Midnight UK time.</desc>
@@ -51357,6 +51449,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="SN016.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN016.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -51433,6 +51530,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN017.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="SN018.ca">
     <title lang="en">Next Game: NHL. Montreal Canadiens @ Minnesota Wild (Sun 20 Dec, Midnight)</title>
     <sub-title lang="en">NHL</sub-title>
@@ -51501,6 +51603,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="SN018.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN018.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -51577,6 +51684,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN019.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="SN020.ca">
     <title lang="en">Next Game: NHL. Tampa Bay Lightning @ Toronto Maple Leafs (Sun 20 Dec, Midnight)</title>
     <sub-title lang="en">NHL</sub-title>
@@ -51645,6 +51757,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="SN020.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN020.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -51874,6 +51991,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN023.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="SN024.ca">
     <title lang="en">Next Match: Football. Charlton Athletic vs Arsenal (Sun 20 Dec, Midday)</title>
     <sub-title lang="en">English Women's Super League</sub-title>
@@ -51952,6 +52074,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN024.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="SN025.ca">
     <title lang="en">Next Match: Football. Manchester City vs Everton (Sun 20 Dec, Midday)</title>
     <sub-title lang="en">English Women's Super League</sub-title>
@@ -52026,6 +52153,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="SN025.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="SN025.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -52466,6 +52598,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="TSN008.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="TSN009.ca">
     <title lang="en">Next up: LIVE – NCAA Division III Football: Semifinal - Wheaton vs Wisconsin Whitewater (8pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -52532,6 +52669,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="TSN009.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="TSN009.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -53059,6 +53201,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="TSN016.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="TSN016.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -62785,6 +62932,71 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="CASOCCERPPV130.ca">
     <title lang="en">No streams available at this time</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
@@ -67530,6 +67742,71 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="CASOCCERPPV25.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="CASOCCERPPV26.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
@@ -72015,6 +72292,266 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="EPL01.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="EPL02.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="EPL03.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="EPL04.pl8x">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="ESPNPPV1.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
@@ -75850,6 +76387,71 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="MParamount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MPeacock001.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
@@ -76236,6 +76838,71 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="MSTAN04.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="MSTAN05.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="MSTAN05.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -80270,6 +80937,71 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="Paramount005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="Peacock002.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
@@ -80526,6 +81258,71 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="SN003.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219180000 +0000" stop="20261219200000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220140000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220180000 +0000" channel="SN004.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261220180000 +0000" stop="20261220200000 +0000" channel="SN004.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
