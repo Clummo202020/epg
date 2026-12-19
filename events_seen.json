@@ -28,7 +28,7 @@
   "seen": "2026-12-18T20:37:41+00:00"
  },
  "_timing": {
-  "updated": "2026-12-19T01:13:42Z",
+  "updated": "2026-12-19T01:37:27Z",
   "groups": {
    "AppleMLS": {
     "n": 2,
@@ -92,16 +92,16 @@
     "max": 0
    },
    "SN": {
-    "n": 13,
-    "missed": 2,
+    "n": 11,
+    "missed": 4,
     "applied": true,
     "median": 0,
     "min": -30,
     "max": 0
    },
    "STAN": {
-    "n": 46,
-    "missed": 24,
+    "n": 45,
+    "missed": 25,
     "applied": true,
     "median": -10,
     "min": -60,
