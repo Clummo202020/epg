@@ -44,7 +44,7 @@
   "seen": "2026-12-19T15:07:42+00:00"
  },
  "_timing": {
-  "updated": "2026-12-19T21:12:01Z",
+  "updated": "2026-12-19T21:37:25Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -52,12 +52,20 @@
     "applied": true
    },
    "CASOCCERPPV": {
-    "n": 14,
-    "missed": 14,
+    "n": 13,
+    "missed": 15,
     "applied": true,
     "median": 45,
     "min": -4,
     "max": 180
+   },
+   "EPL": {
+    "n": 4,
+    "missed": 0,
+    "applied": false,
+    "median": 0,
+    "min": 0,
+    "max": 0
    },
    "ESPNPPV": {
     "n": 19,
@@ -82,6 +90,11 @@
     "median": 0,
     "min": 0,
     "max": 0
+   },
+   "PPVEVENT": {
+    "n": 0,
+    "missed": 6,
+    "applied": false
    },
    "Paramount": {
     "n": 35,
@@ -125,12 +138,12 @@
    },
    "UEFA": {
     "n": 0,
-    "missed": 24,
+    "missed": 23,
     "applied": false
    }
   },
   "check": {
-   "compared": 51,
+   "compared": 54,
    "differ": 1,
    "examples": [
     {
