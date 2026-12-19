@@ -1681,6 +1681,26 @@ def monomax_channel(matches):
                            MONOMAX_COMPS, MONOMAX_IDLE, comp_in_title=False)
 
 
+# Premier League Live (19 Dec 2026, user): the provider's ad hoc "EPL 01 ... EPL nn" event streams (Main IPTV, category "Premier League Live"; names change,
+# e.g. "EPL 02: 15:00 Manchester City vs Hull City"). ONE shared guide channel for all of them, built like MonoMax (a block at every Premier League kick-off
+# naming that slot's matches, red-ball LIVE title, "next:" filler before each slot). Which match is on which stream is not known to the guide, so the
+# description lists every match in the slot. Not a UK service, so no 3pm blackout. New id family token pl8x (checked against all our guides, 0 hits).
+PLLIVE_CHANNEL = True
+PLLIVE_ID = "PremierLeagueLive.pl8x"
+PLLIVE_NAME = "Premier League Live streams"
+PLLIVE_COMPS = ["Premier League"]
+PLLIVE_IDLE = ("Premier League Live streams are added by the provider for each Premier League match and change from game to game. "
+               "There is no TV Guide for each stream. Scroll the Premier League Live channels to find the game you want.")
+
+
+def pllive_channel(matches):
+    """(id, name, None, shows) for the Premier League Live streams, or None when no matches."""
+    kept = [m for m in matches if m["comp"] in PLLIVE_COMPS and not m.get("tbc")]
+    return streams_channel(kept, PLLIVE_ID, PLLIVE_NAME, "Premier League Live", "the Premier League Live streams",
+                           PLLIVE_COMPS, PLLIVE_IDLE, comp_in_title=False)
+
+
+
 # PPV Events (12 Dec 2026, user): ONE generic guide channel shared by all the "PPV Events" streams (no per-event listings). New id token w3jv.
 PPV_CHANNEL = True
 PPV_ID = "PPVEvents.w3jv"
@@ -2301,6 +2321,13 @@ def build_channels(matches, english, suffix, english_only):
         else:                                          # no matches in range: plain blocks, same id
             channels.append(dummy_channel(f"{MONOMAX_ID}{suffix}", MONOMAX_NAME,
                                           "Live at event time only.", MONOMAX_IDLE))
+    if PLLIVE_CHANNEL:
+        pll = pllive_channel(matches)
+        if pll:
+            channels.append((f"{pll[0]}{suffix}",) + pll[1:])
+        else:                                          # no matches in range: plain blocks, same id
+            channels.append(dummy_channel(f"{PLLIVE_ID}{suffix}", PLLIVE_NAME,
+                                          "Live at event time only.", PLLIVE_IDLE))
     if PPV_CHANNEL:
         channels.append(dummy_channel(f"{PPV_ID}{suffix}", PPV_NAME, PPV_TITLE, PPV_DESC))
     if COUPANG_CHANNEL:
