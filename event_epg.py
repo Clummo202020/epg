@@ -179,6 +179,15 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 KICKOFF_ONLY = re.compile(r"^\s*(?P<label>[A-Za-z][A-Za-z0-9+ ]*?)\s*\|\s*(?P<num>\d+)\s*-\s*(?P<title>.+?)"
                           r"\s+(?P<h>\d{1,2})[:.](?P<m>\d{2})\s*(?P<ap>[ap]\.?m\.?)?\s*$", re.I)
 KICKOFF_EARLY_MINUTES = 0      # these streams go LIVE this many minutes before kick-off (10 until 6 Nov 2026; the user: streams are not live before the kick-off)
+# Premier League Live (19 Dec 2026, user): the provider's ad hoc Premier League streams in Main IPTV (group "Premier League Live"), named by slot with the
+# UK kick-off and the teams: "EPL 02: 15:00 Manchester City vs Hull City" (three rows share one name = one slot). "EPL 01:" is a slot with no match yet.
+# Each slot becomes ONE guide channel EPL02.pl8x (token checked against all our guides): the rows are linked to it once and the listing follows whatever
+# match the name carries. Like the "UEFA | 28 - A vs B 20:00" streams the date comes from the football guide (a match no longer listed is over, so the
+# slot shows the filler); LIVE block, red ball and "Coming up" filler as every other event slot. Not a UK service: the 3pm matches are shown.
+EPL_SLOT = re.compile(r"^\s*EPL\s*(?P<num>\d+)\s*:\s*(?P<rest>.*?)\s*$", re.I)
+EPL_TIME = re.compile(r"^(?P<h>\d{1,2})[:.](?P<m>\d{2})\s*(?P<ap>[ap]\.?m\.?)?\s+(?P<title>\S.*)$", re.I)
+EPL_TOKEN = "pl8x"
+EPL_EVENT_HOURS = 2            # a league match: 90 minutes plus stoppage time
 # Paramount+ and Peacock (6 Nov 2026, user): their streams are NOT live until about the kick-off - there is no pre-roll; the provider can only
 # link what is playing to the listed match once it is playing. So the LIVE block of these two groups starts AT the real kick-off (the
 # stream time in the name is only when the stream opens), and the "Next up: LIVE" block runs up to it. 0 = at the kick-off; a negative number
@@ -501,6 +510,9 @@ def parse_clock(text):
     return None
 
 
+_FIXTURE_INFO = {}        # (home_key, away_key, kick-off) -> (matchweek, stadium), read from the football guide with the fixtures
+
+
 def load_fixtures():
     """[(home_key, away_key, home, away, kick-off datetime UK, competition)] from the
     football guide, or None."""
@@ -562,8 +574,36 @@ def load_fixtures():
         if nxt and nxt[1].lower().startswith(comp.lower()):
             comp = nxt[1].strip()                        # with the round: "Carabao Cup 4th Round"
         out.add((_team_key(home), _team_key(away), home.strip(), away.strip(), ko, comp))
+        sub = p.findtext("sub-title") or ""
+        mw = re.search(r"Matchweek\s+(\d+)", sub) or re.search(r"Matchweek\s+(\d+)", p.findtext("desc") or "")
+        desc1 = re.sub(r"^LIVE from\s+", "", (p.findtext("desc") or "").split("\n")[0].strip())
+        venue = re.split(r"\.\s+(?:Kick-off|Premier League|Kick Off|Championship|Starts)\b", desc1)[0].strip(" .") if desc1 else ""
+        if len(venue) > 60 or "available on" in venue.lower():
+            venue = ""
+        key = (_team_key(home), _team_key(away), ko)
+        have = _FIXTURE_INFO.get(key, ("", ""))
+        _FIXTURE_INFO[key] = (have[0] or (mw[1] if mw else ""), have[1] or venue)      # 19 Dec 2026: matchweek + stadium for the EPL slots
     _FIXTURES = sorted(out, key=lambda r: r[4])
     return _FIXTURES or None
+
+
+def fixture_info(title, ko):
+    """\"Matchweek 16. Etihad Stadium.\" for the fixture named in `title` that kicks off at `ko` (football guide), else \"\"."""
+    sides = re.split(r"\s+(?:vs?\.?|-)\s+", title, maxsplit=1, flags=re.I)
+    if len(sides) != 2 or not _FIXTURE_INFO:
+        return ""
+    hk, ak = _team_key(sides[0]), _team_key(sides[1])
+    best, best_score = None, 0.0
+    for (fh, fa, fko), (mw, venue) in _FIXTURE_INFO.items():
+        if fko != ko or not (mw or venue):
+            continue
+        score = max(SequenceMatcher(None, hk, fh).ratio() + SequenceMatcher(None, ak, fa).ratio(),
+                    SequenceMatcher(None, hk, fa).ratio() + SequenceMatcher(None, ak, fh).ratio())
+        if score > best_score:
+            best, best_score = (mw, venue), score
+    if not best or best_score < 1.6:
+        return ""
+    return " ".join(x for x in ((f"Matchweek {best[0]}." if best[0] else ""), (f"{best[1]}." if best[1] else "")) if x)
 
 
 _ESPN_GAMES = {}         # sport path -> games, or "failed"
@@ -1463,6 +1503,37 @@ def _parse_name(name):
     ppv = parse_ppv_event(name)                      # PPV EVENT 01: Title (10.30 8:30 PM ET)
     if ppv:
         return ppv
+
+    n = EPL_SLOT.match(name)                         # EPL 02: 15:00 Manchester City vs Hull City  /  EPL 01:
+    if n:
+        num = int(n["num"])
+        sid, sname = f"EPL{num:02d}.{EPL_TOKEN}", f"EPL {num:02d}"
+        t = EPL_TIME.match(n["rest"])
+        if not t:                                    # no match on this slot (yet): filler only
+            return _empty_slot(name, sid, sname)
+        h, mi, ap = int(t["h"]), int(t["m"]), (t["ap"] or "").lower()
+        if ap.startswith("p") and h < 12:
+            h += 12
+        elif ap.startswith("a") and h == 12:
+            h = 0
+        title = re.sub(r"\s+", " ", t["title"]).strip(" -|:")
+        now = datetime.now(LONDON)
+        found = fixture_date(title, h, mi, now, "EPL")
+        if found:                                    # date from the football guide
+            local = found
+        elif found is False:                         # match no longer listed: it's over
+            local = now.replace(hour=h, minute=mi, second=0, microsecond=0) - timedelta(days=2)
+        else:                                        # no football guide: assume today / tomorrow
+            local = now.replace(hour=h, minute=mi, second=0, microsecond=0)
+            if local + timedelta(hours=EVENT_HOURS + PAST_EVENT_HOURS) < now:
+                local += timedelta(days=1)
+        ev = {"name": name, "slot_id": sid, "slot_name": sname, "title": title, "extra": "", "comp": "Premier League",
+              "hours": EPL_EVENT_HOURS, "early": KICKOFF_EARLY_MINUTES, "start": local.astimezone(timezone.utc)}
+        if found:
+            info = fixture_info(title, found)        # 19 Dec 2026 (user): the matchweek and the stadium in the description
+            if info:
+                ev["info"] = info
+        return ev
 
     fd = parse_darts(name) or parse_tod(name)
     if fd:
