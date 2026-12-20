@@ -2573,7 +2573,7 @@ PPV_PLAIN_VS_IS_BOXING = True
 PPV_SPORTS = [
     (re.compile(r"(?i)\b(?:BKFC|BKB|Bare[- ]?Knuckle)\b"), "Bare Knuckle Boxing"),
     (re.compile(r"(?i)\b(?:UFC|PFL|Bellator|Cage\s*Fury|Cage\s*Warriors|OKTAGON|KSW|ONE\s+(?:Fight|Championship)|Fight\s*Night|Open\s*FC|Contender\s*Series)\b"), "MMA"),
-    (re.compile(r"(?i)\b(?:WWE|AEW|NXT|TNA|NJPW|Worlds?\s*End|WrestleMania|Royal\s*Rumble|SummerSlam|RAF|Real American Freestyle)\b"), "Wrestling"),
+    (re.compile(r"(?i)\b(?:WWE|AEW|NXT|TNA|NJPW|Worlds?\s*End|WrestleMania|Royal\s*Rumble|SummerSlam|RAF|Real American Freestyle|GCW|Game\s*Changer\s*Wrestling|ROH|Ring\s+of\s+Honou?r|CMLL|AAA|Impact\s*Wrestling|MLW|Major\s+League\s+Wrestling|Progress|DEFY|Stardom|Dragon\s*Gate|Rev(?:olution)?\s*Pro|Pro[- ]?Wrestling|WrestleMania|Wrestle\w*)\b"), "Wrestling"),
     (re.compile(r"(?i)\b(?:Formula\s*1|F1|MotoGP|NASCAR|IndyCar|Supercross|Grand Prix)\b"), "Racing"),
 ]
 PPV_PLAIN_VS = re.compile(r"^(?:(?:PRELIMS?|Main Card|Undercard|Early Prelims)\s+)?[^:,.@\d]{2,30}?\s+vs\.?\s+[^:,.@\d]{2,30}$", re.I)
