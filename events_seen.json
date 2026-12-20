@@ -3,48 +3,28 @@
   "name": "Live | England tour of South Africa 2026-27 - 1st Test - South Africa vs England | all | 8K EXCLUSIVE | CA: SOCCER PPV 1",
   "seen": "2026-12-19T15:07:42+00:00"
  },
- "CASOCCERPPV10.ca": {
-  "name": "Live | Brentford vs. Newcastle | all | 8K EXCLUSIVE | CA: SOCCER PPV 10",
-  "seen": "2026-12-19T15:07:42+00:00"
+ "CASOCCERPPV25.ca": {
+  "name": "Live | Standard Liège vs. Anderlecht | all | 8K EXCLUSIVE | CA: SOCCER PPV 25",
+  "seen": "2026-12-20T14:19:57+00:00"
  },
- "CASOCCERPPV21.ca": {
-  "name": "Live | RWS: Duan 99 vs. Petchmuangkan | all | 8K EXCLUSIVE | CA: SOCCER PPV 21",
-  "seen": "2026-12-19T15:07:42+00:00"
- },
- "CASOCCERPPV22.ca": {
-  "name": "Live | Birmingham vs. West Ham | all | 8K EXCLUSIVE | CA: SOCCER PPV 22",
-  "seen": "2026-12-19T15:07:42+00:00"
- },
- "CASOCCERPPV23.ca": {
-  "name": "Live | Sevilla vs. Santander | all | 8K EXCLUSIVE | CA: SOCCER PPV 23",
-  "seen": "2026-12-19T15:07:42+00:00"
- },
- "CASOCCERPPV24.ca": {
-  "name": "Live | Khyzhniak vs. Kongolo | all | 8K EXCLUSIVE | CA: SOCCER PPV 24",
-  "seen": "2026-12-19T15:07:42+00:00"
+ "CASOCCERPPV26.ca": {
+  "name": "Live | Hannover vs. 1.FCK | all | 8K EXCLUSIVE | CA: SOCCER PPV 26",
+  "seen": "2026-12-20T14:19:57+00:00"
  },
  "CASOCCERPPV3.ca": {
-  "name": "Live | India vs. Sri Lanka | all | 8K EXCLUSIVE | CA: SOCCER PPV 3",
-  "seen": "2026-12-19T15:07:42+00:00"
+  "name": "Live | ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 | all | 8K EXCLUSIVE | CA: SOCCER PPV 3",
+  "seen": "2026-12-20T14:19:56+00:00"
  },
- "CASOCCERPPV6.ca": {
-  "name": "Live | St. Pauli vs. Hertha | all | 8K EXCLUSIVE | CA: SOCCER PPV 6",
-  "seen": "2026-12-19T15:07:42+00:00"
+ "CASOCCERPPV4.ca": {
+  "name": "Live | Road to Sharjah GP of Sharjah: Race | all | 8K EXCLUSIVE | CA: SOCCER PPV 4",
+  "seen": "2026-12-20T14:19:56+00:00"
  },
- "CASOCCERPPV7.ca": {
-  "name": "Live | South Africa Women vs. India Women | all | 8K EXCLUSIVE | CA: SOCCER PPV 7",
-  "seen": "2026-12-19T15:07:42+00:00"
- },
- "CASOCCERPPV8.ca": {
-  "name": "Live | Naiza FC 87 | all | 8K EXCLUSIVE | CA: SOCCER PPV 8",
-  "seen": "2026-12-19T15:07:42+00:00"
- },
- "CASOCCERPPV9.ca": {
-  "name": "Live | King's Cup Races: Saturday | all | 8K EXCLUSIVE | CA: SOCCER PPV 9",
-  "seen": "2026-12-19T15:07:42+00:00"
+ "CASOCCERPPV5.ca": {
+  "name": "Live | Fiorentina vs. Bologna | all | 8K EXCLUSIVE | CA: SOCCER PPV 5",
+  "seen": "2026-12-20T14:19:56+00:00"
  },
  "_timing": {
-  "updated": "2026-12-20T14:07:28Z",
+  "updated": "2026-12-20T14:19:41Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -52,12 +32,12 @@
     "applied": true
    },
    "CASOCCERPPV": {
-    "n": 4,
-    "missed": 24,
+    "n": 22,
+    "missed": 10,
     "applied": true,
-    "median": 44,
+    "median": 50,
     "min": 44,
-    "max": 45
+    "max": 150
    },
    "EPL": {
     "n": 4,
@@ -68,15 +48,15 @@
     "max": 0
    },
    "ESPNPPV": {
-    "n": 3,
-    "missed": 109,
+    "n": 24,
+    "missed": 61,
     "applied": false,
-    "median": -5,
+    "median": -10,
     "min": -30,
-    "max": 0
+    "max": 145
    },
    "NBA": {
-    "n": 4,
+    "n": 10,
     "missed": 0,
     "applied": false,
     "median": 0,
@@ -85,7 +65,7 @@
    },
    "NFL": {
     "n": 13,
-    "missed": 2,
+    "missed": 1,
     "applied": false,
     "median": 0,
     "min": 0,
@@ -97,8 +77,8 @@
     "applied": false
    },
    "Paramount": {
-    "n": 38,
-    "missed": 161,
+    "n": 27,
+    "missed": 71,
     "applied": true,
     "median": 50,
     "min": 0,
@@ -106,15 +86,15 @@
    },
    "Peacock": {
     "n": 18,
-    "missed": 43,
+    "missed": 47,
     "applied": true,
     "median": -10,
     "min": -80,
     "max": 0
    },
    "SN": {
-    "n": 13,
-    "missed": 7,
+    "n": 20,
+    "missed": 2,
     "applied": true,
     "median": 0,
     "min": -10,
@@ -129,8 +109,8 @@
     "max": -5
    },
    "TSN": {
-    "n": 3,
-    "missed": 30,
+    "n": 2,
+    "missed": 20,
     "applied": true,
     "median": -12,
     "min": -12,
@@ -143,7 +123,7 @@
    }
   },
   "check": {
-   "compared": 37,
+   "compared": 50,
    "differ": 0,
    "examples": []
   }
