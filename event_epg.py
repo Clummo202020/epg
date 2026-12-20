@@ -2717,7 +2717,7 @@ def build(events, now):
             comp = ""                                      # already in the title / extra text
         desc = f"{ev['title']}." + (f" {comp}." if comp else "") + \
                (f" {ev['extra']}." if ev["extra"] else "") + \
-               f" Starts {when} UK time." + (f" {ev['info']}" if ev.get("info") else "") + (f" {ev['tv']}" if ev.get("tv") else "")
+               (f" Kick Off {when} UK time." if is_epl_slot(sid) else f" Starts {when} UK time.") + (f" {ev['info']}" if ev.get("info") else "") + (f" {ev['tv']}" if ev.get("tv") else "")
         in_range = start <= now + timedelta(days=MAX_DAYS_AHEAD)
         # Out of range: "Coming up" blocks only up to the range limit (the guide stops at
         # HORIZON_HOURS anyway); the LIVE block is added once the event comes into range.
@@ -2736,7 +2736,7 @@ def build(events, now):
                 stamp = f"{uk(kickoff):%H:%M}" if soon else when
                 add_programme(tv, sid, t, b, f"Next up: LIVE \u2013 {ev['title']} ({stamp})",
                               "Next up: LIVE",
-                              f"Next up: LIVE. {ev['title']} starts " + (f"at {stamp}" if soon else stamp) + " UK time." + (f" {ev['tv']}" if ev.get("tv") else ""))
+                              f"Next up: LIVE. {ev['title']} " + ("kicks off " if is_epl_slot(sid) else "starts ") + (f"at {stamp}" if soon else stamp) + " UK time." + (f" {ev['tv']}" if ev.get("tv") else ""))
             else:
                 # 8 Nov 2026 (user): the same wording as the club guides - "Next Match" (US games "Next Game", other events "Next Event")
                 # on every block before the event; only the LAST block before LIVE says "Next up: LIVE" (above). No ⏭.
