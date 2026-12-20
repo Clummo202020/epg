@@ -118,6 +118,17 @@ FINISHED_DESC = GENERIC_DESC           # was "<event> has now finished. The next
 FINISHED_TITLE = "This event has now finished"   # 8 Nov 2026 briefly generic; restored 9 Nov (user): finished = this title + the generic description, an EMPTY slot = the generic title
 
 
+# 20 Dec 2026 (user): PlaylistLabs fetches the guide on its own timer, so its copy can be older than the provider's change to a
+# stream's name - a Premier League Live row then named the NEW match while the guide still said the OLD one "has now finished".
+# After a match (and for an empty slot) the Premier League Live slots therefore use wording that stays true whichever copy is held.
+EPL_AFTER_TITLE = "Premier League Live"
+EPL_AFTER_DESC = "Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes."
+
+
+def is_epl_slot(sid):
+    return sid.lower().startswith("epl") and sid.lower().endswith("." + EPL_TOKEN)
+
+
 def finished_desc(ev):
     return FINISHED_DESC       # 8 Nov 2026 (user): the generic text only - the event's name is already in the stream's name
 
@@ -2748,7 +2759,10 @@ def build(events, now):
             fill = timedelta(hours=ended_filler_hours(sid))
             while t < end + fill:
                 b = min(t + timedelta(hours=BLOCK_HOURS), end + fill)
-                add_programme(tv, sid, t, b, FINISHED_TITLE, None, finished_desc(ev))
+                if is_epl_slot(sid):
+                    add_programme(tv, sid, t, b, EPL_AFTER_TITLE, None, EPL_AFTER_DESC)
+                else:
+                    add_programme(tv, sid, t, b, FINISHED_TITLE, None, finished_desc(ev))
                 count += 1
                 t = b
     t0 = now.replace(minute=0, second=0, microsecond=0)
@@ -2771,7 +2785,10 @@ def build(events, now):
         t = t0
         while t < now + timedelta(hours=ended_filler_hours(sid)):
             b = t + timedelta(hours=BLOCK_HOURS)
-            add_programme(tv, sid, t, b, FINISHED_TITLE if finished else offline_title(ended[sid]), None, desc)
+            if is_epl_slot(sid):
+                add_programme(tv, sid, t, b, EPL_AFTER_TITLE, None, EPL_AFTER_DESC)
+            else:
+                add_programme(tv, sid, t, b, FINISHED_TITLE if finished else offline_title(ended[sid]), None, desc)
             count += 1
             t = b
     normalise_slot_ids(tv)
