@@ -44,7 +44,7 @@
   "seen": "2026-12-19T15:07:42+00:00"
  },
  "_timing": {
-  "updated": "2026-12-20T00:37:21Z",
+  "updated": "2026-12-20T01:07:22Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -60,12 +60,9 @@
     "max": 180
    },
    "EPL": {
-    "n": 4,
-    "missed": 0,
-    "applied": false,
-    "median": 0,
-    "min": 0,
-    "max": 0
+    "n": 0,
+    "missed": 5,
+    "applied": false
    },
    "ESPNPPV": {
     "n": 18,
@@ -93,12 +90,12 @@
    },
    "PPVEVENT": {
     "n": 0,
-    "missed": 6,
+    "missed": 7,
     "applied": false
    },
    "Paramount": {
-    "n": 35,
-    "missed": 70,
+    "n": 33,
+    "missed": 72,
     "applied": true,
     "median": 50,
     "min": 0,
@@ -116,17 +113,17 @@
     "n": 20,
     "missed": 0,
     "applied": true,
-    "median": 0,
+    "median": -5,
     "min": -10,
-    "max": 290
+    "max": 0
    },
    "STAN": {
-    "n": 42,
-    "missed": 28,
+    "n": 44,
+    "missed": 26,
     "applied": true,
     "median": -10,
     "min": -60,
-    "max": 295
+    "max": -5
    },
    "TSN": {
     "n": 8,
@@ -143,16 +140,9 @@
    }
   },
   "check": {
-   "compared": 54,
-   "differ": 1,
-   "examples": [
-    {
-     "match": "Northampton Saints vs. Exeter Chiefs",
-     "ours": "2026-12-19T12:30Z",
-     "liveonsat": "2026-12-19T17:30Z",
-     "source": "League Two"
-    }
-   ]
+   "compared": 22,
+   "differ": 0,
+   "examples": []
   }
  }
 }
