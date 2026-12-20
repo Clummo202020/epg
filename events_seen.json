@@ -44,7 +44,7 @@
   "seen": "2026-12-19T15:07:42+00:00"
  },
  "_timing": {
-  "updated": "2026-12-20T13:37:22Z",
+  "updated": "2026-12-20T14:07:28Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -60,9 +60,12 @@
     "max": 45
    },
    "EPL": {
-    "n": 0,
-    "missed": 5,
-    "applied": false
+    "n": 4,
+    "missed": 0,
+    "applied": false,
+    "median": 0,
+    "min": 0,
+    "max": 0
    },
    "ESPNPPV": {
     "n": 3,
@@ -90,12 +93,12 @@
    },
    "PPVEVENT": {
     "n": 0,
-    "missed": 7,
+    "missed": 2,
     "applied": false
    },
    "Paramount": {
-    "n": 14,
-    "missed": 91,
+    "n": 38,
+    "missed": 161,
     "applied": true,
     "median": 50,
     "min": 0,
@@ -119,7 +122,7 @@
    },
    "STAN": {
     "n": 34,
-    "missed": 36,
+    "missed": 35,
     "applied": true,
     "median": -10,
     "min": -60,
@@ -140,7 +143,7 @@
    }
   },
   "check": {
-   "compared": 26,
+   "compared": 37,
    "differ": 0,
    "examples": []
   }
