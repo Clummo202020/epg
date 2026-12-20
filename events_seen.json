@@ -44,7 +44,7 @@
   "seen": "2026-12-19T15:07:42+00:00"
  },
  "_timing": {
-  "updated": "2026-12-20T06:37:26Z",
+  "updated": "2026-12-20T07:07:44Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -52,12 +52,12 @@
     "applied": true
    },
    "CASOCCERPPV": {
-    "n": 8,
-    "missed": 20,
+    "n": 4,
+    "missed": 24,
     "applied": true,
-    "median": 45,
+    "median": 44,
     "min": 44,
-    "max": 48
+    "max": 45
    },
    "EPL": {
     "n": 0,
@@ -65,10 +65,10 @@
     "applied": false
    },
    "ESPNPPV": {
-    "n": 14,
-    "missed": 98,
+    "n": 3,
+    "missed": 109,
     "applied": false,
-    "median": -10,
+    "median": -5,
     "min": -30,
     "max": 0
    },
@@ -94,16 +94,16 @@
     "applied": false
    },
    "Paramount": {
-    "n": 25,
-    "missed": 80,
+    "n": 14,
+    "missed": 91,
     "applied": true,
-    "median": 30,
+    "median": 50,
     "min": 0,
     "max": 55
    },
    "Peacock": {
-    "n": 21,
-    "missed": 40,
+    "n": 18,
+    "missed": 43,
     "applied": true,
     "median": -10,
     "min": -80,
@@ -118,19 +118,19 @@
     "max": 0
    },
    "STAN": {
-    "n": 40,
-    "missed": 30,
+    "n": 34,
+    "missed": 36,
     "applied": true,
     "median": -10,
     "min": -60,
     "max": -5
    },
    "TSN": {
-    "n": 7,
-    "missed": 26,
+    "n": 3,
+    "missed": 30,
     "applied": true,
     "median": -12,
-    "min": -30,
+    "min": -12,
     "max": -12
    },
    "UEFA": {
@@ -140,7 +140,7 @@
    }
   },
   "check": {
-   "compared": 22,
+   "compared": 26,
    "differ": 0,
    "examples": []
   }
