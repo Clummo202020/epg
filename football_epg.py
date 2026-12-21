@@ -305,8 +305,13 @@ def _round_window(first, next_first):
     return start, end
 
 
+SHOW_MATCHWEEK = False     # 21 Dec 2026 (user): no match week anywhere (club channels, Goal Rush) - set True to bring "(Matchweek 17)" / "(MW17)" back
+
+
 def league_matchweek(comp_name, day):
-    """The match week (a number) of a league match (Premier League or EFL) on this UK date, or None if not known."""
+    """The match week (a number) of a league match (Premier League or EFL) on this UK date, or None if not known (always None while SHOW_MATCHWEEK is False)."""
+    if not SHOW_MATCHWEEK:
+        return None
     table = LEAGUE_MATCHWEEKS.get(comp_name)
     if not table:
         return None

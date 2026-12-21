@@ -634,7 +634,8 @@ def fixture_info(title, ko):
             best, best_score = (mw, venue), score
     if not best or best_score < 1.6:
         return ""
-    return " ".join(x for x in ((f"Matchweek {best[0]}." if best[0] else ""), (f"{best[1]}." if best[1] else "")) if x)
+    # 21 Dec 2026 (user): no matchweek on the Premier League Live slots - the stadium only (best[0] is still read, in case it comes back)
+    return " ".join(x for x in ((f"{best[1]}." if best[1] else ""),) if x)
 
 
 _ESPN_GAMES = {}         # sport path -> games, or "failed"
