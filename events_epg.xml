@@ -1185,7 +1185,7 @@
     <display-name lang="en">EPL 04</display-name>
   </channel>
   <channel id="EPL05.pl8x">
-    <display-name lang="en">EPL 05:</display-name>
+    <display-name lang="en">EPL 05: 20:00 Chelsea vs Aston Villa</display-name>
     <display-name lang="en">EPL 05</display-name>
   </channel>
   <channel id="ESPNPPV1.us">
@@ -4548,6 +4548,74 @@
     <display-name lang="en">UEFA | 09 - Lugano vs Sint-Truiden 8:00 PM</display-name>
     <display-name lang="en">UEFA | 9</display-name>
   </channel>
+  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Next up: LIVE – Chelsea vs Aston Villa (8pm)</title>
+    <sub-title lang="en">Next up: LIVE</sub-title>
+    <desc lang="en">Next up: LIVE. Chelsea vs Aston Villa kicks off at 8pm UK time.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="EPL05.pl8x">
+    <title lang="en">🔴 LIVE: Chelsea vs Aston Villa</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Chelsea vs Aston Villa. Premier League. Kick Off Mon 21 Dec, 8pm UK time. Matchweek 16. Stamford Bridge.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222020000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222040000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222060000 +0000" stop="20261222080000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222080000 +0000" stop="20261222100000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222100000 +0000" stop="20261222120000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222140000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222180000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="EPL05.pl8x">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="MParamount014.us">
     <title lang="en">Next Event: Concacaf Champions Cup Draw (Tue 22 Dec, 1am)</title>
     <sub-title lang="en">Concacaf Champions Cup</sub-title>
@@ -22481,6 +22549,11 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261222194500 +0000" stop="20261222214500 +0000" channel="Peacock018.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="Peacock019.us">
     <title lang="en">Next Event: Skiing. Women's Slalom: Courchevel Run 2 (Tue 22 Dec, 7:45pm)</title>
     <desc lang="en">Skiing. Women's Slalom: Courchevel Run 2. Starts Tue 22 Dec, 7:45pm UK time.</desc>
@@ -22542,10 +22615,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261222180000 +0000" stop="20261222194500 +0000" channel="Peacock019.us">
-    <title lang="en">Next up: LIVE – Skiing. Women's Slalom: Courchevel Run 2 (Tue 22 Dec, 7:45pm)</title>
+    <title lang="en">Next up: LIVE – Skiing. Women's Slalom: Courchevel Run 2 (7:45pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Skiing. Women's Slalom: Courchevel Run 2 starts Tue 22 Dec, 7:45pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Skiing. Women's Slalom: Courchevel Run 2 starts at 7:45pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222194500 +0000" stop="20261222214500 +0000" channel="Peacock019.us">
+    <title lang="en">🔴 LIVE: Skiing. Women's Slalom: Courchevel Run 2</title>
+    <desc lang="en">Skiing. Women's Slalom: Courchevel Run 2. Starts Tue 22 Dec, 7:45pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="Peacock020.us">
     <title lang="en">Next Game: Performance View: Detroit Pistons @ Oklahoma City Thunder (Wed 23 Dec, Midnight)</title>
@@ -48216,71 +48295,6 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="EPL04.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221180000 +0000" stop="20261221200000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221200000 +0000" stop="20261221220000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222000000 +0000" stop="20261222020000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222020000 +0000" stop="20261222040000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222060000 +0000" stop="20261222080000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222080000 +0000" stop="20261222100000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222100000 +0000" stop="20261222120000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222120000 +0000" stop="20261222140000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222160000 +0000" stop="20261222180000 +0000" channel="EPL05.pl8x">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261222180000 +0000" stop="20261222200000 +0000" channel="EPL05.pl8x">
     <title lang="en">Premier League Live</title>
     <desc lang="en">Premier League Live. The match is shown in the stream name. This listing updates when the guide next refreshes.</desc>
     <category lang="en">Sports</category>
