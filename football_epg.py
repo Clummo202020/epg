@@ -305,6 +305,11 @@ def _round_window(first, next_first):
     return start, end
 
 
+# 22 Dec 2026 (user): stadium names that are written differently from ESPN's. Key = ESPN's name exactly, value = what the guide shows.
+# The Premier League Live slots in event_epg.py read the stadium from this guide, so they follow automatically.
+VENUE_RENAMES = {
+    "Coventry Building Society Arena": "The CBS Arena",
+}
 SHOW_MATCHWEEK = False     # 21 Dec 2026 (user): no match week anywhere (club channels, Goal Rush) - set True to bring "(Matchweek 17)" / "(MW17)" back
 
 
@@ -792,8 +797,8 @@ def collect_matches(events_by_comp, match_minutes):
             venue = comp.get("venue") or {}
             venue_txt = ""
             if venue.get("fullName"):
-                venue_txt = venue["fullName"]              # 17 Nov (user): the stadium only, no city / town
-                desc.append(f"{venue_txt}.")
+                venue_txt = VENUE_RENAMES.get(venue["fullName"].strip(), venue["fullName"])   # 17 Nov (user): the stadium only, no city / town
+                desc.append(f"Live from {venue_txt}.")        # 22 Dec 2026 (user): "Live from St. James' Park. Kick-off: 8pm." (was the stadium alone)
             desc.append("Kick-off time to be confirmed." if tbc else f"Kick-off: {ko:%H:%M}.")
 
             matches.append({
@@ -1498,7 +1503,7 @@ def skyplus_channel(matches):
                            SKYPLUS_COMPS, SKYPLUS_IDLE, efl_label=True)
 
 
-def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_label=False, ko_words=None, tail=None, comp_in_title=True, extra=None):
+def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_label=False, ko_words=None, tail=None, comp_in_title=True, extra=None, plain_desc=False):
     """(id, name, None, shows) for a shared event-streams channel (Sky Sports+, Setanta), or None.
     One block per kick-off time; kick-offs that overlap share ONE block (so an earlier match doesn't vanish when
     a later one starts); the time before a block says what's coming up.
@@ -1517,6 +1522,8 @@ def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_la
         start = min(m["start"] for m in ms)
         ko = start.astimezone(LONDON)
         kos = sorted({m["start"] for m in ms})
+        # plain_desc (Setanta, 22 Dec 2026, user): MonoMax-style "Sat 26 Dec, 12:30pm kick-off: A v B." - the competition is named in the text only when the block is not all Premier League
+        desc_comp = comp_in_title and not (plain_desc and {m["comp"] for m in ms} == {comps_order[0]})
         parts = []
         for k in kos:
             at = [m for m in ms if m["start"] == k]
@@ -1524,7 +1531,7 @@ def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_la
             for c in comps_order:
                 games = sorted(m["title"] for m in at if m["comp"] == c)
                 if games:
-                    comps.append((f"{STREAMS_SHORT.get(c, c)}: " if comp_in_title else "") + ", ".join(games))
+                    comps.append((f"{STREAMS_SHORT.get(c, c)}: " if desc_comp else "") + ", ".join(games))
             parts.append((k, ". ".join(comps)))
         n = len(ms)
         ko_word = (ko_words[0] if n == 1 else ko_words[1]) if ko_words else f"kick-off{'s' if n != 1 else ''}"
@@ -1532,10 +1539,10 @@ def streams_channel(kept, chan_id, name, label, where, comps_order, idle, efl_la
         if extra and tail and {m["comp"] for m in ms} == extra[0]:
             closing += " " + extra[1]                  # Setanta (8 Dec 2026, user): the stadium-sound line only on Champions League blocks
         if len(kos) == 1:
-            desc = ((f"{ko:%a %d %b}, {ko:%H:%M} {ko_word} on {where} - " if comp_in_title else f"{ko:%a %d %b}, {ko:%H:%M} {ko_word}: ")      # Premier League+ (18 Nov, user): no "on the Premier League+ streams - Premier League"
+            desc = ((f"{ko:%a %d %b}, {ko:%H:%M} {ko_word} on {where} - " if comp_in_title and not plain_desc else f"{ko:%a %d %b}, {ko:%H:%M} {ko_word}: ")      # Premier League+ (18 Nov, user): no "on the Premier League+ streams - Premier League"
                     + parts[0][1] + "." + closing)
         else:
-            desc = ((f"{ko:%a %d %b} on {where} - " if comp_in_title else f"{ko:%a %d %b}: ")
+            desc = ((f"{ko:%a %d %b} on {where} - " if comp_in_title and not plain_desc else f"{ko:%a %d %b}: ")
                     + " ".join(f"{k.astimezone(LONDON):%H:%M}: {txt}." for k, txt in parts)
                     + closing)
         cs = {m["comp"] for m in ms}
@@ -1591,12 +1598,15 @@ def setanta_uefa_ok(m):
     return any(is_eng) or (len(names) == 2 and all(n in big for n in names))
 SETANTA_IDLE = ("Setanta Sports event streams carry Premier League and UEFA Champions League football, plus Bundesliga, Bundesliga 2, "
                 "La Liga, Serie A, Ligue 1, EFL Cup, NBA, EuroLeague Basketball, NHL, Formula 1, Formula E, NASCAR, UFC, PFL, "
-                "Bellator MMA and tennis. Each event is on its own stream - scroll the Setanta channels to find it.")   # 21 Nov 2026 (user): a mention only - scheduled blocks are Premier League only
+                "Bellator MMA and tennis. This is a streaming service from Eurasia so there is no TV Guide. "
+                "Each event is on its own stream - scroll the Setanta channels to find it.")   # 22 Dec 2026 (user): "streaming service from Eurasia" / "no TV Guide" added   # 21 Nov 2026 (user): a mention only - scheduled blocks are Premier League only
 # Closing sentence of every Setanta match description (Premier League and European matchdays alike):
 # "Tue 03 Nov, 20:00 KO's on the Setanta Sports streams - Champions League: A v B, C v D. Each match is on its own stream - ..."
 SETANTA_SOUND = "Most streams offer stadium sound only with no commentary."      # 8 Dec 2026 (user): Champions League blocks only
-SETANTA_TAIL = ("This match is on its own stream - scroll the Setanta Event channels to find it. ",
-                "Each match is on its own stream - scroll the Setanta Event channels to find it.")
+SETANTA_TAIL = ("Setanta Sports broadcasts Premier League and UEFA matches on its Event streams. This is a streaming service from Eurasia so there is no TV Guide. "
+                "Commentary is in English, but some streams are stadium sound only with no commentary. This match is on its own stream - scroll the Setanta Event channels to find the game you want.",
+                "Setanta Sports broadcasts Premier League and UEFA matches on its Event streams. This is a streaming service from Eurasia so there is no TV Guide. "
+                "Commentary is in English, but some streams are stadium sound only with no commentary. Each match is on its own stream - scroll the Setanta Event channels to find the game you want.")   # 22 Dec 2026 (user): MonoMax-style wording, the stadium-sound sentence on every block
 
 
 def setanta_channel(matches):
@@ -1604,8 +1614,7 @@ def setanta_channel(matches):
     kept = [m for m in matches if m["comp"] in SETANTA_COMPS and not m.get("tbc")
             and (m["comp"] not in UEFA_COMPETITIONS or setanta_uefa_ok(m))]
     return streams_channel(kept, SETANTA_ID, SETANTA_NAME, "Setanta", "the Setanta Sports streams",
-                           SETANTA_COMPS, SETANTA_IDLE, ko_words=("KO", "KO's"), tail=SETANTA_TAIL,
-                           extra=({"UEFA Champions League"}, SETANTA_SOUND))
+                           SETANTA_COMPS, SETANTA_IDLE, tail=SETANTA_TAIL, plain_desc=True)
 
 
 # Premier League+ (31 Oct 2026): ONE guide channel for the "Premier League+ 1-10" streams (both playlists), built like

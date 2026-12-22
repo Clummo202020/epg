@@ -338,7 +338,7 @@ def collect_matches(events_by_comp, match_minutes):
             venue_txt = ""
             if venue.get("fullName"):
                 venue_txt = venue["fullName"]              # 17 Nov (user): the stadium only, no city / town
-                desc.append(f"{venue_txt}.")
+                desc.append(f"Live from {venue_txt}.")        # 22 Dec 2026 (user): "Live from <stadium>. Kick-off: 8pm." like the football guide
             desc.append("Kick-off time to be confirmed." if tbc else f"Kick-off: {ko:%H:%M}.")
 
             matches.append({

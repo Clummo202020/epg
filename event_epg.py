@@ -587,7 +587,7 @@ def load_fixtures():
         out.add((_team_key(home), _team_key(away), home.strip(), away.strip(), ko, comp))
         sub = p.findtext("sub-title") or ""
         mw = re.search(r"Matchweek\s+(\d+)", sub) or re.search(r"Matchweek\s+(\d+)", p.findtext("desc") or "")
-        desc1 = re.sub(r"^LIVE from\s+", "", (p.findtext("desc") or "").split("\n")[0].strip())
+        desc1 = re.sub(r"(?i)^LIVE from\s+", "", (p.findtext("desc") or "").split("\n")[0].strip())
         venue = re.split(r"\.\s+(?:Kick-off|Premier League|Kick Off|Championship|Starts)\b", desc1)[0].strip(" .") if desc1 else ""
         if len(venue) > 60 or "available on" in venue.lower():
             venue = ""
@@ -635,7 +635,7 @@ def fixture_info(title, ko):
     if not best or best_score < 1.6:
         return ""
     # 21 Dec 2026 (user): no matchweek on the Premier League Live slots - the stadium only (best[0] is still read, in case it comes back)
-    return " ".join(x for x in ((f"{best[1]}." if best[1] else ""),) if x)
+    return f"Live from {best[1]}." if best[1] else ""      # 22 Dec 2026 (user): "Live from Emirates Stadium." like the club channels
 
 
 _ESPN_GAMES = {}         # sport path -> games, or "failed"
