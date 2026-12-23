@@ -24,7 +24,7 @@
   "seen": "2026-12-20T14:19:56+00:00"
  },
  "_timing": {
-  "updated": "2026-12-23T04:37:25Z",
+  "updated": "2026-12-23T05:07:26Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -35,9 +35,9 @@
     "n": 13,
     "missed": 19,
     "applied": true,
-    "median": 638,
+    "median": 668,
     "min": 44,
-    "max": 638
+    "max": 668
    },
    "ESPNPPV": {
     "n": 7,
@@ -69,8 +69,8 @@
     "applied": false
    },
    "Paramount": {
-    "n": 14,
-    "missed": 84,
+    "n": 19,
+    "missed": 79,
     "applied": true,
     "median": 50,
     "min": 0,
@@ -93,8 +93,8 @@
     "max": 0
    },
    "STAN": {
-    "n": 27,
-    "missed": 42,
+    "n": 28,
+    "missed": 41,
     "applied": true,
     "median": -10,
     "min": -60,
