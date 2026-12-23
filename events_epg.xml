@@ -21754,6 +21754,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261224003000 +0000" stop="20261224023000 +0000" channel="Peacock022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="Peacock023.us">
     <title lang="en">Next Game: NBA. Dallas Mavericks @ Golden State Warriors (Wed 23 Dec, 3:30am)</title>
     <sub-title lang="en">NBA</sub-title>
@@ -21821,6 +21826,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261223223000 +0000" stop="20261224003000 +0000" channel="Peacock023.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224023000 +0000" channel="Peacock023.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -27134,6 +27144,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261224003000 +0000" stop="20261224023000 +0000" channel="TSN021.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="TSN022.ca">
     <title lang="en">Next Game: NBA on TSN: Portland Trail Blazers @ Boston Celtics (Thu 24 Dec, 12:30am)</title>
     <sub-title lang="en">NBA</sub-title>
@@ -27207,10 +27222,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="TSN022.ca">
-    <title lang="en">Next up: LIVE – NBA on TSN: Portland Trail Blazers @ Boston Celtics (Thu 24 Dec, 12:30am)</title>
+    <title lang="en">Next up: LIVE – NBA on TSN: Portland Trail Blazers @ Boston Celtics (12:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NBA on TSN: Portland Trail Blazers @ Boston Celtics starts Thu 24 Dec, 12:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NBA on TSN: Portland Trail Blazers @ Boston Celtics starts at 12:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224023000 +0000" channel="TSN022.ca">
+    <title lang="en">🔴 LIVE: NBA on TSN: Portland Trail Blazers @ Boston Celtics</title>
+    <sub-title lang="en">NBA</sub-title>
+    <desc lang="en">NBA on TSN: Portland Trail Blazers @ Boston Celtics. Starts Thu 24 Dec, 12:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223020000 +0000" channel="TSN023.ca">
     <title lang="en">Next Game: NBA on TSN: Dunk the Halls - San Antonio Spurs vs New York Knicks (Fri 25 Dec, 5pm)</title>
