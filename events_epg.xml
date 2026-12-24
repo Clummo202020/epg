@@ -4808,6 +4808,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="CASOCCERPPV5.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="CASOCCERPPV6.ca">
     <title lang="en">Next Match: American Football. Wyoming vs Tulane (Thu 24 Dec, 8:30pm)</title>
     <desc lang="en">American Football. Wyoming vs Tulane. NCAA Football. Starts Thu 24 Dec, 8:30pm UK time.</desc>
@@ -4944,6 +4949,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261225150000 +0000" stop="20261225170000 +0000" channel="ESPNPPV1.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="ESPNPPV1.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -18997,6 +19007,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261225164500 +0000" stop="20261225184500 +0000" channel="NFL1.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="NFL10.uk">
     <title lang="en">Next Game: NFL. Patriots at Jets (Sun 27 Dec, 6pm)</title>
     <sub-title lang="en">NFL</sub-title>
@@ -19928,6 +19943,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="PPVEVENT2.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="PPVEVENT3.us">
     <title lang="en">Next Event: Boxing. LBW Paul vs Doumbe (Thu 24 Dec, 7pm)</title>
     <sub-title lang="en">PPV Event</sub-title>
@@ -20001,6 +20021,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261225150000 +0000" stop="20261225170000 +0000" channel="PPVEVENT3.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="PPVEVENT3.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -33632,6 +33657,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="SN001.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="SN002.ca">
     <title lang="en">Next Event: Misplays of the Year - Countdown (Fri 25 Dec, 12:30am)</title>
     <desc lang="en">Misplays of the Year - Countdown. Starts Fri 25 Dec, 12:30am UK time.</desc>
@@ -35542,10 +35572,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261225160000 +0000" stop="20261225170000 +0000" channel="TSN001.ca">
-    <title lang="en">Next up: LIVE – NBA on TSN: Dunk the Halls - San Antonio Spurs vs New York Knicks (Fri 25 Dec, 5pm)</title>
+    <title lang="en">Next up: LIVE – NBA on TSN: Dunk the Halls - San Antonio Spurs vs New York Knicks (5pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NBA on TSN: Dunk the Halls - San Antonio Spurs vs New York Knicks starts Fri 25 Dec, 5pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. NBA on TSN: Dunk the Halls - San Antonio Spurs vs New York Knicks starts at 5pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225190000 +0000" channel="TSN001.ca">
+    <title lang="en">🔴 LIVE: NBA on TSN: Dunk the Halls - San Antonio Spurs vs New York Knicks</title>
+    <sub-title lang="en">NBA</sub-title>
+    <desc lang="en">NBA on TSN: Dunk the Halls - San Antonio Spurs vs New York Knicks. Starts Fri 25 Dec, 5pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261224160000 +0000" stop="20261224180000 +0000" channel="TSN002.ca">
     <title lang="en">Next Match: 2026 Spengler Cup: SCL Tigers vs Adler Mannheim (Sat 26 Dec, 2pm)</title>
