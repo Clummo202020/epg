@@ -1,30 +1,18 @@
 {
- "CASOCCERPPV1.ca": {
-  "name": "Live | England tour of South Africa 2026-27 - 1st Test - South Africa vs England | all | 8K EXCLUSIVE | CA: SOCCER PPV 1",
-  "seen": "2026-12-19T15:07:42+00:00"
- },
- "CASOCCERPPV25.ca": {
-  "name": "Live | Standard Liège vs. Anderlecht | all | 8K EXCLUSIVE | CA: SOCCER PPV 25",
-  "seen": "2026-12-20T14:19:57+00:00"
- },
- "CASOCCERPPV26.ca": {
-  "name": "Live | Hannover vs. 1.FCK | all | 8K EXCLUSIVE | CA: SOCCER PPV 26",
-  "seen": "2026-12-20T14:19:57+00:00"
+ "CASOCCERPPV2.ca": {
+  "name": "Live | Jake Paul vs. Doumbe: Prelims | all | 8K EXCLUSIVE | CA: SOCCER PPV 2",
+  "seen": "2026-12-24T15:37:41+00:00"
  },
  "CASOCCERPPV3.ca": {
-  "name": "Live | ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 | all | 8K EXCLUSIVE | CA: SOCCER PPV 3",
-  "seen": "2026-12-20T14:19:56+00:00"
+  "name": "Live | Jake Paul vs. Cédric Doumbé: Prelims | all | 8K EXCLUSIVE | CA: SOCCER PPV 3",
+  "seen": "2026-12-24T15:37:41+00:00"
  },
  "CASOCCERPPV4.ca": {
-  "name": "Live | Road to Sharjah GP of Sharjah: Race | all | 8K EXCLUSIVE | CA: SOCCER PPV 4",
-  "seen": "2026-12-20T14:19:56+00:00"
- },
- "CASOCCERPPV5.ca": {
-  "name": "Live | Fiorentina vs. Bologna | all | 8K EXCLUSIVE | CA: SOCCER PPV 5",
-  "seen": "2026-12-20T14:19:56+00:00"
+  "name": "Live | India vs. Sri Lanka | all | 8K EXCLUSIVE | CA: SOCCER PPV 4",
+  "seen": "2026-12-24T15:37:41+00:00"
  },
  "_timing": {
-  "updated": "2026-12-24T15:07:24Z",
+  "updated": "2026-12-24T15:37:25Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -32,32 +20,21 @@
     "applied": true
    },
    "CASOCCERPPV": {
-    "n": 5,
-    "missed": 27,
-    "applied": true,
-    "median": 45,
-    "min": 44,
-    "max": 150
-   },
-   "ESPNPPV": {
-    "n": 7,
-    "missed": 78,
-    "applied": false,
-    "median": -5,
-    "min": -30,
-    "max": 0
+    "n": 0,
+    "missed": 7,
+    "applied": true
    },
    "NBA": {
-    "n": 10,
-    "missed": 0,
+    "n": 11,
+    "missed": 1,
     "applied": false,
     "median": 0,
     "min": 0,
     "max": 0
    },
    "NFL": {
-    "n": 13,
-    "missed": 1,
+    "n": 11,
+    "missed": 5,
     "applied": false,
     "median": 0,
     "min": 0,
@@ -69,27 +46,27 @@
     "applied": false
    },
    "Paramount": {
-    "n": 23,
-    "missed": 75,
+    "n": 41,
+    "missed": 121,
     "applied": true,
     "median": 50,
     "min": 0,
-    "max": 50
+    "max": 55
    },
    "Peacock": {
-    "n": 16,
-    "missed": 49,
+    "n": 21,
+    "missed": 37,
     "applied": true,
     "median": -10,
     "min": -80,
-    "max": 155
+    "max": 0
    },
    "SN": {
-    "n": 14,
-    "missed": 8,
+    "n": 19,
+    "missed": 0,
     "applied": true,
     "median": 0,
-    "min": -10,
+    "min": -30,
     "max": 0
    },
    "STAN": {
@@ -102,7 +79,7 @@
    },
    "TSN": {
     "n": 0,
-    "missed": 22,
+    "missed": 26,
     "applied": true
    },
    "UEFA": {
@@ -112,7 +89,7 @@
    }
   },
   "check": {
-   "compared": 30,
+   "compared": 48,
    "differ": 0,
    "examples": []
   }
