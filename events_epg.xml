@@ -4524,78 +4524,6 @@
     <display-name lang="en">UEFA | 09 - Lugano vs Sint-Truiden 8:00 PM</display-name>
     <display-name lang="en">UEFA | 9</display-name>
   </channel>
-  <programme start="20261224203000 +0000" stop="20261224223000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">🔴 LIVE: American Football. Wyoming vs Tulane</title>
-    <desc lang="en">American Football. Wyoming vs Tulane. NCAA Football. Starts Thu 24 Dec, 8:30pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261224223000 +0000" stop="20261224233000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">🔴 LIVE: American Football. Wyoming vs Tulane</title>
-    <desc lang="en">American Football. Wyoming vs Tulane. NCAA Football. Starts Thu 24 Dec, 8:30pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261224233000 +0000" stop="20261225013000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225033000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225053000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225053000 +0000" stop="20261225073000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225073000 +0000" stop="20261225093000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225093000 +0000" stop="20261225113000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225113000 +0000" stop="20261225133000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225133000 +0000" stop="20261225153000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225153000 +0000" stop="20261225173000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225173000 +0000" stop="20261225193000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225213000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225233000 +0000" channel="CASOCCERPPV6.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="MParamount001.us">
     <title lang="en">Next Match: Sheffield United vs Middlesbrough (Sat 26 Dec, 12:30pm)</title>
     <sub-title lang="en">Championship</sub-title>
@@ -11508,10 +11436,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261226000000 +0000" stop="20261226013000 +0000" channel="MSTAN01.au">
-    <title lang="en">Next up: LIVE – Race Start • Sydney Hobart 2026 (Sat 26 Dec, 1:30am)</title>
+    <title lang="en">Next up: LIVE – Race Start • Sydney Hobart 2026 (1:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Race Start • Sydney Hobart 2026 starts Sat 26 Dec, 1:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Race Start • Sydney Hobart 2026 starts at 1:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261226013000 +0000" stop="20261226033000 +0000" channel="MSTAN01.au">
+    <title lang="en">🔴 LIVE: Race Start • Sydney Hobart 2026</title>
+    <desc lang="en">Race Start • Sydney Hobart 2026. Starts Sat 26 Dec, 1:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="MSTAN02.au">
     <title lang="en">Next Match: Aston Villa vs Leeds United (Sat 26 Dec, 12:30pm)</title>
@@ -33311,6 +33245,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261226013000 +0000" stop="20261226033000 +0000" channel="SN002.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261225000000 +0000" stop="20261225010000 +0000" channel="SN003.ca">
     <title lang="en">Next up: LIVE – NHL's Best of 2026 (1am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -53280,6 +53219,71 @@
   </programme>
   <programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="CASOCCERPPV59.ca">
     <title lang="en">No streams available at this time</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225020000 +0000" stop="20261225040000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225040000 +0000" stop="20261225060000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225080000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225080000 +0000" stop="20261225100000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225100000 +0000" stop="20261225120000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225120000 +0000" stop="20261225140000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225160000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225180000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225200000 +0000" stop="20261225220000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261225220000 +0000" stop="20261226000000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="CASOCCERPPV6.ca">
+    <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
