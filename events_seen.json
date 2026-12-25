@@ -12,7 +12,7 @@
   "seen": "2026-12-24T15:37:41+00:00"
  },
  "_timing": {
-  "updated": "2026-12-25T04:37:25Z",
+  "updated": "2026-12-25T05:07:30Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -54,8 +54,8 @@
     "max": 55
    },
    "Peacock": {
-    "n": 21,
-    "missed": 37,
+    "n": 22,
+    "missed": 36,
     "applied": true,
     "median": -10,
     "min": -80,
@@ -70,8 +70,8 @@
     "max": 0
    },
    "STAN": {
-    "n": 35,
-    "missed": 25,
+    "n": 37,
+    "missed": 23,
     "applied": true,
     "median": -10,
     "min": -60,
