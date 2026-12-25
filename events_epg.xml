@@ -11736,6 +11736,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="MSTAN04.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="MSTAN05.au">
     <title lang="en">Next Match: Everton vs Sunderland (Sat 26 Dec, 3pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -33298,6 +33303,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="SN007.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="SN008.ca">
     <title lang="en">Next Match: Bristol Bears vs Newcastle Red Bulls (Sat 26 Dec, 3:05pm)</title>
     <sub-title lang="en">English Premiership</sub-title>
@@ -34839,6 +34849,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="TSN002.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="TSN003.ca">
     <title lang="en">Next Match: NCAA Football: Fenway Bowl - James Madison vs Pittsburgh (Sat 26 Dec, 7pm)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -34912,10 +34927,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="TSN003.ca">
-    <title lang="en">Next up: LIVE – NCAA Football: Fenway Bowl - James Madison vs Pittsburgh (Sat 26 Dec, 7pm)</title>
+    <title lang="en">Next up: LIVE – NCAA Football: Fenway Bowl - James Madison vs Pittsburgh (7pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NCAA Football: Fenway Bowl - James Madison vs Pittsburgh starts Sat 26 Dec, 7pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. NCAA Football: Fenway Bowl - James Madison vs Pittsburgh starts at 7pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261226190000 +0000" stop="20261226210000 +0000" channel="TSN003.ca">
+    <title lang="en">🔴 LIVE: NCAA Football: Fenway Bowl - James Madison vs Pittsburgh</title>
+    <sub-title lang="en">NCAA</sub-title>
+    <desc lang="en">NCAA Football: Fenway Bowl - James Madison vs Pittsburgh. Starts Sat 26 Dec, 7pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261225180000 +0000" stop="20261225200000 +0000" channel="TSN005.ca">
     <title lang="en">Next Match: NCAA Football: Ventures Bowl - Marshall vs Central Michigan (Sat 26 Dec, 10:30pm)</title>
