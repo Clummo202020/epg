@@ -12,7 +12,7 @@
   "seen": "2026-12-26T13:37:39+00:00"
  },
  "_timing": {
-  "updated": "2026-12-26T22:37:26Z",
+  "updated": "2026-12-26T23:07:23Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -28,12 +28,12 @@
     "max": 60
    },
    "ESPNPPV": {
-    "n": 2,
-    "missed": 2,
+    "n": 1,
+    "missed": 3,
     "applied": false,
-    "median": -18,
+    "median": -30,
     "min": -30,
-    "max": -5
+    "max": -30
    },
    "NBA": {
     "n": 8,
