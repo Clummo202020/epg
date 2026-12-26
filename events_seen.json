@@ -12,7 +12,7 @@
   "seen": "2026-12-24T15:37:41+00:00"
  },
  "_timing": {
-  "updated": "2026-12-26T12:37:24Z",
+  "updated": "2026-12-26T13:07:26Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -40,14 +40,9 @@
     "min": 0,
     "max": 0
    },
-   "PPVEVENT": {
-    "n": 0,
-    "missed": 3,
-    "applied": false
-   },
    "Paramount": {
-    "n": 31,
-    "missed": 62,
+    "n": 46,
+    "missed": 81,
     "applied": true,
     "median": 50,
     "min": 0,
@@ -89,7 +84,7 @@
    }
   },
   "check": {
-   "compared": 48,
+   "compared": 55,
    "differ": 0,
    "examples": []
   }
