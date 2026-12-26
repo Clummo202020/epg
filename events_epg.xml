@@ -4818,6 +4818,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="CASOCCERPPV13.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="CASOCCERPPV14.ca">
     <title lang="en">Next Match: Czechia U20 vs Norway U20 (Sat 26 Dec, 7pm)</title>
     <desc lang="en">Czechia U20 vs Norway U20. Starts Sat 26 Dec, 7pm UK time.</desc>
@@ -5026,6 +5031,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="CASOCCERPPV17.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="CASOCCERPPV17.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -5905,6 +5915,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261227161500 +0000" stop="20261227181500 +0000" channel="ESPNPPV3.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="ESPNPPV4.us">
     <title lang="en">Next Event: Sat, 12/26 - ESPN FC (Sat 26 Dec, 10pm)</title>
     <desc lang="en">Sat, 12/26 - ESPN FC. Starts Sat 26 Dec, 10pm UK time.</desc>
@@ -6775,6 +6790,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="MParamount010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="MParamount010.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -13703,6 +13723,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="MSTAN10.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="MSTAN100.au">
     <title lang="en">Next Event: Race 1: Jerez Asian Le Mans Cup 2026/27 (Sat 16 Jan, 9:30am)</title>
     <desc lang="en">Race 1: Jerez Asian Le Mans Cup 2026/27. Starts Sat 16 Jan, 9:30am UK time.</desc>
@@ -13838,6 +13863,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="MSTAN11.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226173000 +0000" channel="MSTAN12.au">
     <title lang="en">Next up: LIVE – Sale vs Gloucester (5:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -13904,6 +13934,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="MSTAN12.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="MSTAN12.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14640,10 +14675,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="MSTAN22.au">
-    <title lang="en">Next up: LIVE – Manchester United vs Nottingham Forest (Sun 27 Dec, 4:30pm)</title>
+    <title lang="en">Next up: LIVE – Manchester United vs Nottingham Forest (4:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Manchester United vs Nottingham Forest starts Sun 27 Dec, 4:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Manchester United vs Nottingham Forest starts at 4:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="MSTAN22.au">
+    <title lang="en">🔴 LIVE: Manchester United vs Nottingham Forest</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Manchester United vs Nottingham Forest. Premier League Matchweek 17 2026/2027. Starts Sun 27 Dec, 4:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="MSTAN23.au">
     <title lang="en">Next Match: Manchester United vs Nottingham Forest (Sun 27 Dec, 4:30pm)</title>
@@ -14718,10 +14760,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="MSTAN23.au">
-    <title lang="en">Next up: LIVE – Manchester United vs Nottingham Forest (Sun 27 Dec, 4:30pm)</title>
+    <title lang="en">Next up: LIVE – Manchester United vs Nottingham Forest (4:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Manchester United vs Nottingham Forest starts Sun 27 Dec, 4:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Manchester United vs Nottingham Forest starts at 4:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="MSTAN23.au">
+    <title lang="en">🔴 LIVE: Manchester United vs Nottingham Forest</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Manchester United vs Nottingham Forest. Premier League Matchweek 17 2026/2027. Starts Sun 27 Dec, 4:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="MSTAN24.au">
     <title lang="en">Next Match: Bath vs Leicester (Sun 27 Dec, 5:25pm)</title>
@@ -20709,6 +20758,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="NBA8.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="NFL10.uk">
     <title lang="en">Next Game: NFL. Patriots at Jets (Sun 27 Dec, 6pm)</title>
     <sub-title lang="en">NFL</sub-title>
@@ -22218,6 +22272,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="Paramount010.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="Paramount010.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -28706,6 +28765,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="Peacock005.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226173000 +0000" channel="Peacock006.us">
     <title lang="en">Next up: LIVE – Performance View: Hull City vs Liverpool (5:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
@@ -28770,6 +28834,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="Peacock006.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="Peacock006.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -35295,6 +35364,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="SN003.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="SN004.ca">
     <title lang="en">Next Game: NHL. Tampa Bay Lightning @ Florida Panthers (Sat 26 Dec, 11pm)</title>
     <sub-title lang="en">NHL</sub-title>
@@ -36429,6 +36503,11 @@
     <desc lang="en">Benetton vs Zebre Parma. United Rugby Championship. Starts Sun 27 Dec, 1:30pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
+  </programme>
+  <programme start="20261227163000 +0000" stop="20261227183000 +0000" channel="SN018.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
   </programme>
   <programme start="20261226160000 +0000" stop="20261226180000 +0000" channel="SN019.ca">
     <title lang="en">Next Match: Edinburgh vs Glasgow Warriors (Sun 27 Dec, 3pm)</title>
