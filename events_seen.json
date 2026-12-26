@@ -1,18 +1,18 @@
 {
+ "CASOCCERPPV1.ca": {
+  "name": "Live | Big Bash League 2026-27 - 12th Match - Sydney Sixers vs Brisbane Heat | all | 8K EXCLUSIVE | CA: SOCCER PPV 1",
+  "seen": "2026-12-26T13:37:39+00:00"
+ },
  "CASOCCERPPV2.ca": {
-  "name": "Live | Jake Paul vs. Doumbe: Prelims | all | 8K EXCLUSIVE | CA: SOCCER PPV 2",
-  "seen": "2026-12-24T15:37:41+00:00"
+  "name": "Live | South Africa vs. England | all | 8K EXCLUSIVE | CA: SOCCER PPV 2",
+  "seen": "2026-12-26T13:37:39+00:00"
  },
  "CASOCCERPPV3.ca": {
-  "name": "Live | Jake Paul vs. Cédric Doumbé: Prelims | all | 8K EXCLUSIVE | CA: SOCCER PPV 3",
-  "seen": "2026-12-24T15:37:41+00:00"
- },
- "CASOCCERPPV4.ca": {
-  "name": "Live | India vs. Sri Lanka | all | 8K EXCLUSIVE | CA: SOCCER PPV 4",
-  "seen": "2026-12-24T15:37:41+00:00"
+  "name": "Live | Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars | all | 8K EXCLUSIVE | CA: SOCCER PPV 3",
+  "seen": "2026-12-26T13:37:39+00:00"
  },
  "_timing": {
-  "updated": "2026-12-26T13:07:26Z",
+  "updated": "2026-12-26T13:37:25Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -20,31 +20,42 @@
     "applied": true
    },
    "CASOCCERPPV": {
-    "n": 0,
-    "missed": 7,
-    "applied": true
+    "n": 11,
+    "missed": 6,
+    "applied": true,
+    "median": 45,
+    "min": 45,
+    "max": 60
+   },
+   "ESPNPPV": {
+    "n": 2,
+    "missed": 2,
+    "applied": false,
+    "median": -18,
+    "min": -30,
+    "max": -5
    },
    "NBA": {
-    "n": 11,
-    "missed": 1,
+    "n": 8,
+    "missed": 0,
     "applied": false,
     "median": 0,
     "min": 0,
     "max": 0
    },
    "NFL": {
-    "n": 11,
-    "missed": 5,
+    "n": 10,
+    "missed": 2,
     "applied": false,
     "median": 0,
     "min": 0,
     "max": 0
    },
    "Paramount": {
-    "n": 46,
-    "missed": 81,
+    "n": 41,
+    "missed": 61,
     "applied": true,
-    "median": 50,
+    "median": 45,
     "min": 0,
     "max": 55
    },
@@ -57,7 +68,7 @@
     "max": 0
    },
    "SN": {
-    "n": 19,
+    "n": 23,
     "missed": 0,
     "applied": true,
     "median": 0,
@@ -74,7 +85,7 @@
    },
    "TSN": {
     "n": 0,
-    "missed": 26,
+    "missed": 34,
     "applied": true
    },
    "UEFA": {
@@ -84,7 +95,7 @@
    }
   },
   "check": {
-   "compared": 55,
+   "compared": 64,
    "differ": 0,
    "examples": []
   }
