@@ -11,12 +11,8 @@
   "name": "Live | Big Bash League 2026-27 - 13th Match - Perth Scorchers vs Melbourne Stars | all | 8K EXCLUSIVE | CA: SOCCER PPV 3",
   "seen": "2026-12-26T13:37:39+00:00"
  },
- "ESPNPPV1.us": {
-  "name": "Live | Western Sydney Wanderers FC vs Newcastle Jets | Sat 26 Dec 03:35 Est (US) | 8k Exclusive | US: ESPN+ PPV 1",
-  "seen": "2026-12-28T14:37:36+00:00"
- },
  "_timing": {
-  "updated": "2026-12-28T14:37:24Z",
+  "updated": "2026-12-28T15:07:24Z",
   "groups": {
    "AppleMLS": {
     "n": 0,
@@ -32,9 +28,12 @@
     "max": 60
    },
    "ESPNPPV": {
-    "n": 0,
-    "missed": 4,
-    "applied": false
+    "n": 1,
+    "missed": 3,
+    "applied": false,
+    "median": -30,
+    "min": -30,
+    "max": -30
    },
    "NBA": {
     "n": 8,
@@ -80,6 +79,11 @@
     "n": 0,
     "missed": 34,
     "applied": true
+   },
+   "UEFA": {
+    "n": 0,
+    "missed": 23,
+    "applied": false
    }
   },
   "check": {
