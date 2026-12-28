@@ -10845,6 +10845,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="MSTAN28.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="MSTAN29.au">
     <title lang="en">Next Event: Afternoon Show: Day 3 • Sydney Hobart 2026 (Mon 28 Dec, 5am)</title>
     <desc lang="en">Afternoon Show: Day 3 • Sydney Hobart 2026. Starts Mon 28 Dec, 5am UK time.</desc>
@@ -10912,6 +10917,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="MSTAN29.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="MSTAN29.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -11051,6 +11061,12 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="MSTAN31.au">
+    <title lang="en">🔴 LIVE: Morning Show: Day 4 • Sydney Hobart 2026</title>
+    <desc lang="en">Morning Show: Day 4 • Sydney Hobart 2026. Starts Mon 28 Dec, 11pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="MSTAN31.au">
     <title lang="en">🔴 LIVE: Morning Show: Day 4 • Sydney Hobart 2026</title>
     <desc lang="en">Morning Show: Day 4 • Sydney Hobart 2026. Starts Mon 28 Dec, 11pm UK time.</desc>
     <category lang="en">Sports</category>
@@ -16106,6 +16122,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261228225000 +0000" stop="20261229005000 +0000" channel="NFL15.uk">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229005000 +0000" stop="20261229025000 +0000" channel="NFL15.uk">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -22732,6 +22753,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="Peacock015.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="Peacock016.us">
     <title lang="en">Next Game: Performance View: Cleveland Cavaliers @ Boston Celtics (Tue 29 Dec, 12:30am)</title>
     <desc lang="en">Performance View: Cleveland Cavaliers @ Boston Celtics. Starts Tue 29 Dec, 12:30am UK time.</desc>
@@ -22877,10 +22903,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="Peacock017.us">
-    <title lang="en">Next up: LIVE – NBA. Cleveland Cavaliers @ Boston Celtics (Tue 29 Dec, 1am)</title>
+    <title lang="en">Next up: LIVE – NBA. Cleveland Cavaliers @ Boston Celtics (1am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NBA. Cleveland Cavaliers @ Boston Celtics starts Tue 29 Dec, 1am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NBA. Cleveland Cavaliers @ Boston Celtics starts at 1am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="Peacock017.us">
+    <title lang="en">🔴 LIVE: NBA. Cleveland Cavaliers @ Boston Celtics</title>
+    <sub-title lang="en">NBA</sub-title>
+    <desc lang="en">NBA. Cleveland Cavaliers @ Boston Celtics. Starts Tue 29 Dec, 1am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="Peacock018.us">
     <title lang="en">Next Match: Basketball. Cornell vs Washington (Tue 29 Dec, 3am)</title>
@@ -28498,80 +28531,6 @@
     <desc lang="en">Skiing. Women's Giant Slalom: Kroplatz Run 1. Starts Tue 19 Jan, 9:30am UK time.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="SN022.ca">
-    <title lang="en">🔴 LIVE: NHL. Philadelphia @ Chicago</title>
-    <sub-title lang="en">NHL</sub-title>
-    <desc lang="en">NHL. Philadelphia @ Chicago. Starts Sun 27 Dec, 8pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="SN022.ca">
-    <title lang="en">🔴 LIVE: NHL. Philadelphia @ Chicago</title>
-    <sub-title lang="en">NHL</sub-title>
-    <desc lang="en">NHL. Philadelphia @ Chicago. Starts Sun 27 Dec, 8pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20261227230000 +0000" stop="20261228010000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228010000 +0000" stop="20261228030000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228030000 +0000" stop="20261228050000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228050000 +0000" stop="20261228070000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228070000 +0000" stop="20261228090000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228090000 +0000" stop="20261228110000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228110000 +0000" stop="20261228130000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228130000 +0000" stop="20261228150000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228170000 +0000" stop="20261228190000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="SN022.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261227203000 +0000" stop="20261227223000 +0000" channel="SN023.ca">
     <title lang="en">🔴 LIVE: NBA. Oklahoma City Thunder @ Houston Rockets</title>
     <sub-title lang="en">NBA</sub-title>
@@ -28939,6 +28898,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="TSN012.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="TSN013.ca">
     <title lang="en">Next Match: 2026 Spengler Cup: TBD vs Ilves Tampere (Mon 28 Dec, 2pm)</title>
     <desc lang="en">2026 Spengler Cup: TBD vs Ilves Tampere. Starts Mon 28 Dec, 2pm UK time.</desc>
@@ -29003,6 +28967,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261228230000 +0000" stop="20261229010000 +0000" channel="TSN013.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="TSN013.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -29305,6 +29274,13 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="TSN017.ca">
+    <title lang="en">🔴 LIVE: NCAA Women's Basketball: Syracuse vs Duke</title>
+    <sub-title lang="en">NCAA</sub-title>
+    <desc lang="en">NCAA Women's Basketball: Syracuse vs Duke. Starts Mon 28 Dec, 11pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="TSN018.ca">
     <title lang="en">Next Match: NCAA Women's Basketball: UNC Wilmington vs North Carolina (Tue 29 Dec, 1am)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -29378,10 +29354,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="TSN018.ca">
-    <title lang="en">Next up: LIVE – NCAA Women's Basketball: UNC Wilmington vs North Carolina (Tue 29 Dec, 1am)</title>
+    <title lang="en">Next up: LIVE – NCAA Women's Basketball: UNC Wilmington vs North Carolina (1am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NCAA Women's Basketball: UNC Wilmington vs North Carolina starts Tue 29 Dec, 1am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NCAA Women's Basketball: UNC Wilmington vs North Carolina starts at 1am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="TSN018.ca">
+    <title lang="en">🔴 LIVE: NCAA Women's Basketball: UNC Wilmington vs North Carolina</title>
+    <sub-title lang="en">NCAA</sub-title>
+    <desc lang="en">NCAA Women's Basketball: UNC Wilmington vs North Carolina. Starts Tue 29 Dec, 1am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="TSN019.ca">
     <title lang="en">Next Match: Field Pass with The Pat McAfee Show: New York Giants vs Detroit Lions (Tue 29 Dec, 1:15am)</title>
@@ -71461,6 +71444,71 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SN021.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228040000 +0000" stop="20261228060000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228060000 +0000" stop="20261228080000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228080000 +0000" stop="20261228100000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228100000 +0000" stop="20261228120000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228120000 +0000" stop="20261228140000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228140000 +0000" stop="20261228160000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228180000 +0000" stop="20261228200000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228200000 +0000" stop="20261228220000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261229000000 +0000" channel="SN022.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229000000 +0000" stop="20261229020000 +0000" channel="SN022.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
