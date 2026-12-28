@@ -22440,6 +22440,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261229002000 +0000" stop="20261229022000 +0000" channel="Peacock011.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="Peacock012.us">
     <title lang="en">Next Event: Sunday Night Football Final (Mon 28 Dec, 4:30am)</title>
     <desc lang="en">Sunday Night Football Final. Starts Mon 28 Dec, 4:30am UK time.</desc>
@@ -22788,10 +22793,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261229000000 +0000" stop="20261229003000 +0000" channel="Peacock016.us">
-    <title lang="en">Next up: LIVE – Performance View: Cleveland Cavaliers @ Boston Celtics (Tue 29 Dec, 12:30am)</title>
+    <title lang="en">Next up: LIVE – Performance View: Cleveland Cavaliers @ Boston Celtics (12:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Performance View: Cleveland Cavaliers @ Boston Celtics starts Tue 29 Dec, 12:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Performance View: Cleveland Cavaliers @ Boston Celtics starts at 12:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229023000 +0000" channel="Peacock016.us">
+    <title lang="en">🔴 LIVE: Performance View: Cleveland Cavaliers @ Boston Celtics</title>
+    <desc lang="en">Performance View: Cleveland Cavaliers @ Boston Celtics. Starts Tue 29 Dec, 12:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="Peacock017.us">
     <title lang="en">Next Game: NBA. Cleveland Cavaliers @ Boston Celtics (Tue 29 Dec, 1am)</title>
