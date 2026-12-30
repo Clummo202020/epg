@@ -10034,6 +10034,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="MSTAN48.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261230220000 +0000" stop="20261231000000 +0000" channel="MSTAN49.au">
     <title lang="en">Next Match: Leeds United vs Everton (Fri 1 Jan, 8pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -23908,6 +23913,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="TSN029.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261230220000 +0000" stop="20261231000000 +0000" channel="TSN030.ca">
     <title lang="en">Next Match: NCAA Men's Basketball: East Carolina vs Memphis (Thu 31 Dec, 2:30am)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -24221,6 +24231,13 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20261231224500 +0000" stop="20261231234500 +0000" channel="TSN033.ca">
+    <title lang="en">🔴 LIVE: NCAA Football: Las Vegas Bowl - USC vs Ole Miss</title>
+    <sub-title lang="en">NCAA</sub-title>
+    <desc lang="en">NCAA Football: Las Vegas Bowl - USC vs Ole Miss. Starts Thu 31 Dec, 8:45pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
   <programme start="20261230220000 +0000" stop="20261231000000 +0000" channel="TSN034.ca">
     <title lang="en">Next Match: NCAA Men's Basketball: Western Kentucky vs Kennesaw State (Thu 31 Dec, 11pm)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -24294,10 +24311,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="TSN034.ca">
-    <title lang="en">Next up: LIVE – NCAA Men's Basketball: Western Kentucky vs Kennesaw State (Thu 31 Dec, 11pm)</title>
+    <title lang="en">Next up: LIVE – NCAA Men's Basketball: Western Kentucky vs Kennesaw State (11pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NCAA Men's Basketball: Western Kentucky vs Kennesaw State starts Thu 31 Dec, 11pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. NCAA Men's Basketball: Western Kentucky vs Kennesaw State starts at 11pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261231230000 +0000" stop="20270101010000 +0000" channel="TSN034.ca">
+    <title lang="en">🔴 LIVE: NCAA Men's Basketball: Western Kentucky vs Kennesaw State</title>
+    <sub-title lang="en">NCAA</sub-title>
+    <desc lang="en">NCAA Men's Basketball: Western Kentucky vs Kennesaw State. Starts Thu 31 Dec, 11pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261230220000 +0000" stop="20261231000000 +0000" channel="TSN035.ca">
     <title lang="en">Next Match: NCAA Women's Basketball: Alabama vs South Carolina (Fri 1 Jan, Midnight)</title>
