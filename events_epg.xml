@@ -22840,6 +22840,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270101233000 +0000" stop="20270102013000 +0000" channel="TSN036.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="TSN037.ca">
     <title lang="en">Next Match: NCAA Women's Basketball: Oklahoma vs Ole Miss (Fri 1 Jan, 1am)</title>
     <sub-title lang="en">NCAA</sub-title>
@@ -22983,6 +22988,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270101213000 +0000" stop="20270101233000 +0000" channel="TSN038.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270101233000 +0000" stop="20270102013000 +0000" channel="TSN038.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -23267,10 +23277,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270101220000 +0000" stop="20270101232000 +0000" channel="TSN042.ca">
-    <title lang="en">Next up: LIVE – 2027 United Cup Tennis: Day #2 (Sydney) (Fri 1 Jan, 11:20pm)</title>
+    <title lang="en">Next up: LIVE – 2027 United Cup Tennis: Day #2 (Sydney) (11:20pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. 2027 United Cup Tennis: Day #2 (Sydney) starts Fri 1 Jan, 11:20pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. 2027 United Cup Tennis: Day #2 (Sydney) starts at 11:20pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270101232000 +0000" stop="20270102012000 +0000" channel="TSN042.ca">
+    <title lang="en">🔴 LIVE: 2027 United Cup Tennis: Day #2 (Sydney)</title>
+    <desc lang="en">2027 United Cup Tennis: Day #2 (Sydney). Starts Fri 1 Jan, 11:20pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20261231220000 +0000" stop="20270101000000 +0000" channel="TSN043.ca">
     <title lang="en">Next Game: NBA on TSN: Dallas Mavericks @ Houston Rockets (Sat 2 Jan, 1:30am)</title>
