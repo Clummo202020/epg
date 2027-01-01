@@ -9476,6 +9476,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="MSTAN49.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="MSTAN50.au">
     <title lang="en">Next Match: Gloucester vs Bristol (Fri 1 Jan, 7:40pm)</title>
     <desc lang="en">Gloucester vs Bristol. Premiership Rugby Round 9 2026/27. Starts Fri 1 Jan, 7:40pm UK time.</desc>
@@ -9540,6 +9545,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102064000 +0000" stop="20270102084000 +0000" channel="MSTAN50.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102084000 +0000" stop="20270102104000 +0000" channel="MSTAN50.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -18791,10 +18801,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="Peacock043.us">
-    <title lang="en">Next up: LIVE – Skiing. Men's Giant Slalom: Kranjska Gora Run 1 (Sat 2 Jan, 9am)</title>
+    <title lang="en">Next up: LIVE – Skiing. Men's Giant Slalom: Kranjska Gora Run 1 (9am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Skiing. Men's Giant Slalom: Kranjska Gora Run 1 starts Sat 2 Jan, 9am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Skiing. Men's Giant Slalom: Kranjska Gora Run 1 starts at 9am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="Peacock043.us">
+    <title lang="en">🔴 LIVE: Skiing. Men's Giant Slalom: Kranjska Gora Run 1</title>
+    <desc lang="en">Skiing. Men's Giant Slalom: Kranjska Gora Run 1. Starts Sat 2 Jan, 9am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="Peacock044.us">
     <title lang="en">Next Event: Skiing. Men's Giant Slalom: Kranjska Gora Run 2 (Sat 2 Jan, Midday)</title>
@@ -22845,6 +22861,11 @@
     <desc lang="en">2027 United Cup Tennis: Day #2. Starts Fri 1 Jan, 11pm UK time.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
   </programme>
   <programme start="20270101080000 +0000" stop="20270101100000 +0000" channel="TSN042.ca">
     <title lang="en">Next Event: 2027 United Cup Tennis: Day #2 (Sydney) (Fri 1 Jan, 11:20pm)</title>
