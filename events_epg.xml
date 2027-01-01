@@ -9652,6 +9652,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270102213000 +0000" stop="20270102233000 +0000" channel="MSTAN51.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="MSTAN52.au">
     <title lang="en">Next Match: Brighton &amp; Hove Albion vs Manchester United (Sat 2 Jan, 12:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -9731,6 +9736,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102193000 +0000" stop="20270102213000 +0000" channel="MSTAN52.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102233000 +0000" channel="MSTAN52.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -19063,10 +19073,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="Peacock045.us">
-    <title lang="en">Next up: LIVE – NFL. Washington Commanders @ Jacksonville Jaguars (Sat 2 Jan, 9:30pm)</title>
+    <title lang="en">Next up: LIVE – NFL. Washington Commanders @ Jacksonville Jaguars (9:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NFL. Washington Commanders @ Jacksonville Jaguars starts Sat 2 Jan, 9:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. NFL. Washington Commanders @ Jacksonville Jaguars starts at 9:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102213000 +0000" stop="20270102233000 +0000" channel="Peacock045.us">
+    <title lang="en">🔴 LIVE: NFL. Washington Commanders @ Jacksonville Jaguars</title>
+    <sub-title lang="en">NFL</sub-title>
+    <desc lang="en">NFL. Washington Commanders @ Jacksonville Jaguars. Starts Sat 2 Jan, 9:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="Peacock046.us">
     <title lang="en">Next Match: Ice Hockey. Stonehill vs Notre Dame (Sat 2 Jan, 9pm)</title>
@@ -22884,6 +22901,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102192000 +0000" stop="20270102212000 +0000" channel="TSN042.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102212000 +0000" stop="20270102232000 +0000" channel="TSN042.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
