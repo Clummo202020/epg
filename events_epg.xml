@@ -3741,10 +3741,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102100000 +0000" stop="20270102113000 +0000" channel="MParamount021.us">
-    <title lang="en">Next up: LIVE – Cagliari vs Genoa (Sat 2 Jan, 11:30am)</title>
+    <title lang="en">Next up: LIVE – Cagliari vs Genoa (11:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Cagliari vs Genoa starts Sat 2 Jan, 11:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Cagliari vs Genoa starts at 11:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102133000 +0000" channel="MParamount021.us">
+    <title lang="en">🔴 LIVE: Cagliari vs Genoa</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Cagliari vs Genoa. Serie A. Starts Sat 2 Jan, 11:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101120000 +0000" channel="MParamount022.us">
     <title lang="en">Next Match: Fiorentina vs Lazio (Sat 2 Jan, 2pm)</title>
@@ -13071,10 +13078,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102100000 +0000" stop="20270102113000 +0000" channel="Paramount021.us">
-    <title lang="en">Next up: LIVE – Cagliari vs Genoa (Sat 2 Jan, 11:30am)</title>
+    <title lang="en">Next up: LIVE – Cagliari vs Genoa (11:30am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Cagliari vs Genoa starts Sat 2 Jan, 11:30am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Cagliari vs Genoa starts at 11:30am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102133000 +0000" channel="Paramount021.us">
+    <title lang="en">🔴 LIVE: Cagliari vs Genoa</title>
+    <sub-title lang="en">Serie A</sub-title>
+    <desc lang="en">Cagliari vs Genoa. Serie A. Starts Sat 2 Jan, 11:30am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101100000 +0000" stop="20270101120000 +0000" channel="Paramount022.us">
     <title lang="en">Next Match: Fiorentina vs Lazio (Sat 2 Jan, 2pm)</title>
@@ -22945,6 +22959,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20270102092000 +0000" stop="20270102112000 +0000" channel="TSN042.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102112000 +0000" stop="20270102132000 +0000" channel="TSN042.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
