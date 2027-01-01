@@ -270,7 +270,9 @@ def order_names(by_family):
 # Stan Sport." (nothing else found) or "... It is also available on Peacock and Stan Sport." (one other channel). Women's matches are skipped
 # (the same club names appear in WSL / NWSL streams). To add a service: one line in EVENT_SERVICES.
 # ---------------------------------------------------------------------------------------------------------------------------------------
-EVENT_SERVICES = (("Paramount+", re.compile(r"^M?Paramount\d")), ("Peacock", re.compile(r"^M?Peacock\d")), ("Stan Sport", re.compile(r"^M?STAN\d")))
+# 1 Jan 2027 (user): Stan Sport is hidden from the playlists while he monitors the provider's stream names, so it is NOT offered as another
+# way to watch. To bring it back, add (("Stan Sport", re.compile(r"^M?STAN\d"))) to this tuple again.
+EVENT_SERVICES = (("Paramount+", re.compile(r"^M?Paramount\d")), ("Peacock", re.compile(r"^M?Peacock\d")))
 EVENTS_FILE = "events_epg.xml"
 _LONDON = ZoneInfo("Europe/London")
 _SPANISH = re.compile(r"\(Spanish\)|\bSpanish\b|\ben Espa\u00f1ol|\bEspa\u00f1ol|\ben Espanol|\bTelemundo|\(ES\)|\(Esp\)", re.I)   # Spanish-language duplicate streams (user)
