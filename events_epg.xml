@@ -9482,6 +9482,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="MSTAN49.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="MSTAN50.au">
     <title lang="en">Next Match: Gloucester vs Bristol (Fri 1 Jan, 7:40pm)</title>
     <desc lang="en">Gloucester vs Bristol. Premiership Rugby Round 9 2026/27. Starts Fri 1 Jan, 7:40pm UK time.</desc>
@@ -9546,6 +9551,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102124000 +0000" stop="20270102144000 +0000" channel="MSTAN50.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102144000 +0000" stop="20270102164000 +0000" channel="MSTAN50.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9795,10 +9805,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="MSTAN53.au">
-    <title lang="en">Next up: LIVE – Liverpool vs Coventry City (Sat 2 Jan, 3pm)</title>
+    <title lang="en">Next up: LIVE – Liverpool vs Coventry City (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Liverpool vs Coventry City starts Sat 2 Jan, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Liverpool vs Coventry City starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="MSTAN53.au">
+    <title lang="en">🔴 LIVE: Liverpool vs Coventry City</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Liverpool vs Coventry City. Premier League Matchweek 19 2026/2027. Starts Sat 2 Jan, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="MSTAN54.au">
     <title lang="en">Next Match: Arsenal vs Ipswich Town (Sat 2 Jan, 3pm)</title>
@@ -9873,10 +9890,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="MSTAN54.au">
-    <title lang="en">Next up: LIVE – Arsenal vs Ipswich Town (Sat 2 Jan, 3pm)</title>
+    <title lang="en">Next up: LIVE – Arsenal vs Ipswich Town (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Arsenal vs Ipswich Town starts Sat 2 Jan, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Arsenal vs Ipswich Town starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="MSTAN54.au">
+    <title lang="en">🔴 LIVE: Arsenal vs Ipswich Town</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Arsenal vs Ipswich Town. Premier League Matchweek 19 2026/2027. Starts Sat 2 Jan, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="MSTAN55.au">
     <title lang="en">Next Match: Sunderland vs Hull City (Sat 2 Jan, 3pm)</title>
@@ -9951,10 +9975,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="MSTAN55.au">
-    <title lang="en">Next up: LIVE – Sunderland vs Hull City (Sat 2 Jan, 3pm)</title>
+    <title lang="en">Next up: LIVE – Sunderland vs Hull City (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Sunderland vs Hull City starts Sat 2 Jan, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Sunderland vs Hull City starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="MSTAN55.au">
+    <title lang="en">🔴 LIVE: Sunderland vs Hull City</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Sunderland vs Hull City. Premier League Matchweek 19 2026/2027. Starts Sat 2 Jan, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="MSTAN56.au">
     <title lang="en">Next Match: Nottingham Forest vs Fulham (Sat 2 Jan, 3pm)</title>
@@ -10029,10 +10060,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="MSTAN56.au">
-    <title lang="en">Next up: LIVE – Nottingham Forest vs Fulham (Sat 2 Jan, 3pm)</title>
+    <title lang="en">Next up: LIVE – Nottingham Forest vs Fulham (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Nottingham Forest vs Fulham starts Sat 2 Jan, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Nottingham Forest vs Fulham starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="MSTAN56.au">
+    <title lang="en">🔴 LIVE: Nottingham Forest vs Fulham</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Nottingham Forest vs Fulham. Premier League Matchweek 19 2026/2027. Starts Sat 2 Jan, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="MSTAN57.au">
     <title lang="en">Next Match: Brentford vs Crystal Palace (Sat 2 Jan, 3pm)</title>
@@ -10107,10 +10145,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="MSTAN57.au">
-    <title lang="en">Next up: LIVE – Brentford vs Crystal Palace (Sat 2 Jan, 3pm)</title>
+    <title lang="en">Next up: LIVE – Brentford vs Crystal Palace (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Brentford vs Crystal Palace starts Sat 2 Jan, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Brentford vs Crystal Palace starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="MSTAN57.au">
+    <title lang="en">🔴 LIVE: Brentford vs Crystal Palace</title>
+    <sub-title lang="en">Premier League</sub-title>
+    <desc lang="en">Brentford vs Crystal Palace. Premier League Matchweek 19 2026/2027. Starts Sat 2 Jan, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="MSTAN58.au">
     <title lang="en">Next Match: Goal Rush: Arsenal vs Ipswich Town (Sat 2 Jan, 3pm)</title>
@@ -10185,10 +10230,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="MSTAN58.au">
-    <title lang="en">Next up: LIVE – Goal Rush: Arsenal vs Ipswich Town (Sat 2 Jan, 3pm)</title>
+    <title lang="en">Next up: LIVE – Goal Rush: Arsenal vs Ipswich Town (3pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Goal Rush: Arsenal vs Ipswich Town starts Sat 2 Jan, 3pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Goal Rush: Arsenal vs Ipswich Town starts at 3pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="MSTAN58.au">
+    <title lang="en">🔴 LIVE: Goal Rush: Arsenal vs Ipswich Town</title>
+    <sub-title lang="en">English Premier League</sub-title>
+    <desc lang="en">Goal Rush: Arsenal vs Ipswich Town. English Premier League. 3 Jan Premier League 2026/2027. Starts Sat 2 Jan, 3pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="MSTAN59.au">
     <title lang="en">Next Match: Saracens vs Bath (Sat 2 Jan, 3:05pm)</title>
@@ -10263,10 +10315,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102140000 +0000" stop="20270102150500 +0000" channel="MSTAN59.au">
-    <title lang="en">Next up: LIVE – Saracens vs Bath (Sat 2 Jan, 3:05pm)</title>
+    <title lang="en">Next up: LIVE – Saracens vs Bath (3:05pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Saracens vs Bath starts Sat 2 Jan, 3:05pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Saracens vs Bath starts at 3:05pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102150500 +0000" stop="20270102170500 +0000" channel="MSTAN59.au">
+    <title lang="en">🔴 LIVE: Saracens vs Bath</title>
+    <sub-title lang="en">English Premiership</sub-title>
+    <desc lang="en">Saracens vs Bath. English Premiership. Premiership Rugby Round 9 2026/27. Starts Sat 2 Jan, 3:05pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="MSTAN60.au">
     <title lang="en">Next Match: Leicester vs Exeter (Sat 2 Jan, 5:25pm)</title>
@@ -18902,6 +18961,11 @@
     <category lang="en">Sports</category>
     <category lang="en">Live</category>
   </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="Peacock044.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="Peacock045.us">
     <title lang="en">Next Game: NFL. Washington Commanders @ Jacksonville Jaguars (Sat 2 Jan, 9:30pm)</title>
     <sub-title lang="en">NFL</sub-title>
@@ -22713,6 +22777,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="TSN041.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
