@@ -9662,6 +9662,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="MSTAN51.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="MSTAN52.au">
     <title lang="en">Next Match: Brighton &amp; Hove Albion vs Manchester United (Sat 2 Jan, 12:30pm)</title>
     <sub-title lang="en">Premier League</sub-title>
@@ -9743,6 +9748,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20270102153000 +0000" stop="20270102173000 +0000" channel="MSTAN52.au">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="MSTAN52.au">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -10410,10 +10420,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102160000 +0000" stop="20270102172500 +0000" channel="MSTAN60.au">
-    <title lang="en">Next up: LIVE – Leicester vs Exeter (Sat 2 Jan, 5:25pm)</title>
+    <title lang="en">Next up: LIVE – Leicester vs Exeter (5:25pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Leicester vs Exeter starts Sat 2 Jan, 5:25pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Leicester vs Exeter starts at 5:25pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102172500 +0000" stop="20270102192500 +0000" channel="MSTAN60.au">
+    <title lang="en">🔴 LIVE: Leicester vs Exeter</title>
+    <desc lang="en">Leicester vs Exeter. Premiership Rugby Round 9 2026/27. Starts Sat 2 Jan, 5:25pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="MSTAN61.au">
     <title lang="en">Next Match: Newcastle vs Harlequins (Sat 2 Jan, 5:30pm)</title>
@@ -10488,10 +10504,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102160000 +0000" stop="20270102173000 +0000" channel="MSTAN61.au">
-    <title lang="en">Next up: LIVE – Newcastle vs Harlequins (Sat 2 Jan, 5:30pm)</title>
+    <title lang="en">Next up: LIVE – Newcastle vs Harlequins (5:30pm)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Newcastle vs Harlequins starts Sat 2 Jan, 5:30pm UK time.</desc>
+    <desc lang="en">Next up: LIVE. Newcastle vs Harlequins starts at 5:30pm UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="MSTAN61.au">
+    <title lang="en">🔴 LIVE: Newcastle vs Harlequins</title>
+    <sub-title lang="en">English Premiership</sub-title>
+    <desc lang="en">Newcastle vs Harlequins. English Premiership. Premiership Rugby Round 9 2026/27. Starts Sat 2 Jan, 5:30pm UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="MSTAN62.au">
     <title lang="en">Next Event: Cycling. Women's Elite: Zonhoven (Sun 3 Jan, 12:30pm)</title>
@@ -22894,6 +22917,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102152000 +0000" stop="20270102172000 +0000" channel="TSN042.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102172000 +0000" stop="20270102192000 +0000" channel="TSN042.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
