@@ -3414,6 +3414,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103110000 +0000" stop="20270103130000 +0000" channel="MParamount022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="MParamount023.us">
     <title lang="en">Next Match: Torino vs Venezia (Sat 2 Jan, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -3481,6 +3486,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="MParamount023.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103130000 +0000" channel="MParamount023.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -3633,6 +3643,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103084500 +0000" stop="20270103104500 +0000" channel="MParamount025.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103104500 +0000" stop="20270103124500 +0000" channel="MParamount025.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9074,6 +9089,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103110000 +0000" stop="20270103130000 +0000" channel="Paramount022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="Paramount023.us">
     <title lang="en">Next Match: Torino vs Venezia (Sat 2 Jan, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -9141,6 +9161,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="Paramount023.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103130000 +0000" channel="Paramount023.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9293,6 +9318,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103084500 +0000" stop="20270103104500 +0000" channel="Paramount025.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103104500 +0000" stop="20270103124500 +0000" channel="Paramount025.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14728,6 +14758,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103110000 +0000" stop="20270103130000 +0000" channel="Peacock044.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="Peacock045.us">
     <title lang="en">Next Game: NFL. Washington Commanders @ Jacksonville Jaguars (Sat 2 Jan, 9:30pm)</title>
     <sub-title lang="en">NFL</sub-title>
@@ -15025,6 +15060,12 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="Peacock048.us">
+    <title lang="en">🔴 LIVE: Skiing. Men's Slalom: Kranjska Gora Run 1</title>
+    <desc lang="en">Skiing. Men's Slalom: Kranjska Gora Run 1. Starts Sun 3 Jan, 9am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103120000 +0000" channel="Peacock048.us">
     <title lang="en">🔴 LIVE: Skiing. Men's Slalom: Kranjska Gora Run 1</title>
     <desc lang="en">Skiing. Men's Slalom: Kranjska Gora Run 1. Starts Sun 3 Jan, 9am UK time.</desc>
     <category lang="en">Sports</category>
@@ -18513,96 +18554,6 @@
   <programme start="20270103100000 +0000" stop="20270103120000 +0000" channel="Peacock100.us">
     <title lang="en">Next Event: Skiing. Women's Giant Slalom: Kroplatz Run 1 (Tue 19 Jan, 9:30am)</title>
     <desc lang="en">Skiing. Women's Giant Slalom: Kroplatz Run 1. Starts Tue 19 Jan, 9:30am UK time.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102010000 +0000" channel="TSN041.ca">
-    <title lang="en">🔴 LIVE: 2027 United Cup Tennis: Day #2</title>
-    <desc lang="en">2027 United Cup Tennis: Day #2. Starts Fri 1 Jan, 11pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102030000 +0000" channel="TSN041.ca">
-    <title lang="en">🔴 LIVE: 2027 United Cup Tennis: Day #2</title>
-    <desc lang="en">2027 United Cup Tennis: Day #2. Starts Fri 1 Jan, 11pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="TSN041.ca">
-    <title lang="en">🔴 LIVE: 2027 United Cup Tennis: Day #2</title>
-    <desc lang="en">2027 United Cup Tennis: Day #2. Starts Fri 1 Jan, 11pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20270102050000 +0000" stop="20270102070000 +0000" channel="TSN041.ca">
-    <title lang="en">🔴 LIVE: 2027 United Cup Tennis: Day #2</title>
-    <desc lang="en">2027 United Cup Tennis: Day #2. Starts Fri 1 Jan, 11pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20270102070000 +0000" stop="20270102090000 +0000" channel="TSN041.ca">
-    <title lang="en">🔴 LIVE: 2027 United Cup Tennis: Day #2</title>
-    <desc lang="en">2027 United Cup Tennis: Day #2. Starts Fri 1 Jan, 11pm UK time.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Live</category>
-  </programme>
-  <programme start="20270102090000 +0000" stop="20270102110000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102110000 +0000" stop="20270102130000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102130000 +0000" stop="20270102150000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102230000 +0000" stop="20270103010000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103050000 +0000" stop="20270103070000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103070000 +0000" stop="20270103090000 +0000" channel="TSN041.ca">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270101232000 +0000" stop="20270102012000 +0000" channel="TSN042.ca">
@@ -52516,6 +52467,71 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103100000 +0000" stop="20270103120000 +0000" channel="TSN040.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103040000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103060000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103080000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103100000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103120000 +0000" channel="TSN041.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
