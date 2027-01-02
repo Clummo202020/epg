@@ -3416,6 +3416,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="MParamount022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="MParamount023.us">
     <title lang="en">Next Match: Torino vs Venezia (Sat 2 Jan, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -3484,6 +3489,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103070000 +0000" stop="20270103090000 +0000" channel="MParamount023.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="MParamount023.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -3638,6 +3648,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103064500 +0000" stop="20270103084500 +0000" channel="MParamount025.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103084500 +0000" stop="20270103104500 +0000" channel="MParamount025.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9081,6 +9096,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="Paramount022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="Paramount023.us">
     <title lang="en">Next Match: Torino vs Venezia (Sat 2 Jan, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -9149,6 +9169,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103070000 +0000" stop="20270103090000 +0000" channel="Paramount023.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="Paramount023.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9303,6 +9328,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103064500 +0000" stop="20270103084500 +0000" channel="Paramount025.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103084500 +0000" stop="20270103104500 +0000" channel="Paramount025.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14739,6 +14769,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="Peacock044.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="Peacock045.us">
     <title lang="en">Next Game: NFL. Washington Commanders @ Jacksonville Jaguars (Sat 2 Jan, 9:30pm)</title>
     <sub-title lang="en">NFL</sub-title>
@@ -15037,10 +15072,16 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103080000 +0000" stop="20270103090000 +0000" channel="Peacock048.us">
-    <title lang="en">Next up: LIVE – Skiing. Men's Slalom: Kranjska Gora Run 1 (Sun 3 Jan, 9am)</title>
+    <title lang="en">Next up: LIVE – Skiing. Men's Slalom: Kranjska Gora Run 1 (9am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. Skiing. Men's Slalom: Kranjska Gora Run 1 starts Sun 3 Jan, 9am UK time.</desc>
+    <desc lang="en">Next up: LIVE. Skiing. Men's Slalom: Kranjska Gora Run 1 starts at 9am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="Peacock048.us">
+    <title lang="en">🔴 LIVE: Skiing. Men's Slalom: Kranjska Gora Run 1</title>
+    <desc lang="en">Skiing. Men's Slalom: Kranjska Gora Run 1. Starts Sun 3 Jan, 9am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="Peacock049.us">
     <title lang="en">Next Event: Skiing. Men's Slalom: Kranjska Gora Run 2 (Sun 3 Jan, Midday)</title>
