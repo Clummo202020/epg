@@ -3188,41 +3188,9 @@
     <display-name lang="en">CA (TSN+ 100) | (2098-12-31 08:00:56)</display-name>
     <display-name lang="en">CA (TSN+ 100)</display-name>
   </channel>
-  <channel id="UEFA1.uk">
-    <display-name lang="en">UEFA | 01 - Ajax vs Getafe 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 1</display-name>
-  </channel>
-  <channel id="UEFA10.uk">
-    <display-name lang="en">UEFA | 10 - Midtjylland vs Hajduk Split 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 10</display-name>
-  </channel>
-  <channel id="UEFA11.uk">
-    <display-name lang="en">UEFA | 11 - Monaco vs Lincoln Red Imps 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 11</display-name>
-  </channel>
-  <channel id="UEFA12.uk">
-    <display-name lang="en">UEFA | 12 - Nordsjælland vs KuPS 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 12</display-name>
-  </channel>
-  <channel id="UEFA13.uk">
-    <display-name lang="en">UEFA | 13 - Sheriff Tiraspol vs Servette 20.00</display-name>
-    <display-name lang="en">UEFA | 13</display-name>
-  </channel>
   <channel id="UEFA14.uk">
     <display-name lang="en">UEFA | 14 - Molde vs Häcken 17.45</display-name>
     <display-name lang="en">UEFA | 14</display-name>
-  </channel>
-  <channel id="UEFA15.uk">
-    <display-name lang="en">UEFA | 15 - Red Star Belgrade vs Trabzonspor 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 15</display-name>
-  </channel>
-  <channel id="UEFA16.uk">
-    <display-name lang="en">UEFA | 16 - Sporting Braga vs Egnatia Rrogozhinë 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 16</display-name>
-  </channel>
-  <channel id="UEFA17.uk">
-    <display-name lang="en">UEFA | 17 - Twente vs Kairat 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 17</display-name>
   </channel>
   <channel id="UEFA18.uk">
     <display-name lang="en">UEFA | 18 - KAA Gent vs Breidablik 17.45</display-name>
@@ -3231,42 +3199,6 @@
   <channel id="UEFA19.uk">
     <display-name lang="en">UEFA | 19 - Ballkani vs Astana 17.45</display-name>
     <display-name lang="en">UEFA | 19</display-name>
-  </channel>
-  <channel id="UEFA2.uk">
-    <display-name lang="en">UEFA | 02 - Atalanta vs Mjällby 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 2</display-name>
-  </channel>
-  <channel id="UEFA20.uk">
-    <display-name lang="en">UEFA | 20 - Dinamo Zagreb vs Viktoria Plzen 20.00</display-name>
-    <display-name lang="en">UEFA | 20</display-name>
-  </channel>
-  <channel id="UEFA3.uk">
-    <display-name lang="en">UEFA | 03 - Borac Banja Luka vs Riga 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 3</display-name>
-  </channel>
-  <channel id="UEFA4.uk">
-    <display-name lang="en">UEFA | 04 - CSKA Sofia vs Thun 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 4</display-name>
-  </channel>
-  <channel id="UEFA5.uk">
-    <display-name lang="en">UEFA | 05 - Gent vs Brann 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 5</display-name>
-  </channel>
-  <channel id="UEFA6.uk">
-    <display-name lang="en">UEFA | 06 - Inter Club d’Escaldes vs AGF 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 6</display-name>
-  </channel>
-  <channel id="UEFA7.uk">
-    <display-name lang="en">UEFA | 07 - Jablonec vs Iberia 1999 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 7</display-name>
-  </channel>
-  <channel id="UEFA8.uk">
-    <display-name lang="en">UEFA | 08 - Kauno Žalgiris vs Freiburg 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 8</display-name>
-  </channel>
-  <channel id="UEFA9.uk">
-    <display-name lang="en">UEFA | 09 - Lugano vs Sint-Truiden 8:00 PM</display-name>
-    <display-name lang="en">UEFA | 9</display-name>
   </channel>
   <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="MParamount021.us">
     <title lang="en">Next Match: Cagliari vs Genoa (Sat 2 Jan, 11:30am)</title>
@@ -3424,6 +3356,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="MParamount022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="MParamount023.us">
     <title lang="en">Next Match: Torino vs Venezia (Sat 2 Jan, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -3496,6 +3433,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102230000 +0000" stop="20270103010000 +0000" channel="MParamount023.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="MParamount023.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -3658,6 +3600,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20270102224500 +0000" stop="20270103004500 +0000" channel="MParamount025.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103004500 +0000" stop="20270103024500 +0000" channel="MParamount025.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9096,6 +9043,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="Paramount022.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="Paramount023.us">
     <title lang="en">Next Match: Torino vs Venezia (Sat 2 Jan, 2pm)</title>
     <sub-title lang="en">Serie A</sub-title>
@@ -9168,6 +9120,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102230000 +0000" stop="20270103010000 +0000" channel="Paramount023.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="Paramount023.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -9330,6 +9287,11 @@
     <category lang="en">Live</category>
   </programme>
   <programme start="20270102224500 +0000" stop="20270103004500 +0000" channel="Paramount025.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103004500 +0000" stop="20270103024500 +0000" channel="Paramount025.us">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -14825,6 +14787,11 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="Peacock044.us">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
   <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="Peacock045.us">
     <title lang="en">Next Game: NFL. Washington Commanders @ Jacksonville Jaguars (Sat 2 Jan, 9:30pm)</title>
     <sub-title lang="en">NFL</sub-title>
@@ -15056,10 +15023,17 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="Peacock047.us">
-    <title lang="en">Next up: LIVE – NFL. Kansas City Chiefs @ Los Angeles Chargers (Sun 3 Jan, 1am)</title>
+    <title lang="en">Next up: LIVE – NFL. Kansas City Chiefs @ Los Angeles Chargers (1am)</title>
     <sub-title lang="en">Next up: LIVE</sub-title>
-    <desc lang="en">Next up: LIVE. NFL. Kansas City Chiefs @ Los Angeles Chargers starts Sun 3 Jan, 1am UK time.</desc>
+    <desc lang="en">Next up: LIVE. NFL. Kansas City Chiefs @ Los Angeles Chargers starts at 1am UK time.</desc>
     <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="Peacock047.us">
+    <title lang="en">🔴 LIVE: NFL. Kansas City Chiefs @ Los Angeles Chargers</title>
+    <sub-title lang="en">NFL</sub-title>
+    <desc lang="en">NFL. Kansas City Chiefs @ Los Angeles Chargers. Starts Sun 3 Jan, 1am UK time.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Live</category>
   </programme>
   <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="Peacock048.us">
     <title lang="en">Next Event: Skiing. Men's Slalom: Kranjska Gora Run 1 (Sun 3 Jan, 9am)</title>
@@ -18650,6 +18624,11 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270102230000 +0000" stop="20270103010000 +0000" channel="TSN041.ca">
+    <title lang="en">This event has now finished</title>
+    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103030000 +0000" channel="TSN041.ca">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -56180,331 +56159,6 @@
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA1.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA10.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA11.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA12.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA13.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA14.uk">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
@@ -56566,201 +56220,6 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA14.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA15.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA16.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA17.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA17.uk">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
@@ -56891,591 +56350,6 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA19.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA2.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA20.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA3.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA4.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA5.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA6.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA7.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA8.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102060000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102060000 +0000" stop="20270102080000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102080000 +0000" stop="20270102100000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102100000 +0000" stop="20270102120000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="UEFA9.uk">
-    <title lang="en">This event has now finished</title>
-    <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="UEFA9.uk">
     <title lang="en">This event has now finished</title>
     <desc lang="en">No new event is scheduled at this time. Check back later.</desc>
     <category lang="en">Sports</category>
